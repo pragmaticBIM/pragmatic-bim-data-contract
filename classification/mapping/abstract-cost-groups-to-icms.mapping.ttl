@@ -1,11 +1,11 @@
-@prefix cg: <https://example.org/abstract/cost-group/> .
-@prefix cpt: <https://example.org/abstract/cost-project-type/> .
+@prefix cg: <https://pragmaticbim.ch/c/cost-group/> .
+@prefix cpt: <https://pragmaticbim.ch/c/cost-project-type/> .
 @prefix icms: <https://example.org/icms/3/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractCostGroupsToIcmsMapping a dcterms:Dataset ;
+map:cost-groups-to-icms a dcterms:Dataset ;
   dcterms:title "Abstract cost groups to ICMS mapping"@en ;
   dcterms:title "Mapping abstrakter Kostengruppen nach ICMS"@de ;
   dcterms:references cg:scheme, cpt:scheme, icms:scheme ;

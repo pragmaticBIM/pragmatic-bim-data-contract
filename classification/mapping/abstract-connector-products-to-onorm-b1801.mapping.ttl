@@ -1,11 +1,11 @@
-@prefix dcp: <https://example.org/abstract/door-connector-product/> .
-@prefix wicp: <https://example.org/abstract/window-connector-product/> .
+@prefix dcp: <https://pragmaticbim.ch/c/door-connector-product/> .
+@prefix wicp: <https://pragmaticbim.ch/c/window-connector-product/> .
 @prefix onorm1801: <https://example.org/at/onorm-b1801/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractConnectorProductsToOnormB1801Mapping a dcterms:Dataset ;
+map:connector-products-to-onorm-b1801 a dcterms:Dataset ;
   dcterms:title "Abstract connector products to ÖNORM B 1801 mapping"@en ;
   dcterms:title "Mapping abstrakter Verbindungsprodukte nach ÖNORM B 1801"@de ;
   dcterms:references dcp:scheme, wicp:scheme, onorm1801:scheme ;

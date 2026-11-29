@@ -7,21 +7,21 @@ Shared by the classification generators and by the (unpublished) cost tooling un
 from __future__ import annotations
 
 SCHEME_IRI_PREFIXES = {
-    "SWP-": "https://example.org/abstract/wall-separator-product/",
-    "SSP-": "https://example.org/abstract/slab-separator-product/",
-    "DCP-": "https://example.org/abstract/door-connector-product/",
-    "WICP-": "https://example.org/abstract/window-connector-product/",
-    "FCP-": "https://example.org/abstract/floor-covering-product/",
-    "WCP-": "https://example.org/abstract/wall-covering-product/",
-    "CCP-": "https://example.org/abstract/ceiling-covering-product/",
-    "FaCP-": "https://example.org/abstract/facade-covering-product/",
-    "RCP-": "https://example.org/abstract/roof-covering-product/",
-    "FDP-": "https://example.org/abstract/foundation-product/",
-    "SFP-": "https://example.org/abstract/site-facility-product/",
-    "CLP-": "https://example.org/abstract/column-product/",
-    "BMP-": "https://example.org/abstract/beam-product/",
-    "SRP-": "https://example.org/abstract/stair-product/",
-    "RAP-": "https://example.org/abstract/railing-product/",
+    "SWP-": "https://pragmaticbim.ch/c/wall-separator-product/",
+    "SSP-": "https://pragmaticbim.ch/c/slab-separator-product/",
+    "DCP-": "https://pragmaticbim.ch/c/door-connector-product/",
+    "WICP-": "https://pragmaticbim.ch/c/window-connector-product/",
+    "FCP-": "https://pragmaticbim.ch/c/floor-covering-product/",
+    "WCP-": "https://pragmaticbim.ch/c/wall-covering-product/",
+    "CCP-": "https://pragmaticbim.ch/c/ceiling-covering-product/",
+    "FaCP-": "https://pragmaticbim.ch/c/facade-covering-product/",
+    "RCP-": "https://pragmaticbim.ch/c/roof-covering-product/",
+    "FDP-": "https://pragmaticbim.ch/c/foundation-product/",
+    "SFP-": "https://pragmaticbim.ch/c/site-facility-product/",
+    "CLP-": "https://pragmaticbim.ch/c/column-product/",
+    "BMP-": "https://pragmaticbim.ch/c/beam-product/",
+    "SRP-": "https://pragmaticbim.ch/c/stair-product/",
+    "RAP-": "https://pragmaticbim.ch/c/railing-product/",
 }
 
 

@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-RN_NS = "https://example.org/abstract/building-space-name-classification/"
-ABS_NS = "https://example.org/abstract/building-space-activity-classification/"
+RN_NS = "https://pragmaticbim.ch/c/room-name/"
+ABS_NS = "https://pragmaticbim.ch/c/room-activity/"
 
 
 @dataclass(frozen=True)

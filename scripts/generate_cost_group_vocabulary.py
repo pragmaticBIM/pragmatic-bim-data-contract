@@ -50,7 +50,7 @@ PREDICATES = {
 COMMON_PREFIXES = [
     "@prefix skos: <http://www.w3.org/2004/02/skos/core#> .",
     "@prefix dcterms: <http://purl.org/dc/terms/> .",
-    "@prefix map: <https://example.org/mapping/> .",
+    "@prefix map: <https://pragmaticbim.ch/m/> .",
 ]
 
 RENEWAL_MAINTENANCE_PREFIX = {
@@ -106,7 +106,7 @@ def render_project_types() -> str:
         f'  dcterms:issued "{ISSUED}" ;',
         "  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;",
         "  dcterms:source <https://github.com/simondilhas/pragmatic-bim-public-rules> ;",
-        "  dcterms:references map:abstractCostGroupsToIcmsMapping ;",
+        "  dcterms:references map:cost-groups-to-icms ;",
         '  skos:definition "Project or sub-project types used as the first dimension of a cost report. Buildings (CPT-01) and civil engineering works (CPT-02 to CPT-19) share the same cost groups; cost sub-groups state the project types they apply to. Numbering is aligned with ICMS Level 1 project codes so that a full ICMS code can be formed by prepending the project type number."@en ;',
         '  skos:definition "Projekt- oder Teilprojektarten als erste Dimension eines Kostenberichts. Gebäude (CPT-01) und Tiefbauwerke (CPT-02 bis CPT-19) teilen dieselben Kostengruppen; Kostenuntergruppen geben an, für welche Projektarten sie gelten. Die Nummerierung entspricht den ICMS-Projektcodes der Ebene 1, sodass ein vollständiger ICMS-Code durch Voranstellen der Projektartnummer gebildet werden kann."@de ;',
         '  skos:scopeNote "Own wording. ICMS is referenced by code only through the cost groups to ICMS mapping bridge; no ICMS text is reproduced."@en ;',
@@ -148,7 +148,7 @@ def render_cost_groups() -> str:
         f'  dcterms:issued "{ISSUED}" ;',
         "  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;",
         "  dcterms:source <https://github.com/simondilhas/pragmatic-bim-public-rules> ;",
-        "  dcterms:references map:abstractCostGroupsToIcmsMapping, map:abstractCostGroupsToEbkpHMapping, map:abstractCostGroupsToEbkpTMapping ;",
+        "  dcterms:references map:cost-groups-to-icms, map:cost-groups-to-ebkp-h, map:cost-groups-to-ebkp-t ;",
         '  skos:definition "Open life-cycle cost structure for buildings and civil engineering works. Level 2 categories (CG-1 acquisition to CG-6 end of life), Level 3 groups (CG-{C}-{GG}) and Level 4 sub-groups (CG-{C}-{GG}-{SSS}). Construction, renewal and maintenance share the same thirteen groups. Sub-groups with a B prefix apply to buildings, those with a C prefix to civil engineering works (see pbs:projectType); sub-groups without a letter apply to all project types. Codes 800 and above are own extensions without an ICMS sub-group equivalent."@en ;',
         '  skos:definition "Offene Lebenszyklus-Kostengliederung für Hochbau und Tiefbau. Kategorien der Ebene 2 (CG-1 Erwerb bis CG-6 Lebensende), Gruppen der Ebene 3 (CG-{C}-{GG}) und Untergruppen der Ebene 4 (CG-{C}-{GG}-{SSS}). Erstellung, Erneuerung und Instandhaltung teilen dieselben dreizehn Gruppen. Untergruppen mit Präfix B gelten für Gebäude, mit Präfix C für Tiefbauwerke (siehe pbs:projectType); Untergruppen ohne Buchstaben gelten für alle Projektarten. Codes ab 800 sind eigene Erweiterungen ohne ICMS-Untergruppe."@de ;',
         '  skos:scopeNote "Own wording; group and sub-group numbering is aligned with ICMS 3 so that matches are exact by design. ICMS, eBKP-H and eBKP-T are referenced by code only in the mapping bridges; no third-party titles or definitions are reproduced. Level 4 sub-groups are provided for construction and acquisition; renewal and maintenance reuse the construction sub-group codes, operation and end of life stop at Level 3."@en ;',
@@ -249,7 +249,7 @@ def render_icms_mapping() -> str:
         *COMMON_PREFIXES,
         "",
         *_mapping_header(
-            "abstractCostGroupsToIcmsMapping",
+            "cost-groups-to-icms",
             "Abstract cost groups to ICMS mapping",
             "Mapping abstrakter Kostengruppen nach ICMS",
             "cg:scheme, cpt:scheme, icms:scheme",
@@ -337,7 +337,7 @@ def render_ebkph_mapping() -> str:
         "eBKP-H",
         EBKPH_NS,
         "ebkph",
-        "abstractCostGroupsToEbkpHMapping",
+        "cost-groups-to-ebkp-h",
         "ebkph",
         "Maps abstract cost groups to eBKP-H (SN 506 511, Hochbau) codes for buildings (CPT-01) and for the project-independent groups. "
         + EBKP_DESC_COMMON_EN.format(variant="eBKP-H", eg="C01", el="C01.01"),
@@ -351,7 +351,7 @@ def render_ebkpt_mapping() -> str:
         "eBKP-T",
         EBKPT_NS,
         "ebkpt",
-        "abstractCostGroupsToEbkpTMapping",
+        "cost-groups-to-ebkp-t",
         "ebkpt",
         "Maps abstract cost groups to eBKP-T (SN 506 512, Tiefbau) codes for civil engineering works (CPT-02 to CPT-19) and for the project-independent groups. Main groups A and V to Z are identical in eBKP-H and eBKP-T. Most links target element groups because element-level codes are only partly public. "
         + EBKP_DESC_COMMON_EN.format(variant="eBKP-T", eg="M01", el="M01.03"),

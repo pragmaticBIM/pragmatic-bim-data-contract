@@ -48,7 +48,7 @@ PRODUCT_DIR = REPO_ROOT / "classification/abstract-member-product-classification
 MAPPING_OUT = REPO_ROOT / "classification/mapping/elementplan-elements-to-products.mapping.ttl"
 
 PBS_NS = "https://schema.pragmaticbim.ch/"
-MAP_NS = "https://example.org/mapping/"
+MAP_NS = "https://pragmaticbim.ch/m/"
 
 ELEMENT_SCHEME_DEFINITION_EN = (
     "Cost-relevant building elements of the pragmaticBIM Elementplan. Each concept carries the one "
@@ -117,7 +117,7 @@ def _scheme_header(
         f'  dcterms:modified "{ISSUED}"^^xsd:date ;',
         f"  dcterms:license <{LICENSE}> ;",
         f"  dcterms:source <{SOURCE}> ;",
-        "  dcterms:references map:elementplanElementsToProductsMapping ;",
+        "  dcterms:references map:elementplan-elements-to-products ;",
         f'  skos:definition "{ttl_escape(definition_en)}"@en ;',
         f'  skos:definition "{ttl_escape(definition_de)}"@de ;',
         f'  skos:scopeNote "{ttl_escape(scope_note_en)}"@en ;',
@@ -255,7 +255,7 @@ def render_mapping() -> str:
             "@prefix skos: <http://www.w3.org/2004/02/skos/core#> .",
             "@prefix dcterms: <http://purl.org/dc/terms/> .",
             "",
-            "map:elementplanElementsToProductsMapping a dcterms:Dataset ;",
+            "map:elementplan-elements-to-products a dcterms:Dataset ;",
             '  dcterms:title "pragmaticBIM Elementplan elements to products mapping"@en ;',
             '  dcterms:title "Mapping pragmaticBIM Elementplan Bauteile zu Produkten"@de ;',
             "  dcterms:references el:scheme, "

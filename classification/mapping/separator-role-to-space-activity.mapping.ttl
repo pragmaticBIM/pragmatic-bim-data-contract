@@ -1,11 +1,11 @@
-@prefix wall: <https://example.org/abstract/separator-wall-role-classification/> .
-@prefix slab: <https://example.org/abstract/separator-slab-role-classification/> .
-@prefix space: <https://example.org/abstract/building-space-activity-classification/> .
+@prefix wall: <https://pragmaticbim.ch/c/separator-wall-role/> .
+@prefix slab: <https://pragmaticbim.ch/c/separator-slab-role/> .
+@prefix space: <https://pragmaticbim.ch/c/room-activity/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:separatorRoleToSpaceActivityMapping a dcterms:Dataset ;
+map:separator-role-to-space-activity a dcterms:Dataset ;
   dcterms:title "Separator role to Building Space Activity Classification mapping"@en ;
   dcterms:title "Mapping von Trennelementrollen zur Gebaeude-Raum-Aktivitaetsklassifikation"@de ;
   dcterms:references wall:scheme, slab:scheme, space:scheme ;

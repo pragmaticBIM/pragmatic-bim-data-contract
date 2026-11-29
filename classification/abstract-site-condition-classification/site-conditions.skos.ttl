@@ -1,5 +1,5 @@
-@prefix : <https://example.org/abstract/site-condition/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix : <https://pragmaticbim.ch/c/site-condition/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 
@@ -12,7 +12,7 @@
   dcterms:issued "2026-11-09" ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:source <https://github.com/pragmaticBIM/pragmatic-bim-data-contract> ;
-  dcterms:references map:siteConditionsToSiteFacilityProductsMapping, map:siteConditionsToConnectionFunctionalTypeMapping ;
+  dcterms:references map:site-conditions-to-site-facility-products, map:site-conditions-to-connection-functional-type ;
   skos:definition "Hierarchical classification of the conditions a site sets for a project: legal limits, access, utility connections, design intent, existing conditions, and construction. Classifies site plan geometry (points, lines, areas) and site facts by what they are."@en ;
   skos:definition "Hierarchische Klassifikation der Bedingungen, die ein Standort einem Projekt setzt: rechtliche Vorgaben, Erschliessung, Werkanschlüsse, Entwurfsabsichten, Bestand und Bauablauf. Klassifiziert Geometrie aus Situationsplänen (Punkte, Linien, Flächen) und Standortfakten nach ihrer Bedeutung."@de ;
   skos:scopeNote "Classifies the type of a site condition, not its status. Whether an item is a recorded fact, a binding constraint, or a client requirement, its source (cadastre, ÖREB extract, survey, client), and whether it is legally binding are recorded on the item. Assign a leaf notation when the type is known; otherwise assign the parent class. The parcel as a spatial node is LegalSiteContext; SC-LEG-PARCEL classifies its boundary geometry. Temporary site facilities (crane, fence, container) are classified with site facility products (SFP)."@en ;

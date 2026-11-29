@@ -1,10 +1,10 @@
-@prefix mat: <https://example.org/abstract/material-classification/> .
+@prefix mat: <https://pragmaticbim.ch/c/material/> .
 @prefix ma: <https://example.org/uniclass/2015/ma/v1_1/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractMaterialToUniclassMaMapping a dcterms:Dataset ;
+map:material-to-uniclass-ma a dcterms:Dataset ;
   dcterms:title "Abstract material classification to Uniclass Ma mapping"@en ;
   dcterms:title "Mapping abstrakter Materialklassifikation nach Uniclass Ma"@de ;
   dcterms:references mat:scheme, ma:scheme ;

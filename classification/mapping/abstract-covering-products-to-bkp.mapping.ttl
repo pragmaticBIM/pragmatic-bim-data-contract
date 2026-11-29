@@ -1,13 +1,13 @@
-@prefix fcp: <https://example.org/abstract/floor-covering-product/> .
-@prefix wcp: <https://example.org/abstract/wall-covering-product/> .
-@prefix ccp: <https://example.org/abstract/ceiling-covering-product/> .
-@prefix facp: <https://example.org/abstract/facade-covering-product/> .
+@prefix fcp: <https://pragmaticbim.ch/c/floor-covering-product/> .
+@prefix wcp: <https://pragmaticbim.ch/c/wall-covering-product/> .
+@prefix ccp: <https://pragmaticbim.ch/c/ceiling-covering-product/> .
+@prefix facp: <https://pragmaticbim.ch/c/facade-covering-product/> .
 @prefix bkp: <https://example.org/ch/bkp/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractCoveringProductsToBkpMapping a dcterms:Dataset ;
+map:covering-products-to-bkp a dcterms:Dataset ;
   dcterms:title "Abstract covering products to BKP mapping"@en ;
   dcterms:title "Mapping abstrakter Bekleidungsprodukte nach BKP"@de ;
   dcterms:references fcp:scheme, wcp:scheme, ccp:scheme, facp:scheme, bkp:scheme ;

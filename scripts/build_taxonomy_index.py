@@ -11,12 +11,25 @@ import argparse
 import json
 from pathlib import Path
 
+import yaml
 from rdflib import Graph
 from rdflib.namespace import DCTERMS, RDF, SKOS
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CLASSIFICATION_DIR = REPO_ROOT / "classification"
 DEFAULT_OUT = REPO_ROOT / "pragmatic_bim" / "taxonomies.json"
+
+
+def _catalog_slugs(classification_dir: Path) -> dict[str, str]:
+    catalog_path = classification_dir / "catalog.yaml"
+    if not catalog_path.is_file():
+        return {}
+    raw = yaml.safe_load(catalog_path.read_text(encoding="utf-8")) or {}
+    return {
+        str(item["path"]): str(item["slug"])
+        for item in raw.get("vocabularies") or []
+        if isinstance(item, dict) and item.get("path") and item.get("slug")
+    }
 
 
 def localized(graph: Graph, subject, predicate) -> dict[str, str]:
@@ -26,7 +39,7 @@ def localized(graph: Graph, subject, predicate) -> dict[str, str]:
     }
 
 
-def read_scheme(path: Path) -> tuple[str, dict] | None:
+def read_scheme(path: Path, slug: str = "") -> tuple[str, dict] | None:
     graph = Graph()
     graph.parse(path, format="turtle")
 
@@ -46,23 +59,30 @@ def read_scheme(path: Path) -> tuple[str, dict] | None:
         broader = next(graph.objects(concept, SKOS.broader), None)
         broader_code = next(graph.objects(broader, SKOS.notation), None) if broader else None
         concepts[str(notation)] = {
+            "uri": str(concept),
             "labels": localized(graph, concept, SKOS.prefLabel),
             "definition": localized(graph, concept, SKOS.definition),
             "broader": str(broader_code) if broader_code else None,
         }
 
-    return str(identifier), {
+    payload = {
+        "uri": str(scheme),
         "labels": localized(graph, scheme, SKOS.prefLabel),
         "description": localized(graph, scheme, DCTERMS.description),
         "source": path.relative_to(REPO_ROOT).as_posix(),
         "concepts": dict(sorted(concepts.items())),
     }
+    if slug:
+        payload["slug"] = slug
+    return str(identifier), payload
 
 
 def build(classification_dir: Path, out_path: Path) -> dict:
+    slugs = _catalog_slugs(classification_dir)
     index: dict[str, dict] = {}
     for path in sorted(classification_dir.rglob("*.skos.ttl")):
-        result = read_scheme(path)
+        rel = path.relative_to(classification_dir).as_posix()
+        result = read_scheme(path, slug=slugs.get(rel, ""))
         if result is None:
             print(f"  skipped (no dcterms:identifier): {path.name}")
             continue

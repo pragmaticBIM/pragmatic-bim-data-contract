@@ -1,10 +1,10 @@
-@prefix rat: <https://example.org/abstract/building-ratio-definition/> .
+@prefix rat: <https://pragmaticbim.ch/c/building-ratio/> .
 @prefix sia416: <https://example.org/sia/416/flaechen/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ex: <https://example.org/mapping/> .
+@prefix ex: <https://pragmaticbim.ch/m/> .
 
-ex:abstractRatioToSia416Mapping a dcterms:Dataset ;
+ex:ratio-to-sia416 a dcterms:Dataset ;
   dcterms:title "Abstract building ratios to SIA 416 mapping"@en ;
   dcterms:references rat:scheme, sia416:scheme ;
   dcterms:description "Close match between abstract dimensionless KPIs and SIA 416 quotient codes. GNF, NVF, NFF are out of scope for v1."@en .

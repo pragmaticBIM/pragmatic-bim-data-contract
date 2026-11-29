@@ -23,17 +23,17 @@ URI: [pbs:ConnectionFunctionalType](https://schema.pragmaticbim.ch/ConnectionFun
 ## Permissible Values
 | Value | Meaning | Description | Additional Info |
 | --- | --- | --- | --- |
-| electrical | https://example.org/abstract/connection-functional-type/electrical | Power distribution connection. | Title: Electrical<br>|
-| data | https://example.org/abstract/connection-functional-type/data | Data, telecom, or building-automation connection. | Title: Data / ICT<br>|
-| ventilation | https://example.org/abstract/connection-functional-type/ventilation | Air supply, extract, or transfer connection. | Title: Ventilation<br>|
-| heating | https://example.org/abstract/connection-functional-type/heating | Heating-medium supply or return connection. | Title: Heating<br>|
-| cooling | https://example.org/abstract/connection-functional-type/cooling | Cooling-medium supply or return connection. | Title: Cooling<br>|
-| fresh_water | https://example.org/abstract/connection-functional-type/fresh_water | Potable or domestic water supply connection. | Title: Fresh Water<br>|
-| waste_water | https://example.org/abstract/connection-functional-type/waste_water | Drainage, sewage, or rainwater connection. | Title: Waste Water<br>|
-| special_media | https://example.org/abstract/connection-functional-type/special_media | Gas, compressed air, fire suppression, vacuum, or other process-media connection. | Title: Special Media<br>|
-| access | https://example.org/abstract/connection-functional-type/access | Physical passage of people or goods between spaces. | Title: Access / Circulation<br>|
-| visual | https://example.org/abstract/connection-functional-type/visual | Sightline or daylight connection without physical passage. | Title: Visual / Daylight<br>|
-| load_transfer | https://example.org/abstract/connection-functional-type/load_transfer | Structural connection carrying loads between elements (for example column, beam). | Title: Load Transfer<br>|
+| electrical | https://pragmaticbim.ch/c/connection-functional-type/electrical | Power distribution connection. | Title: Electrical<br>|
+| data | https://pragmaticbim.ch/c/connection-functional-type/data | Data, telecom, or building-automation connection. | Title: Data / ICT<br>|
+| ventilation | https://pragmaticbim.ch/c/connection-functional-type/ventilation | Air supply, extract, or transfer connection. | Title: Ventilation<br>|
+| heating | https://pragmaticbim.ch/c/connection-functional-type/heating | Heating-medium supply or return connection. | Title: Heating<br>|
+| cooling | https://pragmaticbim.ch/c/connection-functional-type/cooling | Cooling-medium supply or return connection. | Title: Cooling<br>|
+| fresh_water | https://pragmaticbim.ch/c/connection-functional-type/fresh_water | Potable or domestic water supply connection. | Title: Fresh Water<br>|
+| waste_water | https://pragmaticbim.ch/c/connection-functional-type/waste_water | Drainage, sewage, or rainwater connection. | Title: Waste Water<br>|
+| special_media | https://pragmaticbim.ch/c/connection-functional-type/special_media | Gas, compressed air, fire suppression, vacuum, or other process-media connection. | Title: Special Media<br>|
+| access | https://pragmaticbim.ch/c/connection-functional-type/access | Physical passage of people or goods between spaces. | Title: Access / Circulation<br>|
+| visual | https://pragmaticbim.ch/c/connection-functional-type/visual | Sightline or daylight connection without physical passage. | Title: Visual / Daylight<br>|
+| load_transfer | https://pragmaticbim.ch/c/connection-functional-type/load_transfer | Structural connection carrying loads between elements (for example column, beam). | Title: Load Transfer<br>|
 
 
 
@@ -83,7 +83,7 @@ permissible_values:
   electrical:
     text: electrical
     description: Power distribution connection.
-    meaning: https://example.org/abstract/connection-functional-type/electrical
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/electrical
     alt_descriptions:
       de:
         source: de
@@ -92,7 +92,7 @@ permissible_values:
   data:
     text: data
     description: Data, telecom, or building-automation connection.
-    meaning: https://example.org/abstract/connection-functional-type/data
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/data
     alt_descriptions:
       de:
         source: de
@@ -101,7 +101,7 @@ permissible_values:
   ventilation:
     text: ventilation
     description: Air supply, extract, or transfer connection.
-    meaning: https://example.org/abstract/connection-functional-type/ventilation
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/ventilation
     alt_descriptions:
       de:
         source: de
@@ -110,7 +110,7 @@ permissible_values:
   heating:
     text: heating
     description: Heating-medium supply or return connection.
-    meaning: https://example.org/abstract/connection-functional-type/heating
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/heating
     alt_descriptions:
       de:
         source: de
@@ -119,7 +119,7 @@ permissible_values:
   cooling:
     text: cooling
     description: Cooling-medium supply or return connection.
-    meaning: https://example.org/abstract/connection-functional-type/cooling
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/cooling
     alt_descriptions:
       de:
         source: de
@@ -128,7 +128,7 @@ permissible_values:
   fresh_water:
     text: fresh_water
     description: Potable or domestic water supply connection.
-    meaning: https://example.org/abstract/connection-functional-type/fresh_water
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/fresh_water
     alt_descriptions:
       de:
         source: de
@@ -137,7 +137,7 @@ permissible_values:
   waste_water:
     text: waste_water
     description: Drainage, sewage, or rainwater connection.
-    meaning: https://example.org/abstract/connection-functional-type/waste_water
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/waste_water
     alt_descriptions:
       de:
         source: de
@@ -147,7 +147,7 @@ permissible_values:
     text: special_media
     description: Gas, compressed air, fire suppression, vacuum, or other process-media
       connection.
-    meaning: https://example.org/abstract/connection-functional-type/special_media
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/special_media
     alt_descriptions:
       de:
         source: de
@@ -156,7 +156,7 @@ permissible_values:
   access:
     text: access
     description: Physical passage of people or goods between spaces.
-    meaning: https://example.org/abstract/connection-functional-type/access
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/access
     alt_descriptions:
       de:
         source: de
@@ -165,7 +165,7 @@ permissible_values:
   visual:
     text: visual
     description: Sightline or daylight connection without physical passage.
-    meaning: https://example.org/abstract/connection-functional-type/visual
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/visual
     alt_descriptions:
       de:
         source: de
@@ -175,7 +175,7 @@ permissible_values:
     text: load_transfer
     description: Structural connection carrying loads between elements (for example
       column, beam).
-    meaning: https://example.org/abstract/connection-functional-type/load_transfer
+    meaning: https://pragmaticbim.ch/c/connection-functional-type/load_transfer
     alt_descriptions:
       de:
         source: de

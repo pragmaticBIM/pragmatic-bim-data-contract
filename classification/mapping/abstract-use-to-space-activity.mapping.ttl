@@ -1,10 +1,10 @@
-@prefix use: <https://example.org/ch/abstract-use/> .
-@prefix abs: <https://example.org/abstract/building-space-activity-classification/> .
+@prefix use: <https://pragmaticbim.ch/c/use/> .
+@prefix abs: <https://pragmaticbim.ch/c/room-activity/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractUseToSpaceActivityMapping a dcterms:Dataset ;
+map:use-to-space-activity a dcterms:Dataset ;
   dcterms:title "Abstract use to space activity mapping"@en ;
   dcterms:title "Mapping abstrakter Nutzungen zu Raumaktivitäten"@de ;
   dcterms:references use:scheme, abs:scheme ;

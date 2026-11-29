@@ -1,10 +1,10 @@
-@prefix met: <https://example.org/abstract/building-metric-definition/> .
+@prefix met: <https://pragmaticbim.ch/c/building-metric/> .
 @prefix iso9836: <https://example.org/iso/9836/2017/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ex: <https://example.org/mapping/> .
+@prefix ex: <https://pragmaticbim.ch/m/> .
 
-ex:abstractMetricToIso9836Mapping a dcterms:Dataset ;
+ex:metric-to-iso9836 a dcterms:Dataset ;
   dcterms:title "Abstract building metrics to ISO 9836:2017 mapping"@en ;
   dcterms:references met:scheme, iso9836:scheme ;
   dcterms:description "Close match between abstract building metrics and ISO 9836:2017 area and volume definitions."@en .

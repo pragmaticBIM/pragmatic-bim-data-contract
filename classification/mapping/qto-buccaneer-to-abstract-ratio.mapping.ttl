@@ -1,10 +1,10 @@
 @prefix qto: <https://example.org/qto-buccaneer/metric/> .
-@prefix rat: <https://example.org/abstract/building-ratio-definition/> .
+@prefix rat: <https://pragmaticbim.ch/c/building-ratio/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ex: <https://example.org/mapping/> .
+@prefix ex: <https://pragmaticbim.ch/m/> .
 
-ex:qtoBuccaneerToAbstractRatioMapping a dcterms:Dataset ;
+ex:qto-buccaneer-to-ratio a dcterms:Dataset ;
   dcterms:title "qto_buccaneer ratio keys to abstract building ratios mapping"@en ;
   dcterms:references rat:scheme ;
   dcterms:source <https://github.com/simondilhas/qto_buccaneer/releases/tag/V0.1.3> ;

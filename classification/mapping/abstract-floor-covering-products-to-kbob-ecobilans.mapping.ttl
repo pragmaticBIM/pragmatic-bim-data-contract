@@ -1,10 +1,10 @@
-@prefix fcp: <https://example.org/abstract/floor-covering-product/> .
+@prefix fcp: <https://pragmaticbim.ch/c/floor-covering-product/> .
 @prefix kbobbm: <https://example.org/ch/kbob/ecobilans/baumat/2009-1-2022/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractFloorCoveringProductsToKbobEcobilansMapping a dcterms:Dataset ;
+map:floor-covering-products-to-kbob-ecobilans a dcterms:Dataset ;
   dcterms:title "Abstract floor covering products to KBOB ecobilans mapping"@en ;
   dcterms:title "Mapping abstrakter Bodenbelagsprodukte nach KBOB Oekobilanz"@de ;
   dcterms:references fcp:scheme, kbobbm:scheme ;

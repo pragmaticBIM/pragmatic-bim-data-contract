@@ -1,10 +1,10 @@
-@prefix role: <https://example.org/ch/abstract-roles/> .
+@prefix role: <https://pragmaticbim.ch/c/roles/> .
 @prefix bkp: <https://example.org/ch/bkp/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractRolesToBkpMapping a dcterms:Dataset ;
+map:roles-to-bkp a dcterms:Dataset ;
   dcterms:title "Abstract workflow roles to BKP mapping"@en ;
   dcterms:title "Mapping abstrakter Workflow-Rollen nach BKP"@de ;
   dcterms:references role:scheme, bkp:scheme ;

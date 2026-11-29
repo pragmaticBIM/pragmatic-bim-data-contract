@@ -1,10 +1,10 @@
-@prefix sc: <https://example.org/abstract/site-condition/> .
-@prefix cft: <https://example.org/abstract/connection-functional-type/> .
+@prefix sc: <https://pragmaticbim.ch/c/site-condition/> .
+@prefix cft: <https://pragmaticbim.ch/c/connection-functional-type/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:siteConditionsToConnectionFunctionalTypeMapping a dcterms:Dataset ;
+map:site-conditions-to-connection-functional-type a dcterms:Dataset ;
   dcterms:title "Site conditions to connection functional type mapping"@en ;
   dcterms:title "Mapping Standortbedingungen zu funktionellem Verbindungstyp"@de ;
   dcterms:references sc:scheme, cft:scheme ;

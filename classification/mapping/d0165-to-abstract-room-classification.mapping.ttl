@@ -1,9 +1,9 @@
-@prefix abs: <https://example.org/abstract/building-space-activity-classification/> .
+@prefix abs: <https://pragmaticbim.ch/c/room-activity/> .
 @prefix d0165: <https://example.org/d0165/flaechenbaum/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ex: <https://example.org/mapping/> .
+@prefix ex: <https://pragmaticbim.ch/m/> .
 
-ex:d0165ToAbstractMapping a dcterms:Dataset ;
+ex:d0165-to-room-activity a dcterms:Dataset ;
   dcterms:title "D0165 to Abstract Building Classification mapping"@en ;
   dcterms:references d0165:scheme, abs:scheme ;
   dcterms:description "Reverse operational mapping ensuring each D0165 concept has at least one abstract target."@en .

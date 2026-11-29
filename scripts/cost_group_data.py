@@ -10,8 +10,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-CPT_NS = "https://example.org/abstract/cost-project-type/"
-CG_NS = "https://example.org/abstract/cost-group/"
+CPT_NS = "https://pragmaticbim.ch/c/cost-project-type/"
+CG_NS = "https://pragmaticbim.ch/c/cost-group/"
 ICMS_NS = "https://example.org/icms/3/"
 EBKPH_NS = "https://example.org/ch/ebkp-h/"
 EBKPT_NS = "https://example.org/ch/ebkp-t/"

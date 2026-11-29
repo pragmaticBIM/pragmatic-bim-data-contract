@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from product_schemes import SCHEME_IRI_PREFIXES  # noqa: E402
 
-EL_NS = "https://example.org/pragmaticbim/elementplan-element/"
+EL_NS = "https://pragmaticbim.ch/c/elementplan-element/"
 ISSUED = "2026-09-16"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
 SOURCE = "https://github.com/pragmaticBIM/pragmatic-bim-data-contract"

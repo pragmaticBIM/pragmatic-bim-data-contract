@@ -1,11 +1,11 @@
-@prefix dcp: <https://example.org/abstract/door-connector-product/> .
-@prefix wicp: <https://example.org/abstract/window-connector-product/> .
-@prefix mat: <https://example.org/abstract/material-classification/> .
+@prefix dcp: <https://pragmaticbim.ch/c/door-connector-product/> .
+@prefix wicp: <https://pragmaticbim.ch/c/window-connector-product/> .
+@prefix mat: <https://pragmaticbim.ch/c/material/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractConnectorProductsToMaterialMapping a dcterms:Dataset ;
+map:connector-products-to-material a dcterms:Dataset ;
   dcterms:title "Abstract connector products to material mapping"@en ;
   dcterms:title "Mapping abstrakter Verbindungsprodukte nach Material"@de ;
   dcterms:references dcp:scheme, wicp:scheme, mat:scheme ;

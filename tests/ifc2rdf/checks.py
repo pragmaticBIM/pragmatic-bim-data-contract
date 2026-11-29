@@ -40,7 +40,7 @@ SELECT ?space ?element WHERE {
   UNION { ?element pbs:connects_spaces ?space . ?element a pbs:ConnectionPhysical }
   UNION { ?space pbs:bounded_by ?element }
   UNION { ?space bot:adjacentElement ?element .
-          ?element pbs:connection_functional_types <https://example.org/abstract/connection-functional-type/load_transfer> }
+          ?element pbs:connection_functional_types <https://pragmaticbim.ch/c/connection-functional-type/load_transfer> }
   ?space a pbs:Space .
 }"""
 

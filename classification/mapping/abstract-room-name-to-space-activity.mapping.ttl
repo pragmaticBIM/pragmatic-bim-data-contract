@@ -1,9 +1,9 @@
-@prefix rn: <https://example.org/abstract/building-space-name-classification/> .
-@prefix abs: <https://example.org/abstract/building-space-activity-classification/> .
+@prefix rn: <https://pragmaticbim.ch/c/room-name/> .
+@prefix abs: <https://pragmaticbim.ch/c/room-activity/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ex: <https://example.org/mapping/> .
+@prefix ex: <https://pragmaticbim.ch/m/> .
 
-ex:roomNameToSpaceActivityMapping a dcterms:Dataset ;
+ex:room-name-to-activity a dcterms:Dataset ;
   dcterms:title "Abstract room name to space activity mapping"@en ;
   dcterms:title "Mapping abstrakter Raumbezeichnungen zur Raumaktivitaetsklassifikation"@de ;
   dcterms:references rn:scheme, abs:scheme ;

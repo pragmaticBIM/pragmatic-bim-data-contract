@@ -740,7 +740,7 @@ enums:
     permissible_values:
       electrical:
         description: Power distribution connection.
-        meaning: https://example.org/abstract/connection-functional-type/electrical
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/electrical
         title: Electrical
         alt_descriptions:
           de:
@@ -748,7 +748,7 @@ enums:
             description: Elektro
       data:
         description: Data, telecom, or building-automation connection.
-        meaning: https://example.org/abstract/connection-functional-type/data
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/data
         title: Data / ICT
         alt_descriptions:
           de:
@@ -756,7 +756,7 @@ enums:
             description: Daten / ICT
       ventilation:
         description: Air supply, extract, or transfer connection.
-        meaning: https://example.org/abstract/connection-functional-type/ventilation
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/ventilation
         title: Ventilation
         alt_descriptions:
           de:
@@ -764,7 +764,7 @@ enums:
             description: Lueftung
       heating:
         description: Heating-medium supply or return connection.
-        meaning: https://example.org/abstract/connection-functional-type/heating
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/heating
         title: Heating
         alt_descriptions:
           de:
@@ -772,7 +772,7 @@ enums:
             description: Heizung
       cooling:
         description: Cooling-medium supply or return connection.
-        meaning: https://example.org/abstract/connection-functional-type/cooling
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/cooling
         title: Cooling
         alt_descriptions:
           de:
@@ -780,7 +780,7 @@ enums:
             description: Kuehlung
       fresh_water:
         description: Potable or domestic water supply connection.
-        meaning: https://example.org/abstract/connection-functional-type/fresh_water
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/fresh_water
         title: Fresh Water
         alt_descriptions:
           de:
@@ -788,7 +788,7 @@ enums:
             description: Frischwasser
       waste_water:
         description: Drainage, sewage, or rainwater connection.
-        meaning: https://example.org/abstract/connection-functional-type/waste_water
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/waste_water
         title: Waste Water
         alt_descriptions:
           de:
@@ -796,7 +796,7 @@ enums:
             description: Abwasser
       special_media:
         description: Gas, compressed air, fire suppression, vacuum, or other process-media connection.
-        meaning: https://example.org/abstract/connection-functional-type/special_media
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/special_media
         title: Special Media
         alt_descriptions:
           de:
@@ -804,7 +804,7 @@ enums:
             description: Sondermedien
       access:
         description: Physical passage of people or goods between spaces.
-        meaning: https://example.org/abstract/connection-functional-type/access
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/access
         title: Access / Circulation
         alt_descriptions:
           de:
@@ -812,7 +812,7 @@ enums:
             description: Erschliessung
       visual:
         description: Sightline or daylight connection without physical passage.
-        meaning: https://example.org/abstract/connection-functional-type/visual
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/visual
         title: Visual / Daylight
         alt_descriptions:
           de:
@@ -820,7 +820,7 @@ enums:
             description: Sicht / Tageslicht
       load_transfer:
         description: Structural connection carrying loads between elements (for example column, beam).
-        meaning: https://example.org/abstract/connection-functional-type/load_transfer
+        meaning: https://pragmaticbim.ch/c/connection-functional-type/load_transfer
         title: Load Transfer
         alt_descriptions:
           de:
@@ -1126,7 +1126,7 @@ enums:
     permissible_values:
       rn_01_10_01:
         description: "Room primarily used for sleeping."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_BED
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_BED
         title: Bedroom
         alt_descriptions:
           de:
@@ -1134,7 +1134,7 @@ enums:
             description: Schlafzimmer
       rn_01_10_02:
         description: "Room for daily living and relaxation."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_LIV
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_LIV
         title: Living Room
         alt_descriptions:
           de:
@@ -1142,7 +1142,7 @@ enums:
             description: Wohnzimmer
       rn_01_10_03:
         description: "Room for eating meals."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_DIN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_DIN
         title: Dining Room
         alt_descriptions:
           de:
@@ -1150,7 +1150,7 @@ enums:
             description: Esszimmer
       rn_01_10_04:
         description: "Residential room for study or home office work."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_STU
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_STU
         title: Home Study
         alt_descriptions:
           de:
@@ -1158,7 +1158,7 @@ enums:
             description: Arbeitszimmer
       rn_01_10_05:
         description: "Room for overnight guests."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_GST
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_GST
         title: Guest Room
         alt_descriptions:
           de:
@@ -1166,7 +1166,7 @@ enums:
             description: Gästezimmer
       rn_01_10_06:
         description: "Closed glazed living room, distinct from open outdoor platforms such as balcony, terrace, and patio."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_WNG
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_WNG
         title: Winter Garden
         alt_descriptions:
           de:
@@ -1174,7 +1174,7 @@ enums:
             description: Wintergarten
       rn_01_20_01:
         description: "Room for food preparation."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_KIT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_KIT
         title: Kitchen
         alt_descriptions:
           de:
@@ -1182,7 +1182,7 @@ enums:
             description: Küche
       rn_01_20_02:
         description: "Room with bath, shower, or personal hygiene fixtures."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_BTH
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_BTH
         title: Bathroom
         alt_descriptions:
           de:
@@ -1190,7 +1190,7 @@ enums:
             description: Badezimmer
       rn_01_20_03:
         description: "Laundry room inside a single dwelling."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_LAU
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_LAU
         title: Laundry Room
         alt_descriptions:
           de:
@@ -1198,7 +1198,7 @@ enums:
             description: Waschküche
       rn_01_20_04:
         description: "Room for domestic utilities and equipment."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_UTL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_UTL
         title: Utility Room
         alt_descriptions:
           de:
@@ -1206,7 +1206,7 @@ enums:
             description: Hauswirtschaftsraum
       rn_01_20_05:
         description: "Circulation passage within a dwelling unit."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_GNG
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_GNG
         title: Hallway
         alt_descriptions:
           de:
@@ -1214,7 +1214,7 @@ enums:
             description: Gang
       rn_01_20_06:
         description: "Entry space within a dwelling unit."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_ENT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_ENT
         title: Residential Entry
         alt_descriptions:
           de:
@@ -1222,7 +1222,7 @@ enums:
             description: Wohnungseingang
       rn_01_20_07:
         description: "Small storage within a dwelling unit."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_CLO
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_CLO
         title: Residential Closet
         alt_descriptions:
           de:
@@ -1230,7 +1230,7 @@ enums:
             description: Abstellraum Wohnen
       rn_01_20_08:
         description: "Assigned cellar storage compartment for a dwelling."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_CEL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_CEL
         title: Cellar Compartment
         alt_descriptions:
           de:
@@ -1238,7 +1238,7 @@ enums:
             description: Kellerabteil
       rn_01_20_09:
         description: "Residential entrance transition space within a dwelling context."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_ETR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_ETR
         title: Entrance Hall
         alt_descriptions:
           de:
@@ -1246,7 +1246,7 @@ enums:
             description: Entree
       rn_01_20_10:
         description: "Shared laundry for several dwellings, distinct from the laundry inside one dwelling."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_CLA
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_CLA
         title: Communal Laundry
         alt_descriptions:
           de:
@@ -1254,7 +1254,7 @@ enums:
             description: Gemeinschaftswaschküche
       rn_01_20_11:
         description: "Room for drying laundry, distinct from the wash room."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_DRY
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_DRY
         title: Drying Room
         alt_descriptions:
           de:
@@ -1262,7 +1262,7 @@ enums:
             description: Trocknungsraum
       rn_01_30_03:
         description: "Generic residential unit space when not subdivided further."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_RES_APT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_RES_APT
         title: Apartment Unit
         alt_descriptions:
           de:
@@ -1270,7 +1270,7 @@ enums:
             description: Wohneinheit
       rn_02_10_01:
         description: "Enclosed office for individual or shared desk work."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_WRK_OFF
+        meaning: https://pragmaticbim.ch/c/room-name/RN_WRK_OFF
         title: Office
         alt_descriptions:
           de:
@@ -1278,7 +1278,7 @@ enums:
             description: Büro
       rn_02_10_02:
         description: "Open office landscape without full-height partitions."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_WRK_OPN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_WRK_OPN
         title: Open-Plan Office
         alt_descriptions:
           de:
@@ -1286,7 +1286,7 @@ enums:
             description: Grossraumbüro
       rn_02_20_01:
         description: "Room for small group meetings."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_WRK_MTG
+        meaning: https://pragmaticbim.ch/c/room-name/RN_WRK_MTG
         title: Meeting Room
         alt_descriptions:
           de:
@@ -1294,7 +1294,7 @@ enums:
             description: Besprechungsraum
       rn_02_20_02:
         description: "Room for formal meetings and presentations."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_WRK_CNF
+        meaning: https://pragmaticbim.ch/c/room-name/RN_WRK_CNF
         title: Conference Room
         alt_descriptions:
           de:
@@ -1302,7 +1302,7 @@ enums:
             description: Konferenzraum
       rn_02_20_03:
         description: "Informal staff rest and refreshment space."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_WRK_BRK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_WRK_BRK
         title: Break Room
         alt_descriptions:
           de:
@@ -1310,7 +1310,7 @@ enums:
             description: Pausenraum
       rn_02_20_04:
         description: "Shared office for residents working outside their dwelling."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_WRK_COM
+        meaning: https://pragmaticbim.ch/c/room-name/RN_WRK_COM
         title: Community Office
         alt_descriptions:
           de:
@@ -1318,7 +1318,7 @@ enums:
             description: Gemeinschaftsbüro
       rn_02_20_05:
         description: "Shared room for printing, copying, and office supplies."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_WRK_CPY
+        meaning: https://pragmaticbim.ch/c/room-name/RN_WRK_CPY
         title: Copy Room
         alt_descriptions:
           de:
@@ -1326,7 +1326,7 @@ enums:
             description: Kopierraum
       rn_02_30_01:
         description: "Visitor reception and waiting area."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_WRK_REC
+        meaning: https://pragmaticbim.ch/c/room-name/RN_WRK_REC
         title: Reception
         alt_descriptions:
           de:
@@ -1334,7 +1334,7 @@ enums:
             description: Empfang
       rn_03_10_01:
         description: "Horizontal circulation passage, including narrow aisles between rows or functions."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_COR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_COR
         title: Corridor
         alt_descriptions:
           de:
@@ -1342,7 +1342,7 @@ enums:
             description: Flur
       rn_03_10_02:
         description: "Main entrance lobby or reception hall."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_LOB
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_LOB
         title: Lobby
         alt_descriptions:
           de:
@@ -1350,7 +1350,7 @@ enums:
             description: Eingangshalle
       rn_03_10_04:
         description: "Transition space between exterior and interior."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_VES
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_VES
         title: Vestibule
         alt_descriptions:
           de:
@@ -1358,7 +1358,7 @@ enums:
             description: Vorraum
       rn_03_10_05:
         description: "Enclosed lock or airlock for controlled passage between zones."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_SLU
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_SLU
         title: Airlock
         alt_descriptions:
           de:
@@ -1366,7 +1366,7 @@ enums:
             description: Schleuse
       rn_03_20_01:
         description: "Enclosed stair and landing volume."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_STR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_STR
         title: Stairwell
         alt_descriptions:
           de:
@@ -1374,7 +1374,7 @@ enums:
             description: Treppenhaus
       rn_03_20_02:
         description: "Waiting area at elevator stops."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_ELV
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_ELV
         title: Elevator Lobby
         alt_descriptions:
           de:
@@ -1382,7 +1382,7 @@ enums:
             description: Aufzugszone
       rn_03_20_03:
         description: "Inclined accessible circulation route."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_RAM
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_RAM
         title: Ramp
         alt_descriptions:
           de:
@@ -1390,7 +1390,7 @@ enums:
             description: Rampe
       rn_03_20_04:
         description: "Lift for goods, staff, and service routes, separate from public lifts."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_GLF
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_GLF
         title: Service Lift
         alt_descriptions:
           de:
@@ -1398,7 +1398,7 @@ enums:
             description: Warenaufzug
       rn_03_20_05:
         description: "Lift sized for transporting patients in beds."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_BLF
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_BLF
         title: Bed Lift
         alt_descriptions:
           de:
@@ -1406,7 +1406,7 @@ enums:
             description: Bettenaufzug
       rn_03_30_01:
         description: "Platform for boarding and alighting trains, trams, or buses."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_PLF
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_PLF
         title: Platform
         alt_descriptions:
           de:
@@ -1414,7 +1414,7 @@ enums:
             description: Perron
       rn_03_30_02:
         description: "Hall with ticket counters and machines for passenger transport."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_CIR_TKT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_CIR_TKT
         title: Ticket Hall
         alt_descriptions:
           de:
@@ -1422,7 +1422,7 @@ enums:
             description: Schalterhalle
       rn_04_10_01:
         description: "Toilet room for male use."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_WC_M
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_WC_M
         title: Male Toilet
         alt_descriptions:
           de:
@@ -1430,7 +1430,7 @@ enums:
             description: Herren-WC
       rn_04_10_02:
         description: "Toilet room for female use."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_WC_F
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_WC_F
         title: Female Toilet
         alt_descriptions:
           de:
@@ -1438,7 +1438,7 @@ enums:
             description: Damen-WC
       rn_04_10_03:
         description: "Wheelchair-accessible toilet room."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_WC_IV
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_WC_IV
         title: Accessible Toilet
         alt_descriptions:
           de:
@@ -1446,7 +1446,7 @@ enums:
             description: Barrierefreies WC
       rn_04_10_04:
         description: "Toilet room for mixed or all-gender use."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_WC_MIX
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_WC_MIX
         title: Unisex Toilet
         alt_descriptions:
           de:
@@ -1454,7 +1454,7 @@ enums:
             description: Allgemeines WC
       rn_04_10_05:
         description: "Toilet room for teachers, separate from pupils and students."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_WC_TCH
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_WC_TCH
         title: Teachers' toilet
         alt_descriptions:
           de:
@@ -1462,7 +1462,7 @@ enums:
             description: Lehrpersonen-WC
       rn_04_10_06:
         description: "Toilet room for pupils and students, separate from teachers."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_WC_LRN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_WC_LRN
         title: Students' toilet
         alt_descriptions:
           de:
@@ -1470,7 +1470,7 @@ enums:
             description: Lernenden-WC
       rn_04_10_07:
         description: "Toilet room for visitors and customers, separate from staff."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_WC_VIS
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_WC_VIS
         title: Visitor toilet
         alt_descriptions:
           de:
@@ -1478,7 +1478,7 @@ enums:
             description: Besucher-WC
       rn_04_10_08:
         description: "Toilet room for staff, separate from customers."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_WC_STF
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_WC_STF
         title: Staff toilet
         alt_descriptions:
           de:
@@ -1486,7 +1486,7 @@ enums:
             description: Mitarbeiter-WC
       rn_04_20_01:
         description: "Room with shower facilities."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_SHW
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_SHW
         title: Shower Room
         alt_descriptions:
           de:
@@ -1494,7 +1494,7 @@ enums:
             description: Duschraum
       rn_04_20_02:
         description: "Room for changing clothes."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_CHG
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_CHG
         title: Changing Room
         alt_descriptions:
           de:
@@ -1502,7 +1502,7 @@ enums:
             description: Umkleideraum
       rn_04_20_03:
         description: "Room with personal lockers."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HYG_LCK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HYG_LCK
         title: Locker Room
         alt_descriptions:
           de:
@@ -1510,7 +1510,7 @@ enums:
             description: Schliessfachraum
       rn_05_10_01:
         description: "Room for inpatient care and recovery."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HLC_PAT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HLC_PAT
         title: Patient Room
         alt_descriptions:
           de:
@@ -1518,7 +1518,7 @@ enums:
             description: Patientenzimmer
       rn_05_10_02:
         description: "Room for post-procedure recovery."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HLC_RCV
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HLC_RCV
         title: Recovery Room
         alt_descriptions:
           de:
@@ -1526,7 +1526,7 @@ enums:
             description: Aufwachraum
       rn_05_20_01:
         description: "Room for outpatient treatment."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HLC_TRT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HLC_TRT
         title: Treatment Room
         alt_descriptions:
           de:
@@ -1534,7 +1534,7 @@ enums:
             description: Behandlungsraum
       rn_05_20_02:
         description: "Room for surgical procedures."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HLC_OR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HLC_OR
         title: Operating Room
         alt_descriptions:
           de:
@@ -1542,7 +1542,7 @@ enums:
             description: Operationssaal
       rn_05_20_03:
         description: "Room for minor medical procedures."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HLC_PRM
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HLC_PRM
         title: Procedure Room
         alt_descriptions:
           de:
@@ -1550,7 +1550,7 @@ enums:
             description: Eingriffsraum
       rn_05_20_04:
         description: "Room for clinical examination."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HLC_EXM
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HLC_EXM
         title: Examination Room
         alt_descriptions:
           de:
@@ -1558,7 +1558,7 @@ enums:
             description: Untersuchungsraum
       rn_05_30_01:
         description: "Room for diagnostic imaging."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HLC_IMG
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HLC_IMG
         title: Imaging Room
         alt_descriptions:
           de:
@@ -1566,7 +1566,7 @@ enums:
             description: Bildgebungsraum
       rn_05_30_02:
         description: "Laboratory for medical analysis."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HLC_LAB
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HLC_LAB
         title: Medical Laboratory
         alt_descriptions:
           de:
@@ -1574,7 +1574,7 @@ enums:
             description: Medizinisches Labor
       rn_05_30_03:
         description: "Room for patients and visitors to wait."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HLC_WTR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HLC_WTR
         title: Waiting Room
         alt_descriptions:
           de:
@@ -1582,7 +1582,7 @@ enums:
             description: Wartezimmer
       rn_05_30_04:
         description: "Central nursing and monitoring workspace."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_HLC_NRS
+        meaning: https://pragmaticbim.ch/c/room-name/RN_HLC_NRS
         title: Nurses Station
         alt_descriptions:
           de:
@@ -1590,7 +1590,7 @@ enums:
             description: Pflegestationszimmer
       rn_06_10_01:
         description: "Room for school or group instruction."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_LRN_CLS
+        meaning: https://pragmaticbim.ch/c/room-name/RN_LRN_CLS
         title: Classroom
         alt_descriptions:
           de:
@@ -1598,7 +1598,7 @@ enums:
             description: Klassenzimmer
       rn_06_10_02:
         description: "Room with fixed seating for lectures."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_LRN_LCT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_LRN_LCT
         title: Lecture Hall
         alt_descriptions:
           de:
@@ -1606,7 +1606,7 @@ enums:
             description: Hörsaal
       rn_06_10_03:
         description: "Room for seminars and workshops."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_LRN_SEM
+        meaning: https://pragmaticbim.ch/c/room-name/RN_LRN_SEM
         title: Seminar Room
         alt_descriptions:
           de:
@@ -1614,7 +1614,7 @@ enums:
             description: Seminarraum
       rn_06_10_04:
         description: "Room with computer workstations for teaching."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_LRN_CMP
+        meaning: https://pragmaticbim.ch/c/room-name/RN_LRN_CMP
         title: Computer Lab
         alt_descriptions:
           de:
@@ -1622,7 +1622,7 @@ enums:
             description: Computerraum
       rn_06_20_01:
         description: "Room for reading and library use."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_LRN_LIB
+        meaning: https://pragmaticbim.ch/c/room-name/RN_LRN_LIB
         title: Library Room
         alt_descriptions:
           de:
@@ -1630,7 +1630,7 @@ enums:
             description: Bibliotheksraum
       rn_06_20_02:
         description: "Room for self-directed study."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_LRN_STU
+        meaning: https://pragmaticbim.ch/c/room-name/RN_LRN_STU
         title: Study Room
         alt_descriptions:
           de:
@@ -1638,7 +1638,7 @@ enums:
             description: Lernraum
       rn_06_20_03:
         description: "Room for practical skills training."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_LRN_WRK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_LRN_WRK
         title: Training Workshop
         alt_descriptions:
           de:
@@ -1646,7 +1646,7 @@ enums:
             description: Ausbildungswerkstatt
       rn_06_30_01:
         description: "Large assembly hall for events."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_LRN_AUS
+        meaning: https://pragmaticbim.ch/c/room-name/RN_LRN_AUS
         title: Auditorium
         alt_descriptions:
           de:
@@ -1654,7 +1654,7 @@ enums:
             description: Aula
       rn_06_30_02:
         description: "Room for visual arts instruction and practice."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_LRN_ART
+        meaning: https://pragmaticbim.ch/c/room-name/RN_LRN_ART
         title: Art Studio
         alt_descriptions:
           de:
@@ -1662,7 +1662,7 @@ enums:
             description: Kunstatelier
       rn_06_30_03:
         description: "Laboratory for science teaching."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_LRN_SCI
+        meaning: https://pragmaticbim.ch/c/room-name/RN_LRN_SCI
         title: Science Lab
         alt_descriptions:
           de:
@@ -1670,7 +1670,7 @@ enums:
             description: Naturwissenschaftslabor
       rn_07_10_01:
         description: "Self-service dining space."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_CAF
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_CAF
         title: Cafeteria
         alt_descriptions:
           de:
@@ -1678,7 +1678,7 @@ enums:
             description: Cafeteria
       rn_07_10_02:
         description: "Full-service dining space."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_RST
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_RST
         title: Restaurant
         alt_descriptions:
           de:
@@ -1686,7 +1686,7 @@ enums:
             description: Restaurant
       rn_07_10_03:
         description: "Room for beverage service."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_BAR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_BAR
         title: Bar
         alt_descriptions:
           de:
@@ -1694,7 +1694,7 @@ enums:
             description: Bar
       rn_07_10_04:
         description: "Shared dining area with multiple vendors."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_FOD
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_FOD
         title: Food Court
         alt_descriptions:
           de:
@@ -1702,7 +1702,7 @@ enums:
             description: Food-Court
       rn_07_10_05:
         description: "Kitchen for commercial food preparation."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_KIT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_KIT
         title: Commercial Kitchen
         alt_descriptions:
           de:
@@ -1710,7 +1710,7 @@ enums:
             description: Gewerbeküche
       rn_07_10_06:
         description: "Room for returning, cleaning, and staging tableware."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_DSH
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_DSH
         title: Dishwashing Area
         alt_descriptions:
           de:
@@ -1718,7 +1718,7 @@ enums:
             description: Spülküche
       rn_07_20_01:
         description: "Room for displaying and selling goods."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_RET
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_RET
         title: Retail Space
         alt_descriptions:
           de:
@@ -1726,7 +1726,7 @@ enums:
             description: Verkaufsraum
       rn_07_20_02:
         description: "Open retail sales area."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_SAL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_SAL
         title: Sales Floor
         alt_descriptions:
           de:
@@ -1734,7 +1734,7 @@ enums:
             description: Verkaufsfläche
       rn_07_20_03:
         description: "Small retail or service counter space."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_KSK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_KSK
         title: Kiosk
         alt_descriptions:
           de:
@@ -1742,7 +1742,7 @@ enums:
             description: Kiosk
       rn_07_20_04:
         description: "Area for customer assistance and service."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_CUS
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_CUS
         title: Customer Service Area
         alt_descriptions:
           de:
@@ -1750,7 +1750,7 @@ enums:
             description: Kundenbetreuungsbereich
       rn_07_20_05:
         description: "Room for displays and exhibitions."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_EXH
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_EXH
         title: Exhibition Space
         alt_descriptions:
           de:
@@ -1758,7 +1758,7 @@ enums:
             description: Ausstellungsraum
       rn_07_20_06:
         description: "Counter or area where customers collect goods ordered or bought in advance."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_PUP
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_PUP
         title: Pickup Point
         alt_descriptions:
           de:
@@ -1766,7 +1766,7 @@ enums:
             description: Abholstation
       rn_07_30_01:
         description: "Guest accommodation room."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_HTL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_HTL
         title: Hotel Room
         alt_descriptions:
           de:
@@ -1774,7 +1774,7 @@ enums:
             description: Hotelzimmer
       rn_07_40_01:
         description: "Area for performances, including its backstage zone."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_STG
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_STG
         title: Stage
         alt_descriptions:
           de:
@@ -1782,7 +1782,7 @@ enums:
             description: Bühne
       rn_07_40_02:
         description: "Tiered seating or standing area for spectators."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_STD
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_STD
         title: Spectator Stand
         alt_descriptions:
           de:
@@ -1790,7 +1790,7 @@ enums:
             description: Tribüne
       rn_07_40_03:
         description: "Room for depositing visitors' coats and bags."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_CLK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_CLK
         title: Cloakroom
         alt_descriptions:
           de:
@@ -1798,7 +1798,7 @@ enums:
             description: Garderobe
       rn_07_50_01:
         description: "Hall for indoor sports and physical education."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_COM_GYM
+        meaning: https://pragmaticbim.ch/c/room-name/RN_COM_GYM
         title: Sports Hall
         alt_descriptions:
           de:
@@ -1806,7 +1806,7 @@ enums:
             description: Sporthalle
       rn_08_10_01:
         description: "Room for manual fabrication and repair."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_IND_WRK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_IND_WRK
         title: Workshop
         alt_descriptions:
           de:
@@ -1814,7 +1814,7 @@ enums:
             description: Werkstatt
       rn_08_10_02:
         description: "Hall for manufacturing processes."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_IND_PRD
+        meaning: https://pragmaticbim.ch/c/room-name/RN_IND_PRD
         title: Production Hall
         alt_descriptions:
           de:
@@ -1822,7 +1822,7 @@ enums:
             description: Produktionshalle
       rn_08_10_03:
         description: "Area for product assembly."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_IND_ASM
+        meaning: https://pragmaticbim.ch/c/room-name/RN_IND_ASM
         title: Assembly Area
         alt_descriptions:
           de:
@@ -1830,7 +1830,7 @@ enums:
             description: Montagebereich
       rn_08_10_04:
         description: "Area for packaging goods."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_IND_PKG
+        meaning: https://pragmaticbim.ch/c/room-name/RN_IND_PKG
         title: Packaging Area
         alt_descriptions:
           de:
@@ -1838,7 +1838,7 @@ enums:
             description: Verpackungsbereich
       rn_08_10_05:
         description: "Controlled-environment production room."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_IND_CLN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_IND_CLN
         title: Clean Room
         alt_descriptions:
           de:
@@ -1846,7 +1846,7 @@ enums:
             description: Reinraum
       rn_08_20_01:
         description: "Room or hall for goods storage."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_IND_WHS
+        meaning: https://pragmaticbim.ch/c/room-name/RN_IND_WHS
         title: Warehouse
         alt_descriptions:
           de:
@@ -1854,7 +1854,7 @@ enums:
             description: Lagerhalle
       rn_08_20_02:
         description: "Area for loading and unloading goods."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_IND_LDK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_IND_LDK
         title: Loading Dock
         alt_descriptions:
           de:
@@ -1862,7 +1862,7 @@ enums:
             description: Laderampe
       rn_08_20_03:
         description: "Room for inspection and quality testing."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_IND_QC
+        meaning: https://pragmaticbim.ch/c/room-name/RN_IND_QC
         title: Quality Control Room
         alt_descriptions:
           de:
@@ -1870,7 +1870,7 @@ enums:
             description: Qualitätskontrollraum
       rn_08_20_04:
         description: "Bay for equipment maintenance."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_IND_MNT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_IND_MNT
         title: Maintenance Bay
         alt_descriptions:
           de:
@@ -1878,7 +1878,7 @@ enums:
             description: Wartungsbucht
       rn_08_30_01:
         description: "Covered exterior work or storage yard modeled as space."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_IND_YRD
+        meaning: https://pragmaticbim.ch/c/room-name/RN_IND_YRD
         title: Covered Yard
         alt_descriptions:
           de:
@@ -1886,7 +1886,7 @@ enums:
             description: Überdachter Hof
       rn_09_10_01:
         description: "Room for heating, ventilation, and cooling plant."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_HVC
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_HVC
         title: HVAC Plant Room
         alt_descriptions:
           de:
@@ -1894,7 +1894,7 @@ enums:
             description: HLK-Zentralraum
       rn_09_10_02:
         description: "Room for pumps and fluid handling."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_PMP
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_PMP
         title: Pump Room
         alt_descriptions:
           de:
@@ -1902,7 +1902,7 @@ enums:
             description: Pumpenraum
       rn_09_10_03:
         description: "Room for boilers and heat generation."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_BOI
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_BOI
         title: Boiler Room
         alt_descriptions:
           de:
@@ -1910,7 +1910,7 @@ enums:
             description: Heizungsraum
       rn_09_10_04:
         description: "Room for chillers and cooling plant."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_CHL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_CHL
         title: Chiller Room
         alt_descriptions:
           de:
@@ -1918,7 +1918,7 @@ enums:
             description: Kälteraum
       rn_09_10_05:
         description: "Room for fire suppression equipment."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_SPR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_SPR
         title: Sprinkler Room
         alt_descriptions:
           de:
@@ -1926,7 +1926,7 @@ enums:
             description: Sprinklerraum
       rn_09_20_01:
         description: "Room for electrical distribution equipment."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_ELC
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_ELC
         title: Electrical Room
         alt_descriptions:
           de:
@@ -1934,7 +1934,7 @@ enums:
             description: Elektroraum
       rn_09_20_02:
         description: "Room for IT and network equipment."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_SRV
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_SRV
         title: Server Room
         alt_descriptions:
           de:
@@ -1942,7 +1942,7 @@ enums:
             description: Serverraum
       rn_09_20_03:
         description: "Room for backup power generation."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_GEN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_GEN
         title: Generator Room
         alt_descriptions:
           de:
@@ -1950,7 +1950,7 @@ enums:
             description: Generatorraum
       rn_09_20_04:
         description: "Room for electrical transformers."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_TRA
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_TRA
         title: Transformer Room
         alt_descriptions:
           de:
@@ -1958,7 +1958,7 @@ enums:
             description: Transformatorenraum
       rn_09_20_05:
         description: "Room for telecom and low-voltage systems."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_COM
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_COM
         title: Communications Room
         alt_descriptions:
           de:
@@ -1966,7 +1966,7 @@ enums:
             description: Kommunikationsraum
       rn_09_20_06:
         description: "Staffed room for monitoring and operating building or IT systems."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_CTL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_CTL
         title: Control Room
         alt_descriptions:
           de:
@@ -1974,7 +1974,7 @@ enums:
             description: Leitstand
       rn_09_30_01:
         description: "Room for utility metering equipment."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_MMR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_MMR
         title: Meter Room
         alt_descriptions:
           de:
@@ -1982,7 +1982,7 @@ enums:
             description: Zählerraum
       rn_09_30_02:
         description: "Room for waste collection and handling."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_WST
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_WST
         title: Waste Room
         alt_descriptions:
           de:
@@ -1990,7 +1990,7 @@ enums:
             description: Abfallraum
       rn_09_30_03:
         description: "Vertical chute for transferring household waste to a central collection point."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_TEC_WSH
+        meaning: https://pragmaticbim.ch/c/room-name/RN_TEC_WSH
         title: Waste Chute
         alt_descriptions:
           de:
@@ -1998,7 +1998,7 @@ enums:
             description: Abfallschacht
       rn_10_10_01:
         description: "Room for general material storage."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_GEN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_GEN
         title: General Storage
         alt_descriptions:
           de:
@@ -2006,7 +2006,7 @@ enums:
             description: Allgemeiner Lagerraum
       rn_10_10_02:
         description: "Room for consumable supplies."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_SUP
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_SUP
         title: Supply Room
         alt_descriptions:
           de:
@@ -2014,7 +2014,7 @@ enums:
             description: Materialraum
       rn_10_10_03:
         description: "Storage for tools and equipment."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_EQP
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_EQP
         title: Equipment Storage
         alt_descriptions:
           de:
@@ -2022,7 +2022,7 @@ enums:
             description: Gerätelager
       rn_10_10_04:
         description: "Temporary storage at delivery point."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_ULD
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_ULD
         title: Unloading Storage
         alt_descriptions:
           de:
@@ -2030,7 +2030,7 @@ enums:
             description: Annahmelager
       rn_10_10_05:
         description: "Small room for cleaning supplies and equipment."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_JAN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_JAN
         title: Janitor Closet
         alt_descriptions:
           de:
@@ -2038,7 +2038,7 @@ enums:
             description: Hauswarteschrank
       rn_10_10_06:
         description: "Store for strollers and mobility aids off the lobby, off the escape route."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_STR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_STR
         title: Stroller Room
         alt_descriptions:
           de:
@@ -2046,7 +2046,7 @@ enums:
             description: Kinderwagenraum
       rn_10_10_07:
         description: "Enclosed outdoor storage room for garden tools and household goods."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_GSH
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_GSH
         title: Garden Shed
         alt_descriptions:
           de:
@@ -2054,7 +2054,7 @@ enums:
             description: Gartenhaus
       rn_10_20_01:
         description: "Room for document and record archives."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_ARC
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_ARC
         title: Archive Room
         alt_descriptions:
           de:
@@ -2062,7 +2062,7 @@ enums:
             description: Archivraum
       rn_10_20_02:
         description: "Room for incoming and outgoing mail."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_MAL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_MAL
         title: Mail Room
         alt_descriptions:
           de:
@@ -2070,7 +2070,7 @@ enums:
             description: Postraum
       rn_10_20_03:
         description: "Refrigerated storage room."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_COL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_COL
         title: Cold Storage
         alt_descriptions:
           de:
@@ -2078,7 +2078,7 @@ enums:
             description: Kühlraum
       rn_10_20_04:
         description: "Storage for laboratory materials and consumables."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_LAB
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_LAB
         title: Laboratory Storage
         alt_descriptions:
           de:
@@ -2086,7 +2086,7 @@ enums:
             description: Laborlager
       rn_10_20_05:
         description: "Storage for chemicals."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_CHM
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_CHM
         title: Chemical Storage
         alt_descriptions:
           de:
@@ -2094,7 +2094,7 @@ enums:
             description: Chemikalienlager
       rn_10_20_06:
         description: "Storage for hazardous materials."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_HAZ
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_HAZ
         title: Hazardous Material Storage
         alt_descriptions:
           de:
@@ -2102,7 +2102,7 @@ enums:
             description: Gefahrstofflager
       rn_10_20_07:
         description: "Storage for laboratory or material samples."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_SMP
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_SMP
         title: Sample Storage
         alt_descriptions:
           de:
@@ -2110,7 +2110,7 @@ enums:
             description: Probenlager
       rn_10_20_08:
         description: "Parcel locker room, distinct from the mail room and from personal lockers."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_STO_PCL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_STO_PCL
         title: Parcel Room
         alt_descriptions:
           de:
@@ -2118,7 +2118,7 @@ enums:
             description: Paketraum
       rn_11_10_01:
         description: "Exterior projecting platform accessed from inside."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_BLN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_BLN
         title: Balcony
         alt_descriptions:
           de:
@@ -2126,7 +2126,7 @@ enums:
             description: Balkon
       rn_11_10_02:
         description: "Exterior paved or decked platform."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_TRR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_TRR
         title: Terrace
         alt_descriptions:
           de:
@@ -2134,7 +2134,7 @@ enums:
             description: Terrasse
       rn_11_10_03:
         description: "Enclosed or semi-enclosed outdoor sitting area."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_PAT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_PAT
         title: Patio
         alt_descriptions:
           de:
@@ -2142,7 +2142,7 @@ enums:
             description: Innenhof
       rn_11_10_04:
         description: "Exterior balcony serving as an escape route."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_EBL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_EBL
         title: Escape Balcony
         alt_descriptions:
           de:
@@ -2150,7 +2150,7 @@ enums:
             description: Fluchtbalkon
       rn_11_10_05:
         description: "Occupiable flat-roof area intended for outdoor use."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_RTR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_RTR
         title: Roof Terrace
         alt_descriptions:
           de:
@@ -2158,7 +2158,7 @@ enums:
             description: Dachterrasse
       rn_11_10_06:
         description: "Walkable flat-roof area accessible only for facility management and inspection."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_RWM
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_RWM
         title: Maintenance Roof
         alt_descriptions:
           de:
@@ -2166,7 +2166,7 @@ enums:
             description: Wartungsdach
       rn_11_10_07:
         description: "Flat-roof or outdoor pad reserved for building-services equipment and plant."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_TEQ
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_TEQ
         title: Technical Plant Pad
         alt_descriptions:
           de:
@@ -2174,7 +2174,7 @@ enums:
             description: Technikaufstellfläche
       rn_11_10_08:
         description: "Vegetated flat-roof area modeled as outdoor space."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_GRN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_GRN
         title: Green Roof
         alt_descriptions:
           de:
@@ -2182,7 +2182,7 @@ enums:
             description: Gründach
       rn_11_10_09:
         description: "Recessed open outdoor room inside the building volume, distinct from a projecting balcony."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_LOG
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_LOG
         title: Loggia
         alt_descriptions:
           de:
@@ -2190,7 +2190,7 @@ enums:
             description: Loggia
       rn_11_20_01:
         description: "Landscaped outdoor area as space."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_GDN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_GDN
         title: Garden Area
         alt_descriptions:
           de:
@@ -2198,7 +2198,7 @@ enums:
             description: Gartenfläche
       rn_11_20_02:
         description: "Outdoor play area."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_PLY
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_PLY
         title: Playground
         alt_descriptions:
           de:
@@ -2206,7 +2206,7 @@ enums:
             description: Spielplatz
       rn_11_20_03:
         description: "Outdoor pool or water feature area."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_SPL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_SPL
         title: Pool Area
         alt_descriptions:
           de:
@@ -2214,7 +2214,7 @@ enums:
             description: Beckenfläche
       rn_11_20_04:
         description: "Multi-purpose area with temporary, planned water retention during heavy rainfall."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_RTN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_RTN
         title: Retention Area
         alt_descriptions:
           de:
@@ -2222,7 +2222,7 @@ enums:
             description: Retentionsfläche
       rn_11_30_01:
         description: "Covered exterior pedestrian route."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_CWK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_CWK
         title: Covered Walkway
         alt_descriptions:
           de:
@@ -2230,7 +2230,7 @@ enums:
             description: Überdachter Fussweg
       rn_11_30_02:
         description: "Covered exterior entrance structure."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_PRT
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_PRT
         title: Portico
         alt_descriptions:
           de:
@@ -2238,7 +2238,7 @@ enums:
             description: Portikus
       rn_11_40_01:
         description: "Open or external stair for outdoor vertical circulation."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_STR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_STR
         title: Exterior Stair
         alt_descriptions:
           de:
@@ -2246,7 +2246,7 @@ enums:
             description: Aussentreppe
       rn_11_40_02:
         description: "Outdoor vehicular circulation route as space, including access roads, driveways, and service roads."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_RD
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_RD
         title: Street
         alt_descriptions:
           de:
@@ -2254,7 +2254,7 @@ enums:
             description: Strasse
       rn_11_50_01:
         description: "Outdoor area for collecting and presenting bagged household waste."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_WCP
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_WCP
         title: Exterior Waste Collection Area
         alt_descriptions:
           de:
@@ -2262,7 +2262,7 @@ enums:
             description: Abfallsammelplatz Aussen
       rn_11_50_02:
         description: "Outdoor space allocated to an underground household-waste collection container."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_UWC
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_UWC
         title: Underground Waste Container
         alt_descriptions:
           de:
@@ -2270,7 +2270,7 @@ enums:
             description: Unterflurcontainer
       rn_11_60_01:
         description: "Outdoor area allocated to mailboxes and parcel lockers."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_OUT_MPL
+        meaning: https://pragmaticbim.ch/c/room-name/RN_OUT_MPL
         title: Exterior Mailbox and Parcel Locker Area
         alt_descriptions:
           de:
@@ -2278,7 +2278,7 @@ enums:
             description: Briefkasten- und Paketfachanlage Aussen
       rn_12_10_01:
         description: "Vertical service or circulation shaft."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_VOI_SHA
+        meaning: https://pragmaticbim.ch/c/room-name/RN_VOI_SHA
         title: Shaft
         alt_descriptions:
           de:
@@ -2286,7 +2286,7 @@ enums:
             description: Schacht
       rn_12_10_02:
         description: "Vertical building services riser."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_VOI_RIS
+        meaning: https://pragmaticbim.ch/c/room-name/RN_VOI_RIS
         title: Riser
         alt_descriptions:
           de:
@@ -2294,7 +2294,7 @@ enums:
             description: Steigzone
       rn_12_20_01:
         description: "Ceiling or floor service void."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_VOI_PLN
+        meaning: https://pragmaticbim.ch/c/room-name/RN_VOI_PLN
         title: Plenum
         alt_descriptions:
           de:
@@ -2302,7 +2302,7 @@ enums:
             description: Installationszwischenraum
       rn_12_20_02:
         description: "Non-accessible mechanical void."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_VOI_MCH
+        meaning: https://pragmaticbim.ch/c/room-name/RN_VOI_MCH
         title: Mechanical Void
         alt_descriptions:
           de:
@@ -2310,7 +2310,7 @@ enums:
             description: Technikhohlraum
       rn_12_20_03:
         description: "Non-occupiable air volume in the model."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_VOI_AIR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_VOI_AIR
         title: Air Space
         alt_descriptions:
           de:
@@ -2318,7 +2318,7 @@ enums:
             description: Luftraum
       rn_13_10_01:
         description: "Interior parking space for passenger cars."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_PRK_INT_CAR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_PRK_INT_CAR
         title: Interior Car Parking
         alt_descriptions:
           de:
@@ -2326,7 +2326,7 @@ enums:
             description: Parkplatz PKW Innen
       rn_13_10_02:
         description: "Interior parking space for trucks."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_PRK_INT_TRK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_PRK_INT_TRK
         title: Interior Truck Parking
         alt_descriptions:
           de:
@@ -2334,7 +2334,7 @@ enums:
             description: Parkplatz LKW Innen
       rn_13_10_03:
         description: "Interior parking space for bicycles."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_PRK_INT_BIK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_PRK_INT_BIK
         title: Interior Bicycle Parking
         alt_descriptions:
           de:
@@ -2342,7 +2342,7 @@ enums:
             description: Parkplatz Velo Innen
       rn_13_10_04:
         description: "Interior parking space for motorcycles."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_PRK_INT_MTO
+        meaning: https://pragmaticbim.ch/c/room-name/RN_PRK_INT_MTO
         title: Interior Motorcycle Parking
         alt_descriptions:
           de:
@@ -2350,7 +2350,7 @@ enums:
             description: Parkplatz Motorrad Innen
       rn_13_20_01:
         description: "Exterior parking space for passenger cars."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_PRK_EXT_CAR
+        meaning: https://pragmaticbim.ch/c/room-name/RN_PRK_EXT_CAR
         title: Exterior Car Parking
         alt_descriptions:
           de:
@@ -2358,7 +2358,7 @@ enums:
             description: Parkplatz PKW Aussen
       rn_13_20_02:
         description: "Exterior parking space for trucks."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_PRK_EXT_TRK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_PRK_EXT_TRK
         title: Exterior Truck Parking
         alt_descriptions:
           de:
@@ -2366,7 +2366,7 @@ enums:
             description: Parkplatz LKW Aussen
       rn_13_20_03:
         description: "Exterior parking space for bicycles."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_PRK_EXT_BIK
+        meaning: https://pragmaticbim.ch/c/room-name/RN_PRK_EXT_BIK
         title: Exterior Bicycle Parking
         alt_descriptions:
           de:
@@ -2374,7 +2374,7 @@ enums:
             description: Parkplatz Velo Aussen
       rn_13_20_04:
         description: "Exterior parking space for motorcycles."
-        meaning: https://example.org/abstract/building-space-name-classification/RN_PRK_EXT_MTO
+        meaning: https://pragmaticbim.ch/c/room-name/RN_PRK_EXT_MTO
         title: Exterior Motorcycle Parking
         alt_descriptions:
           de:

@@ -1,10 +1,10 @@
-@prefix rcp: <https://example.org/abstract/roof-covering-product/> .
+@prefix rcp: <https://pragmaticbim.ch/c/roof-covering-product/> .
 @prefix bkp: <https://example.org/ch/bkp/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractRoofCoveringProductsToBkpMapping a dcterms:Dataset ;
+map:roof-covering-products-to-bkp a dcterms:Dataset ;
   dcterms:title "Abstract roof covering products to BKP mapping"@en ;
   dcterms:title "Mapping abstrakter Dachbekleidungsprodukte nach BKP"@de ;
   dcterms:references rcp:scheme, bkp:scheme ;

@@ -1,10 +1,10 @@
-@prefix swp: <https://example.org/abstract/wall-separator-product/> .
+@prefix swp: <https://pragmaticbim.ch/c/wall-separator-product/> .
 @prefix kbobbm: <https://example.org/ch/kbob/ecobilans/baumat/2009-1-2022/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractWallSeparatorProductsToKbobEcobilansMapping a dcterms:Dataset ;
+map:wall-separator-products-to-kbob-ecobilans a dcterms:Dataset ;
   dcterms:title "Abstract wall separator products to KBOB ecobilans mapping"@en ;
   dcterms:title "Mapping abstrakter Wand-Trennelementprodukte nach KBOB Oekobilanz"@de ;
   dcterms:references swp:scheme, kbobbm:scheme ;

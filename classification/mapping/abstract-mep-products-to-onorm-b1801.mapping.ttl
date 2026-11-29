@@ -1,11 +1,11 @@
-@prefix mup: <https://example.org/abstract/mep-unit-product/> .
-@prefix mtp: <https://example.org/abstract/mep-terminal-product/> .
+@prefix mup: <https://pragmaticbim.ch/c/mep-unit-product/> .
+@prefix mtp: <https://pragmaticbim.ch/c/mep-terminal-product/> .
 @prefix onorm1801: <https://example.org/at/onorm-b1801/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractMepProductsToOnormB1801Mapping a dcterms:Dataset ;
+map:mep-products-to-onorm-b1801 a dcterms:Dataset ;
   dcterms:title "Abstract MEP products to ÖNORM B 1801 mapping"@en ;
   dcterms:title "Mapping abstrakter Gebaeudetechnikprodukte nach ÖNORM B 1801"@de ;
   dcterms:references mup:scheme, mtp:scheme, onorm1801:scheme ;

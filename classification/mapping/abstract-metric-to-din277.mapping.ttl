@@ -1,10 +1,10 @@
-@prefix met: <https://example.org/abstract/building-metric-definition/> .
+@prefix met: <https://pragmaticbim.ch/c/building-metric/> .
 @prefix din277: <https://example.org/din/277/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ex: <https://example.org/mapping/> .
+@prefix ex: <https://pragmaticbim.ch/m/> .
 
-ex:abstractMetricToDin277Mapping a dcterms:Dataset ;
+ex:metric-to-din277 a dcterms:Dataset ;
   dcterms:title "Abstract building metrics to DIN 277 mapping"@en ;
   dcterms:references met:scheme, din277:scheme ;
   dcterms:description "Close match between abstract building metrics and DIN 277 floor area and volume codes."@en .

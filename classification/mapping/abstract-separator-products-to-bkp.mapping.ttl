@@ -1,11 +1,11 @@
-@prefix swp: <https://example.org/abstract/wall-separator-product/> .
-@prefix ssp: <https://example.org/abstract/slab-separator-product/> .
+@prefix swp: <https://pragmaticbim.ch/c/wall-separator-product/> .
+@prefix ssp: <https://pragmaticbim.ch/c/slab-separator-product/> .
 @prefix bkp: <https://example.org/ch/bkp/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractSeparatorProductsToBkpMapping a dcterms:Dataset ;
+map:separator-products-to-bkp a dcterms:Dataset ;
   dcterms:title "Abstract separator products to BKP mapping"@en ;
   dcterms:title "Mapping abstrakter Trennelementprodukte nach BKP"@de ;
   dcterms:references swp:scheme, ssp:scheme, bkp:scheme ;

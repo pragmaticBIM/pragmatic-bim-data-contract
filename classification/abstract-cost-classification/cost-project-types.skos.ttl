@@ -1,7 +1,7 @@
-@prefix : <https://example.org/abstract/cost-project-type/> .
+@prefix : <https://pragmaticbim.ch/c/cost-project-type/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
 :scheme a skos:ConceptScheme ;
   skos:prefLabel "Abstract cost project types"@en ;
@@ -13,7 +13,7 @@
   dcterms:issued "2026-11-04" ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:source <https://github.com/simondilhas/pragmatic-bim-public-rules> ;
-  dcterms:references map:abstractCostGroupsToIcmsMapping ;
+  dcterms:references map:cost-groups-to-icms ;
   skos:definition "Project or sub-project types used as the first dimension of a cost report. Buildings (CPT-01) and civil engineering works (CPT-02 to CPT-19) share the same cost groups; cost sub-groups state the project types they apply to. Numbering is aligned with ICMS Level 1 project codes so that a full ICMS code can be formed by prepending the project type number."@en ;
   skos:definition "Projekt- oder Teilprojektarten als erste Dimension eines Kostenberichts. Gebäude (CPT-01) und Tiefbauwerke (CPT-02 bis CPT-19) teilen dieselben Kostengruppen; Kostenuntergruppen geben an, für welche Projektarten sie gelten. Die Nummerierung entspricht den ICMS-Projektcodes der Ebene 1, sodass ein vollständiger ICMS-Code durch Voranstellen der Projektartnummer gebildet werden kann."@de ;
   skos:scopeNote "Own wording. ICMS is referenced by code only through the cost groups to ICMS mapping bridge; no ICMS text is reproduced."@en ;

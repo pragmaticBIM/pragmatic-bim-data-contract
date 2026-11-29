@@ -1,4 +1,4 @@
-@prefix : <https://example.org/abstract/connection-functional-type/> .
+@prefix : <https://pragmaticbim.ch/c/connection-functional-type/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 

@@ -1,4 +1,4 @@
-@prefix met: <https://example.org/abstract/building-metric-definition/> .
+@prefix met: <https://pragmaticbim.ch/c/building-metric/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix pbs: <https://schema.pragmaticbim.ch/> .

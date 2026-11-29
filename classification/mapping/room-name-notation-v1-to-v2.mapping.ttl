@@ -1,10 +1,10 @@
-@prefix rn: <https://example.org/abstract/building-space-name-classification/> .
+@prefix rn: <https://pragmaticbim.ch/c/room-name/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ex: <https://example.org/mapping/> .
-@prefix v1: <https://example.org/abstract/building-space-name-classification/v1/notation/> .
+@prefix ex: <https://pragmaticbim.ch/m/> .
+@prefix v1: <https://pragmaticbim.ch/c/room-name/v1/notation/> .
 
-ex:roomNameNotationV1ToV2Mapping a dcterms:Dataset ;
+ex:room-name-notation-v1-to-v2 a dcterms:Dataset ;
   dcterms:title "Room name notation v1 to v2 mapping"@en ;
   dcterms:title "Mapping Raumnamen-Notation v1 nach v2"@de ;
   dcterms:references rn:scheme ;

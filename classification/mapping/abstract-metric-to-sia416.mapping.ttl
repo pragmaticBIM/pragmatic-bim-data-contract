@@ -1,10 +1,10 @@
-@prefix met: <https://example.org/abstract/building-metric-definition/> .
+@prefix met: <https://pragmaticbim.ch/c/building-metric/> .
 @prefix sia416: <https://example.org/sia/416/flaechen/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ex: <https://example.org/mapping/> .
+@prefix ex: <https://pragmaticbim.ch/m/> .
 
-ex:abstractMetricToSia416Mapping a dcterms:Dataset ;
+ex:metric-to-sia416 a dcterms:Dataset ;
   dcterms:title "Abstract building metrics to SIA 416 mapping"@en ;
   dcterms:references met:scheme, sia416:scheme ;
   dcterms:description "Close match between abstract building-level metrics and SIA 416 area/volume codes. Above/below ground scope variants have no SIA 416 equivalent."@en .

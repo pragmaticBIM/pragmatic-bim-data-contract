@@ -1,11 +1,11 @@
-@prefix mup: <https://example.org/abstract/mep-unit-product/> .
-@prefix mtp: <https://example.org/abstract/mep-terminal-product/> .
-@prefix func: <https://example.org/abstract/connection-functional-type/> .
+@prefix mup: <https://pragmaticbim.ch/c/mep-unit-product/> .
+@prefix mtp: <https://pragmaticbim.ch/c/mep-terminal-product/> .
+@prefix func: <https://pragmaticbim.ch/c/connection-functional-type/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:mepProductToConnectionFunctionalTypeMapping a dcterms:Dataset ;
+map:mep-product-to-connection-functional-type a dcterms:Dataset ;
   dcterms:title "MEP product to connection functional type mapping"@en ;
   dcterms:title "Mapping TGA-Produkte zu funktionalen Verbindungstypen"@de ;
   dcterms:references mup:scheme, mtp:scheme, func:scheme ;

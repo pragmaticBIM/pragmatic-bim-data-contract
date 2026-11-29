@@ -9,7 +9,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-ABSTRACT_BASE = "https://example.org/abstract/"
+ABSTRACT_BASE = "https://pragmaticbim.ch/c/"
 ISSUED = "2026-09-16"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
 SOURCE = "https://github.com/pragmaticBIM/pragmatic-bim-data-contract"

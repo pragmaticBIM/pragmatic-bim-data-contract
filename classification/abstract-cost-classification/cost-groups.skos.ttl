@@ -1,9 +1,9 @@
-@prefix : <https://example.org/abstract/cost-group/> .
-@prefix cpt: <https://example.org/abstract/cost-project-type/> .
+@prefix : <https://pragmaticbim.ch/c/cost-group/> .
+@prefix cpt: <https://pragmaticbim.ch/c/cost-project-type/> .
 @prefix pbs: <https://schema.pragmaticbim.ch/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
 :scheme a skos:ConceptScheme ;
   skos:prefLabel "Abstract cost groups"@en ;
@@ -15,7 +15,7 @@
   dcterms:issued "2026-11-04" ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:source <https://github.com/simondilhas/pragmatic-bim-public-rules> ;
-  dcterms:references map:abstractCostGroupsToIcmsMapping, map:abstractCostGroupsToEbkpHMapping, map:abstractCostGroupsToEbkpTMapping ;
+  dcterms:references map:cost-groups-to-icms, map:cost-groups-to-ebkp-h, map:cost-groups-to-ebkp-t ;
   skos:definition "Open life-cycle cost structure for buildings and civil engineering works. Level 2 categories (CG-1 acquisition to CG-6 end of life), Level 3 groups (CG-{C}-{GG}) and Level 4 sub-groups (CG-{C}-{GG}-{SSS}). Construction, renewal and maintenance share the same thirteen groups. Sub-groups with a B prefix apply to buildings, those with a C prefix to civil engineering works (see pbs:projectType); sub-groups without a letter apply to all project types. Codes 800 and above are own extensions without an ICMS sub-group equivalent."@en ;
   skos:definition "Offene Lebenszyklus-Kostengliederung für Hochbau und Tiefbau. Kategorien der Ebene 2 (CG-1 Erwerb bis CG-6 Lebensende), Gruppen der Ebene 3 (CG-{C}-{GG}) und Untergruppen der Ebene 4 (CG-{C}-{GG}-{SSS}). Erstellung, Erneuerung und Instandhaltung teilen dieselben dreizehn Gruppen. Untergruppen mit Präfix B gelten für Gebäude, mit Präfix C für Tiefbauwerke (siehe pbs:projectType); Untergruppen ohne Buchstaben gelten für alle Projektarten. Codes ab 800 sind eigene Erweiterungen ohne ICMS-Untergruppe."@de ;
   skos:scopeNote "Own wording; group and sub-group numbering is aligned with ICMS 3 so that matches are exact by design. ICMS, eBKP-H and eBKP-T are referenced by code only in the mapping bridges; no third-party titles or definitions are reproduced. Level 4 sub-groups are provided for construction and acquisition; renewal and maintenance reuse the construction sub-group codes, operation and end of life stop at Level 3."@en ;

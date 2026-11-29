@@ -1,6 +1,6 @@
-@prefix : <https://example.org/abstract/ceiling-covering-product/> .
+@prefix : <https://pragmaticbim.ch/c/ceiling-covering-product/> .
 @prefix kbobbm: <https://example.org/ch/kbob/ecobilans/baumat/2009-1-2022/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -14,7 +14,7 @@
   dcterms:issued "2026-06-30" ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:source <https://github.com/pragmaticBIM/pragmatic-bim-data-contract> ;
-  dcterms:references map:abstractCeilingCoveringProductsToKbobEcobilansMapping, kbobbm:scheme ;
+  dcterms:references map:ceiling-covering-products-to-kbob-ecobilans, kbobbm:scheme ;
   skos:scopeNote "Embodied carbon: resolve product notation via the referenced KBOB ecobilans mapping bridge (skos:closeMatch on layer narrowers where present; skos:relatedMatch on parent composites). Links KBOB Baumaterialien row notations only; obtain indicator values from the official KBOB ecobilans dataset."@en ;
   skos:scopeNote "Graue Emissionen: Produktnotation ueber referenzierte KBOB-Oekobilanz-Mapping-Bruecke aufloesen (skos:closeMatch auf Schicht-narrower; skos:relatedMatch auf Eltern-Verbundprodukte). Verknuepft nur KBOB-Baumaterialien-Zeilennotationen; Kennwerte aus offiziellem KBOB-Oekobilanzdatensatz beziehen."@de ;
   skos:definition "Product-type classification for ceiling linings and suspended ceiling systems. For catalog, specification, and cost workflows; pair with abstract material classification for dominant substance."@en ;

@@ -1,10 +1,10 @@
-@prefix met: <https://example.org/abstract/building-metric-definition/> .
+@prefix met: <https://pragmaticbim.ch/c/building-metric/> .
 @prefix rics: <https://example.org/rics/ipms/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ex: <https://example.org/mapping/> .
+@prefix ex: <https://pragmaticbim.ch/m/> .
 
-ex:abstractMetricToRicsIpmsMapping a dcterms:Dataset ;
+ex:metric-to-rics-ipms a dcterms:Dataset ;
   dcterms:title "Abstract building metrics to RICS IPMS mapping"@en ;
   dcterms:references met:scheme, rics:scheme ;
   dcterms:description "Close match between abstract building metrics and RICS IPMS area concepts."@en .

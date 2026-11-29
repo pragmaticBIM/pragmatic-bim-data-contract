@@ -1,10 +1,10 @@
-@prefix ssp: <https://example.org/abstract/slab-separator-product/> .
+@prefix ssp: <https://pragmaticbim.ch/c/slab-separator-product/> .
 @prefix kbobbm: <https://example.org/ch/kbob/ecobilans/baumat/2009-1-2022/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractSlabSeparatorProductsToKbobEcobilansMapping a dcterms:Dataset ;
+map:slab-separator-products-to-kbob-ecobilans a dcterms:Dataset ;
   dcterms:title "Abstract slab separator products to KBOB ecobilans mapping"@en ;
   dcterms:title "Mapping abstrakter Deckenplatten-Trennelementprodukte nach KBOB Oekobilanz"@de ;
   dcterms:references ssp:scheme, kbobbm:scheme ;

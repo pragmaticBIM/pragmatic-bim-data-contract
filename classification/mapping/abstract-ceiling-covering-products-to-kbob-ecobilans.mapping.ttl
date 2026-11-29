@@ -1,10 +1,10 @@
-@prefix ccp: <https://example.org/abstract/ceiling-covering-product/> .
+@prefix ccp: <https://pragmaticbim.ch/c/ceiling-covering-product/> .
 @prefix kbobbm: <https://example.org/ch/kbob/ecobilans/baumat/2009-1-2022/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:abstractCeilingCoveringProductsToKbobEcobilansMapping a dcterms:Dataset ;
+map:ceiling-covering-products-to-kbob-ecobilans a dcterms:Dataset ;
   dcterms:title "Abstract ceiling covering products to KBOB ecobilans mapping"@en ;
   dcterms:title "Mapping abstrakter Deckenbekleidungsprodukte nach KBOB Oekobilanz"@de ;
   dcterms:references ccp:scheme, kbobbm:scheme ;

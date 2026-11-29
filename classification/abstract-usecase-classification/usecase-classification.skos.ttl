@@ -1,4 +1,4 @@
-@prefix : <https://example.org/ch/abstract-usecase/> .
+@prefix : <https://pragmaticbim.ch/c/usecase/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 

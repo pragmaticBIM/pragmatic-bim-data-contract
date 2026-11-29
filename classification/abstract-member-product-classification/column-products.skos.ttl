@@ -1,6 +1,6 @@
-@prefix : <https://example.org/abstract/column-product/> .
+@prefix : <https://pragmaticbim.ch/c/column-product/> .
 @prefix pbs: <https://schema.pragmaticbim.ch/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
@@ -17,7 +17,7 @@
   dcterms:modified "2026-09-16"^^xsd:date ;
   dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:source <https://github.com/pragmaticBIM/pragmatic-bim-data-contract> ;
-  dcterms:references map:elementplanElementsToProductsMapping ;
+  dcterms:references map:elementplan-elements-to-products ;
   skos:definition "Product-type classification for vertical load-bearing members (columns and posts) by dominant construction material. Used to attach baseline unit prices and embodied carbon references to the column element of the pragmaticBIM Elementplan."@en ;
   skos:definition "Produkttyp-Klassifikation für vertikale Tragglieder (Stützen und Pfosten) nach dominierendem Baustoff. Dient der Zuordnung von Basis-Einheitspreisen und Referenzen für graue Emissionen zum Stützenbauteil des pragmaticBIM Elementplans."@de ;
   skos:scopeNote "Assign one concept per column element. Baseline cost is priced per m3 of gross member volume (Qto_ColumnBaseQuantities.GrossVolume). Covers architectural (ARC-COLUMN) and structural column elements; distinct from wall separator products (SWP) used for walls."@en ;

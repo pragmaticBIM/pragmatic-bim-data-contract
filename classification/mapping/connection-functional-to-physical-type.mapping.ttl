@@ -1,10 +1,10 @@
-@prefix func: <https://example.org/abstract/connection-functional-type/> .
+@prefix func: <https://pragmaticbim.ch/c/connection-functional-type/> .
 @prefix phys: <https://schema.pragmaticbim.ch/ConnectionPhysicalType/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix map: <https://example.org/mapping/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
 
-map:connectionFunctionalToPhysicalTypeMapping a dcterms:Dataset ;
+map:connection-functional-to-physical-type a dcterms:Dataset ;
   dcterms:title "Connection functional type to physical type mapping"@en ;
   dcterms:title "Mapping funktionaler Verbindungstypen zu physischen Typen"@de ;
   dcterms:references func:scheme ;

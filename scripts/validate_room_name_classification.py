@@ -21,8 +21,8 @@ from room_name_data import (  # noqa: E402
     enum_key_from_notation,
 )
 
-EX = Namespace("https://example.org/mapping/")
-RN = Namespace("https://example.org/abstract/building-space-name-classification/")
+EX = Namespace("https://pragmaticbim.ch/m/")
+RN = Namespace("https://pragmaticbim.ch/c/room-name/")
 
 MAPPING = REPO_ROOT / "classification/mapping/abstract-room-name-to-space-activity.mapping.ttl"
 ACT_SKOS = REPO_ROOT / "classification/abstract-room-classification/building_space-activity-classification-en.skos.ttl"

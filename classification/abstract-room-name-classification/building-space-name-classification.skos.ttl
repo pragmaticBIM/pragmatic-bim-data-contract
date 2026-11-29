@@ -1,4 +1,4 @@
-@prefix : <https://example.org/abstract/building-space-name-classification/> .
+@prefix : <https://pragmaticbim.ch/c/room-name/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 

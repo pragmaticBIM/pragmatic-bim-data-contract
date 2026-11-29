@@ -13,7 +13,7 @@ KBOB_PATH = REPO_ROOT / "classification/mapping/kbob-document-types.skos.ttl"
 OUT_PATH = REPO_ROOT / "classification/mapping/kbob-document-types-to-document-function.mapping.ttl"
 
 KBOB_NS = "https://example.org/ch/kbob/document-types/2016/"
-DOCFN_NS = "https://example.org/ch/document-function/"
+DOCFN_NS = "https://pragmaticbim.ch/c/document-function/"
 
 # Longest-prefix wins. Values: (predicate, [docfn local names]).
 PREFIX_RULES: dict[str, tuple[str, list[str]]] = {
@@ -126,12 +126,12 @@ def render_ttl(leaves: list[str]) -> str:
 
     lines = [
         "@prefix kbob: <https://example.org/ch/kbob/document-types/2016/> .",
-        "@prefix docfn: <https://example.org/ch/document-function/> .",
+        "@prefix docfn: <https://pragmaticbim.ch/c/document-function/> .",
         "@prefix skos: <http://www.w3.org/2004/02/skos/core#> .",
         "@prefix dcterms: <http://purl.org/dc/terms/> .",
-        "@prefix map: <https://example.org/mapping/> .",
+        "@prefix map: <https://pragmaticbim.ch/m/> .",
         "",
-        "map:kbobDocumentTypesToDocumentFunctionMapping a dcterms:Dataset ;",
+        "map:kbob-document-types-to-document-function a dcterms:Dataset ;",
         '  dcterms:title "KBOB document types to document function mapping"@en ;',
         '  dcterms:title "Mapping KBOB-Dokumenttypen zur Dokumentfunktion"@de ;',
         '  dcterms:title "Mapping types de documents KBOB vers fonction documentaire"@fr ;',
