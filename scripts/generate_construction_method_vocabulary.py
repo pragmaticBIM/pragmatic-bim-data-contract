@@ -77,12 +77,6 @@ STEP_KEYS = {
     "checklist", "tolerances", "hold_point", "meets",
 }
 LANGS = ("en", "de", "fr", "it")
-STEP_SEQUENCE_PREFIX = {
-    "en": "Steps",
-    "de": "Schritte",
-    "fr": "Étapes",
-    "it": "Fasi",
-}
 
 
 @dataclass(frozen=True)
@@ -406,11 +400,6 @@ class Validator:
             self.error(where, f"primary product {data['product']!r} is never added by a step")
 
 
-def step_sequence(method: Method, lang: str) -> str:
-    labels = [f"{i}. {step['label'][lang]}" for i, step in enumerate(method.steps, start=1)]
-    return f"{STEP_SEQUENCE_PREFIX[lang]}: " + "; ".join(labels) + "."
-
-
 def render_skos(methods: list[Method]) -> str:
     lines = [
         f"@prefix : <{CM_NS}> .",
@@ -473,8 +462,7 @@ def render_skos(methods: list[Method]) -> str:
             lines.append(f'  skos:prefLabel "{ttl_escape(data["label"][lang])}"@{lang} ;')
         for lang in LANGS:
             lines.append(f'  skos:definition "{ttl_escape(data["definition"][lang])}"@{lang} ;')
-        for lang in LANGS:
-            lines.append(f'  skos:scopeNote "{ttl_escape(step_sequence(method, lang))}"@{lang} ;')
+        # No concept scopeNote: step sequences live only in the Reference method YAML.
         lines.append(f'  dcterms:identifier "{method.slug}" .')
     return "\n".join(lines) + "\n"
 
