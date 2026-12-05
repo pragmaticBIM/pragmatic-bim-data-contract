@@ -90,6 +90,18 @@ vocabularies:
     path: abstract-separator-product-classification/wall-separator-products.skos.ttl
     title: Abstract wall separator products
 
+  - slug: construction-method
+    path: abstract-construction-method-classification/construction-methods.skos.ttl
+    title: Abstract construction methods
+
+  - slug: trade
+    path: abstract-trade-classification/trades.skos.ttl
+    title: Abstract construction trades
+
+  - slug: tolerance
+    path: abstract-tolerance-classification/tolerances.skos.ttl
+    title: Abstract construction tolerances
+
   - slug: kbob-ecobilans-baumat
     path: mapping/kbob-ecobilans-baumat.skos.ttl
     title: KBOB ecobilans construction materials
@@ -422,3 +434,11 @@ mappings:
   - slug: site-conditions-to-connection-functional-type
     path: mapping/abstract-site-conditions-to-connection-functional-type.mapping.ttl
     title: Site conditions to connection functional type mapping
+
+  - slug: construction-methods-to-products
+    path: mapping/construction-methods-to-products.mapping.ttl
+    title: Construction methods to products mapping
+
+  - slug: construction-methods-to-elements
+    path: mapping/construction-methods-to-elements.mapping.ttl
+    title: Construction methods to elements mapping

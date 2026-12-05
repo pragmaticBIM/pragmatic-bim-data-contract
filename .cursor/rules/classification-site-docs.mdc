@@ -41,6 +41,7 @@ Run these **before** `build_site.py` when their inputs changed:
 | KBOB ecobilans Excel | `python scripts/generate_kbob_ecobilans_vocabulary.py` |
 | armasuisse room list | `python scripts/generate_armasuisse_room_name_mapping.py` |
 | Cost groups / ICMS / eBKP mappings | `python scripts/generate_cost_group_vocabulary.py` |
+| Construction method YAML | `python scripts/generate_construction_method_vocabulary.py` |
 
 ## Common failure
 

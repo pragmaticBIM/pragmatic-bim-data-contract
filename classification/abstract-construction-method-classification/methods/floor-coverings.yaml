@@ -1,0 +1,717 @@
+# Construction methods for floor covering products (FCP-*), including screeds and system floors.
+
+templates:
+  substrate-check: &substrate-check
+    id: substrate-check
+    label:
+      en: Substrate check
+      de: Untergrundprüfung
+      fr: Contrôle du support
+      it: Controllo del supporto
+    requires: [screed-dry]
+    produces: [substrate-accepted]
+    checklist:
+      - en: Residual moisture measured and within the limit for the covering
+        de: Restfeuchte gemessen und innerhalb des Grenzwerts für den Belag
+        fr: Humidité résiduelle mesurée et dans la limite pour le revêtement
+        it: Umidità residua misurata e entro il limite per la pavimentazione
+      - en: Flatness, strength, and cleanliness of the screed checked
+        de: Ebenheit, Festigkeit und Sauberkeit des Unterlagsbodens geprüft
+        fr: Planéité, résistance et propreté de la chape contrôlées
+        it: Planarità, resistenza e pulizia del massetto controllate
+    tolerances: [flatness]
+    hold_point:
+      en: Substrate accepted in writing before the covering is laid
+      de: Untergrund vor dem Verlegen schriftlich abgenommen
+      fr: Support réceptionné par écrit avant la pose du revêtement
+      it: Supporto accettato per iscritto prima della posa della pavimentazione
+
+  priming: &priming
+    id: priming
+    label:
+      en: Prime and level
+      de: Grundieren und Spachteln
+      fr: Primaire et ragréage
+      it: Primer e livellamento
+    requires: [substrate-accepted]
+    produces: [substrate-prepared]
+    checklist:
+      - en: Primer and levelling compound applied where needed
+        de: Grundierung und Ausgleichsmasse wo nötig aufgetragen
+        fr: Primaire et ragréage appliqués où nécessaire
+        it: Primer e malta livellante applicati dove necessario
+    tolerances: [flatness]
+
+  skirting: &skirting
+    id: skirting
+    label:
+      en: Skirting and transitions
+      de: Sockelleisten und Übergänge
+      fr: Plinthes et transitions
+      it: Zoccolini e raccordi
+    produces: [floor-complete]
+    checklist:
+      - en: Skirting fixed, transition and movement profiles at doors
+        de: Sockelleisten befestigt, Übergangs- und Bewegungsprofile an Türen
+        fr: Plinthes fixées, profilés de transition et de dilatation aux portes
+        it: Zoccolini fissati, profili di raccordo e di dilatazione alle porte
+      - en: Floor protected until handover
+        de: Boden bis zur Übergabe geschützt
+        fr: Sol protégé jusqu'à la remise
+        it: Pavimento protetto fino alla consegna
+
+  tile-lay: &tile-lay
+    id: lay
+    label:
+      en: Lay in adhesive
+      de: Im Kleber verlegen
+      fr: Pose au mortier-colle
+      it: Posa in colla
+    requires: [substrate-prepared]
+    produces: [covering-laid]
+    checklist:
+      - en: Waterproofing in wet areas before tiling
+        de: Abdichtung in Nassbereichen vor dem Verlegen
+        fr: Étanchéité dans les zones humides avant la pose
+        it: Impermeabilizzazione nelle zone umide prima della posa
+      - en: Full adhesive bed, joint layout as in the laying plan
+        de: Vollflächiges Kleberbett, Fugenbild gemäss Verlegeplan
+        fr: Lit de colle plein, calepinage selon le plan de pose
+        it: Letto di colla a pieno, schema dei giunti secondo il piano di posa
+      - en: Movement joints over screed joints and at edges
+        de: Bewegungsfugen über Unterlagsbodenfugen und an Rändern
+        fr: Joints de dilatation au-dessus des joints de chape et en périphérie
+        it: Giunti di dilatazione sopra i giunti del massetto e ai bordi
+    tolerances: [flatness, joint-width, slope]
+
+  grout: &grout
+    id: grout
+    label:
+      en: Grout and seal
+      de: Verfugen und Versiegeln
+      fr: Jointoiement et étanchéité
+      it: Stuccatura e sigillatura
+    requires: [covering-laid]
+    produces: [covering-finished]
+    checklist:
+      - en: Joints grouted, movement joints sealed elastically
+        de: Fugen verfugt, Bewegungsfugen elastisch geschlossen
+        fr: Joints jointoyés, joints de dilatation fermés élastiquement
+        it: Giunti stuccati, giunti di dilatazione chiusi elasticamente
+
+  resilient-lay: &resilient-lay
+    id: lay
+    label:
+      en: Lay and bond
+      de: Verlegen und Kleben
+      fr: Pose et collage
+      it: Posa e incollaggio
+    requires: [substrate-prepared]
+    produces: [covering-laid]
+    checklist:
+      - en: Material acclimatised in the room before laying
+        de: Material vor dem Verlegen im Raum akklimatisiert
+        fr: Matériau acclimaté dans le local avant la pose
+        it: Materiale acclimatato nel locale prima della posa
+      - en: Adhesive suited to the covering and underfloor heating
+        de: Kleber passend zu Belag und Fussbodenheizung
+        fr: Colle adaptée au revêtement et au chauffage par le sol
+        it: Colla adatta al rivestimento e al riscaldamento a pavimento
+    tolerances: [joint-width]
+
+  screed-insulation: &screed-insulation
+    id: insulation
+    label:
+      en: Insulation and edge strips
+      de: Dämmung und Randstreifen
+      fr: Isolation et bandes périphériques
+      it: Isolamento e fasce perimetrali
+    requires: [rough-construction-dry]
+    trades: [insulation]
+    produces: [insulation-laid]
+    checklist:
+      - en: Thermal and impact sound insulation laid tight, joints offset
+        de: Wärme- und Trittschalldämmung dicht gestossen, Fugen versetzt
+        fr: Isolation thermique et phonique posée jointive, joints décalés
+        it: Isolamento termico e al calpestio posato a contatto, giunti sfalsati
+      - en: Edge strips at all walls and penetrations
+        de: Randdämmstreifen an allen Wänden und Durchdringungen
+        fr: Bandes périphériques à tous les murs et pénétrations
+        it: Fasce perimetrali a tutte le pareti e penetrazioni
+      - en: Separation layer laid with lapped joints
+        de: Trennlage mit überlappten Stössen verlegt
+        fr: Couche de désolidarisation posée avec joints chevauchés
+        it: Strato di separazione posato con sormonti
+    meets: [requirement/sia-181]
+
+  screed-pour: &screed-pour
+    id: pour
+    label:
+      en: Place screed
+      de: Unterlagsboden einbringen
+      fr: Mise en place de la chape
+      it: Getto del massetto
+    produces: [screed-placed]
+    checklist:
+      - en: Screed thickness as specified, joints cut as in the joint plan
+        de: Dicke gemäss Vorgabe, Fugen gemäss Fugenplan geschnitten
+        fr: Épaisseur de chape selon prescription, joints coupés selon le plan de joints
+        it: Spessore del massetto secondo progetto, giunti tagliati secondo il piano dei giunti
+    tolerances: [levelness, flatness, slope]
+    meets: [requirement/sia-251]
+
+  screed-dry-out: &screed-dry-out
+    id: dry-out
+    label:
+      en: Dry out
+      de: Austrocknen
+      fr: Séchage
+      it: Essiccazione
+    produces: [screed-complete]
+    checklist:
+      - en: Room ventilated, screed protected from draughts and direct sun
+        de: Raum gelüftet, Unterlagsboden vor Zugluft und direkter Sonne geschützt
+        fr: Local aéré, chape protégée des courants d'air et du soleil direct
+        it: Locale aerato, massetto protetto da correnti d'aria e sole diretto
+
+  system-floor-pedestals: &system-floor-pedestals
+    id: pedestals
+    label:
+      en: Pedestals
+      de: Stützen
+      fr: Plots
+      it: Piedini
+    requires: [rough-construction-dry]
+    trades: [surveying]
+    produces: [pedestals-set]
+    checklist:
+      - en: Pedestals bonded to the slab on the grid and set to height
+        de: Stützen im Raster auf die Decke geklebt und auf Höhe eingestellt
+        fr: Plots collés sur la dalle selon le treillis et réglés en hauteur
+        it: Piedini incollati sulla soletta secondo la griglia e regolati in altezza
+      - en: Edge sealing strips at walls
+        de: Randdichtstreifen an Wänden
+        fr: Bandes d'étanchéité périphériques aux murs
+        it: Fasce di tenuta perimetrali alle pareti
+    tolerances: [levelness]
+
+  system-floor-services: &system-floor-services
+    id: services
+    label:
+      en: Services in the void
+      de: Installationen im Hohlraum
+      fr: Installations dans le vide
+      it: Impianti nel vano
+    requires: [pedestals-set]
+    trades: [electrical, hvac]
+    produces: [void-services-installed]
+    checklist:
+      - en: Cables and ducts routed clear of the pedestals
+        de: Kabel und Kanäle frei von den Stützen geführt
+        fr: Câbles et gaines posés hors des plots
+        it: Cavi e canali posati liberamente dai piedini
+    hold_point:
+      en: Services in the void inspected before the floor is closed
+      de: Installationen im Hohlraum vor dem Schliessen abgenommen
+      fr: Installations dans le vide réceptionnées avant la fermeture du plancher
+      it: Impianti nel vano collaudati prima della chiusura del pavimento
+
+methods:
+  - id: method/bonded-screed
+    label:
+      en: Bonded screed
+      de: Verbundestrich
+      fr: Chape adhérente
+      it: Massetto aderente
+    definition:
+      en: Cement screed bonded directly to the prepared structural slab.
+      de: Zementunterlagsboden direkt auf die vorbereitete Rohdecke verbunden.
+      fr: Chape ciment adhérente directement sur la dalle brute préparée.
+      it: Massetto cementizio aderente direttamente sulla soletta grezza preparata.
+    product: product/fcp-screed-bonded
+    trade: screed
+    result: element/architecture-floor-covering
+    steps:
+      - id: prepare
+        label:
+          en: Prepare slab
+          de: Rohdecke vorbereiten
+          fr: Préparer la dalle
+          it: Preparare la soletta
+        requires: [rough-construction-dry]
+        produces: [slab-prepared]
+        checklist:
+          - en: Slab surface roughened, cleaned, and pre-wetted
+            de: Deckenoberfläche aufgeraut, gereinigt und vorgenässt
+            fr: Surface de dalle rendue rugueuse, nettoyée et préhumidifiée
+            it: Superficie della soletta irruvidita, pulita e preumidificata
+          - en: Bonding slurry applied immediately before the screed
+            de: Haftschlämme unmittelbar vor dem Einbringen aufgetragen
+            fr: Couche d'accrochage appliquée immédiatement avant la chape
+            it: Boiacca di aderenza applicata immediatamente prima del massetto
+      - <<: *screed-pour
+        requires: [slab-prepared]
+        adds: [product/fcp-screed-bonded]
+      - <<: *screed-dry-out
+        requires: [screed-placed]
+
+  - id: method/floating-screed
+    label:
+      en: Floating screed
+      de: Schwimmender Unterlagsboden
+      fr: Chape flottante
+      it: Massetto galleggiante
+    definition:
+      en: Screed laid on thermal and impact sound insulation, separated from walls by edge strips.
+      de: Unterlagsboden auf Wärme- und Trittschalldämmung, durch Randstreifen von den Wänden getrennt.
+      fr: Chape sur isolation thermique et phonique, désolidarisée des murs par bandes périphériques.
+      it: Massetto su isolamento termico e al calpestio, separato dalle pareti con fasce perimetrali.
+    product: product/fcp-screed-floating
+    trade: screed
+    result: element/architecture-floor-covering
+    steps:
+      - *screed-insulation
+      - <<: *screed-pour
+        requires: [insulation-laid]
+        adds: [product/fcp-screed-floating]
+      - <<: *screed-dry-out
+        requires: [screed-placed]
+
+  - id: method/heated-screed
+    label:
+      en: Heated screed
+      de: Heizunterlagsboden
+      fr: Chape chauffante
+      it: Massetto riscaldato
+    definition:
+      en: Floating screed with embedded underfloor heating pipes, dried out by a controlled heating-up programme.
+      de: Schwimmender Unterlagsboden mit eingebetteten Fussbodenheizungsrohren, mit kontrolliertem Aufheizprogramm getrocknet.
+      fr: Chape flottante avec tubes de chauffage par le sol noyés, séchée par un protocole de mise en chauffe contrôlé.
+      it: Massetto galleggiante con tubi di riscaldamento a pavimento annegati, essiccato con protocollo di riscaldamento controllato.
+    product: product/fcp-screed-heated
+    trade: screed
+    result: element/architecture-floor-covering
+    steps:
+      - *screed-insulation
+      - id: heating-pipes
+        label:
+          en: Heating pipes
+          de: Heizrohre
+          fr: Tubes de chauffage
+          it: Tubi di riscaldamento
+        requires: [insulation-laid]
+        trades: [hvac]
+        produces: [pipes-laid]
+        checklist:
+          - en: Pipes fixed at the designed spacing per circuit
+            de: Rohre im geplanten Verlegeabstand je Heizkreis befestigt
+            fr: Tubes fixés à l'écartement prévu par circuit
+            it: Tubi fissati alla distanza di posa prevista per circuito
+        hold_point:
+          en: Pressure test passed and kept under pressure during the pour
+          de: Druckprobe bestanden, Rohre beim Einbringen unter Druck
+          fr: Essai de pression réussi, tubes sous pression pendant le coulage
+          it: Prova di pressione superata, tubi in pressione durante il getto
+      - <<: *screed-pour
+        requires: [pipes-laid]
+        adds: [product/fcp-screed-heated]
+      - <<: *screed-dry-out
+        requires: [screed-placed]
+        label:
+          en: Heating-up programme
+          de: Aufheizprotokoll
+          fr: Protocole de mise en chauffe
+          it: Protocollo di riscaldamento
+        trades: [hvac]
+        checklist:
+          - en: Heating-up programme run and recorded before covering
+            de: Aufheizprogramm vor dem Belegen durchgeführt und protokolliert
+            fr: Protocole de mise en chauffe exécuté et consigné avant le revêtement
+            it: Protocollo di riscaldamento eseguito e registrato prima della pavimentazione
+
+  - id: method/ceramic-tile-floor
+    label:
+      en: Ceramic tile floor
+      de: Keramischer Bodenbelag
+      fr: Revêtement de sol céramique
+      it: Pavimentazione ceramica
+    definition:
+      en: Ceramic or porcelain tiles laid in thin-bed adhesive on screed, grouted and sealed.
+      de: Keramik- oder Feinsteinzeugplatten im Dünnbett auf Unterlagsboden verlegt, verfugt und versiegelt.
+      fr: Carreaux céramiques ou grès cérame posés en couche mince sur chape, jointoyés et étanchés.
+      it: Piastrelle ceramiche o gres porcellanato posate a letto sottile sul massetto, stuccate e sigillate.
+    product: product/fcp-ceramic-tile
+    trade: tiling
+    result:
+      - element/architecture-floor-covering
+      - element/architecture-floor-covering-exterior
+    steps:
+      - *substrate-check
+      - *priming
+      - <<: *tile-lay
+        adds: [product/fcp-ceramic-tile]
+        meets: [requirement/sia-248]
+      - *grout
+      - <<: *skirting
+        requires: [covering-finished]
+
+  - id: method/natural-stone-floor
+    label:
+      en: Natural stone floor
+      de: Natursteinboden
+      fr: Sol en pierre naturelle
+      it: Pavimento in pietra naturale
+    definition:
+      en: Natural stone slabs laid in adhesive or mortar bed, grouted and impregnated.
+      de: Natursteinplatten im Kleber- oder Mörtelbett verlegt, verfugt und imprägniert.
+      fr: Dalles en pierre naturelle posées au mortier-colle ou au mortier, jointoyées et imprégnées.
+      it: Lastre in pietra naturale posate in colla o malta, stuccate e impregnate.
+    product: product/fcp-natural-stone
+    trade: stone
+    result:
+      - element/architecture-floor-covering
+      - element/architecture-floor-covering-exterior
+    steps:
+      - *substrate-check
+      - *priming
+      - <<: *tile-lay
+        adds: [product/fcp-natural-stone]
+      - <<: *grout
+        checklist:
+          - en: Joints grouted, stone impregnated as specified
+            de: Fugen verfugt, Stein gemäss Vorgabe imprägniert
+            fr: Joints jointoyés, pierre imprégnée selon prescription
+            it: Giunti stuccati, pietra impregnata secondo progetto
+      - <<: *skirting
+        requires: [covering-finished]
+
+  - id: method/artificial-stone-floor
+    label:
+      en: Artificial stone floor
+      de: Kunststeinboden
+      fr: Sol en pierre artificielle
+      it: Pavimento in pietra artificiale
+    definition:
+      en: Terrazzo or artificial stone tiles laid in adhesive or mortar bed, grouted, ground, and sealed.
+      de: Terrazzo- oder Kunststeinplatten im Kleber- oder Mörtelbett verlegt, verfugt, geschliffen und versiegelt.
+      fr: Carreaux en terrazzo ou pierre artificielle posés au mortier-colle ou au mortier, jointoyés, meulés et scellés.
+      it: Piastrelle in terrazzo o pietra artificiale posate in colla o malta, stuccate, levigate e sigillate.
+    product: product/fcp-artificial-stone
+    trade: tiling
+    result:
+      - element/architecture-floor-covering
+      - element/architecture-floor-covering-exterior
+    steps:
+      - *substrate-check
+      - *priming
+      - <<: *tile-lay
+        adds: [product/fcp-artificial-stone]
+      - <<: *grout
+        checklist:
+          - en: Joints grouted, surface ground and sealed where specified
+            de: Fugen verfugt, Oberfläche wo vorgegeben geschliffen und versiegelt
+            fr: Joints jointoyés, surface meulée et scellée où prescrit
+            it: Giunti stuccati, superficie levigata e sigillata dove prescritto
+      - <<: *skirting
+        requires: [covering-finished]
+
+  - id: method/parquet-floor
+    label:
+      en: Parquet floor
+      de: Parkett
+      fr: Parquet
+      it: Parquet
+    definition:
+      en: Solid or engineered wood parquet glued to screed, sanded and finished.
+      de: Massiv- oder Mehrschichtparkett auf Unterlagsboden geklebt, geschliffen und behandelt.
+      fr: Parquet massif ou multicouche collé sur chape, poncé et traité.
+      it: Parquet massiccio o multistrato incollato sul massetto, levigato e trattato.
+    product: product/fcp-parquet
+    trade: flooring
+    result: element/architecture-floor-covering
+    steps:
+      - *substrate-check
+      - *priming
+      - <<: *resilient-lay
+        adds: [product/fcp-parquet]
+        checklist:
+          - en: Parquet acclimatised, room humidity within limits
+            de: Parkett akklimatisiert, Raumfeuchte innerhalb der Grenzwerte
+            fr: Parquet acclimaté, humidité du local dans les limites
+            it: Parquet acclimatato, umidità del locale entro i limiti
+          - en: Expansion gap left at walls
+            de: Dehnfuge an den Wänden belassen
+            fr: Joint de dilatation laissé aux murs
+            it: Giunto di dilatazione lasciato alle pareti
+        meets: [requirement/sia-253]
+      - id: finish
+        label:
+          en: Sand and finish
+          de: Schleifen und Behandeln
+          fr: Ponçage et finition
+          it: Levigatura e trattamento
+        requires: [covering-laid]
+        produces: [covering-finished]
+        checklist:
+          - en: Sanded and oiled or lacquered as specified
+            de: Geschliffen und geölt bzw. versiegelt gemäss Vorgabe
+            fr: Poncé et huilé ou vernis selon prescription
+            it: Levigato e oliato o verniciato secondo progetto
+      - <<: *skirting
+        requires: [covering-finished]
+
+  - id: method/laminate-floor
+    label:
+      en: Laminate floor
+      de: Laminatboden
+      fr: Sol stratifié
+      it: Pavimento laminato
+    definition:
+      en: Click-joined laminate boards laid floating on an underlay.
+      de: Laminatdielen mit Klickverbindung schwimmend auf Unterlage verlegt.
+      fr: Lames stratifiées à emboîtement posées flottantes sur sous-couche.
+      it: Doghe laminate a click posate flottanti su sottofondo.
+    product: product/fcp-laminate
+    trade: flooring
+    result: element/architecture-floor-covering
+    steps:
+      - *substrate-check
+      - id: underlay
+        label:
+          en: Underlay
+          de: Unterlage
+          fr: Sous-couche
+          it: Sottofondo
+        requires: [substrate-accepted]
+        produces: [substrate-prepared]
+        checklist:
+          - en: Vapour barrier and impact sound underlay laid
+            de: Dampfsperre und Trittschallunterlage verlegt
+            fr: Pare-vapeur et sous-couche phonique posés
+            it: Barriera al vapore e sottofondo anticalpestio posati
+      - <<: *resilient-lay
+        adds: [product/fcp-laminate]
+        checklist:
+          - en: Boards laid floating, expansion gap at walls
+            de: Dielen schwimmend verlegt, Dehnfuge an den Wänden
+            fr: Lames posées flottantes, joint de dilatation aux murs
+            it: Doghe posate flottanti, giunto di dilatazione alle pareti
+        meets: [requirement/sia-253]
+      - <<: *skirting
+        requires: [covering-laid]
+
+  - id: method/linoleum-floor
+    label:
+      en: Linoleum floor
+      de: Linoleumbelag
+      fr: Revêtement linoleum
+      it: Rivestimento in linoleum
+    definition:
+      en: Linoleum sheet or tiles bonded to levelled screed, seams welded.
+      de: Linoleumbahnen oder -platten auf gespachteltem Unterlagsboden geklebt, Nähte verschweisst.
+      fr: Linoléum en lés ou en dalles collé sur chape ragréée, joints soudés.
+      it: Linoleum in rotoli o piastrelle incollato su massetto livellato, giunti saldati.
+    product: product/fcp-linolium
+    trade: flooring
+    result: element/architecture-floor-covering
+    steps:
+      - *substrate-check
+      - *priming
+      - <<: *resilient-lay
+        adds: [product/fcp-linolium]
+        meets: [requirement/sia-253]
+      - id: seams
+        label:
+          en: Weld seams
+          de: Nähte verschweissen
+          fr: Soudure des joints
+          it: Saldatura dei giunti
+        requires: [covering-laid]
+        produces: [covering-finished]
+        checklist:
+          - en: Seams grooved and welded, surface given initial care
+            de: Nähte ausgefräst und verschweisst, Erstpflege aufgebracht
+            fr: Joints fraisés et soudés, soin initial appliqué
+            it: Giunti fresati e saldati, trattamento iniziale applicato
+      - <<: *skirting
+        requires: [covering-finished]
+
+  - id: method/lvt-floor
+    label:
+      en: Vinyl / LVT floor
+      de: Vinyl- / LVT-Belag
+      fr: Revêtement vinyle / LVT
+      it: Rivestimento vinilico / LVT
+    definition:
+      en: Vinyl sheet or luxury vinyl tiles bonded to levelled screed or laid as click planks.
+      de: Vinylbahnen oder Designbeläge auf gespachteltem Unterlagsboden geklebt oder als Klickdielen verlegt.
+      fr: Vinyle en lés ou dalles design collé sur chape ragréée ou posé en lames à emboîtement.
+      it: Vinile in rotoli o piastrelle design incollato su massetto livellato o posato a doghe click.
+    product: product/fcp-lvt
+    trade: flooring
+    result: element/architecture-floor-covering
+    steps:
+      - *substrate-check
+      - *priming
+      - <<: *resilient-lay
+        adds: [product/fcp-lvt]
+        meets: [requirement/sia-253]
+      - <<: *skirting
+        requires: [covering-laid]
+
+  - id: method/carpet-floor
+    label:
+      en: Textile carpet
+      de: Textiler Bodenbelag
+      fr: Revêtement textile
+      it: Rivestimento tessile
+    definition:
+      en: Broadloom carpet or carpet tiles bonded or fixed with tackifier on levelled screed.
+      de: Teppichbahnen oder -fliesen auf gespachteltem Unterlagsboden geklebt oder fixiert.
+      fr: Moquette en lés ou en dalles collée ou fixée sur chape ragréée.
+      it: Moquette in rotoli o piastrelle incollata o fissata su massetto livellato.
+    product: product/fcp-carpet
+    trade: flooring
+    result: element/architecture-floor-covering
+    steps:
+      - *substrate-check
+      - *priming
+      - <<: *resilient-lay
+        adds: [product/fcp-carpet]
+        checklist:
+          - en: Pile direction consistent, seams invisible
+            de: Florrichtung einheitlich, Nähte unsichtbar
+            fr: Sens du poil uniforme, joints invisibles
+            it: Direzione del pelo uniforme, giunti invisibili
+        meets: [requirement/sia-253]
+      - <<: *skirting
+        requires: [covering-laid]
+
+  - id: method/seamless-resin-floor
+    label:
+      en: Seamless resin floor
+      de: Fugenloser Kunstharzbelag
+      fr: Revêtement résine sans joints
+      it: Rivestimento resinoso continuo
+    definition:
+      en: Epoxy, polyurethane, or methacrylate coating applied seamlessly in layers on prepared screed or concrete.
+      de: Epoxid-, Polyurethan- oder Methacrylatbeschichtung, fugenlos in Schichten auf vorbereiteten Unterlagsboden oder Beton aufgetragen.
+      fr: Revêtement époxy, polyuréthane ou méthacrylate appliqué sans joints en couches sur chape ou béton préparé.
+      it: Rivestimento epoxy, poliuretanico o metacrilato applicato senza giunti a strati su massetto o calcestruzzo preparato.
+    product: product/fcp-seamless-resin
+    trade: flooring
+    result: element/architecture-floor-covering
+    steps:
+      - *substrate-check
+      - id: blast
+        label:
+          en: Shot-blast and prime
+          de: Kugelstrahlen und Grundieren
+          fr: Grenaillage et primaire
+          it: Pallinatura e primer
+        requires: [substrate-accepted]
+        produces: [substrate-prepared]
+        checklist:
+          - en: Surface shot-blasted, pull-off strength tested, primer applied
+            de: Oberfläche kugelgestrahlt, Haftzugfestigkeit geprüft, grundiert
+            fr: Surface grenaillée, adhérence contrôlée, primaire appliqué
+            it: Superficie pallinata, adesione controllata, primer applicato
+      - id: coat
+        label:
+          en: Apply coating
+          de: Beschichten
+          fr: Application du revêtement
+          it: Applicazione del rivestimento
+        requires: [substrate-prepared]
+        adds: [product/fcp-seamless-resin]
+        produces: [covering-laid]
+        checklist:
+          - en: Layers applied at the specified thickness and temperature
+            de: Schichten in vorgegebener Dicke und Temperatur aufgetragen
+            fr: Couches appliquées à l'épaisseur et à la température prescrites
+            it: Strati applicati allo spessore e alla temperatura prescritti
+          - en: Coves formed at walls where specified
+            de: Hohlkehlen an Wänden wo vorgegeben ausgebildet
+            fr: Congés formés aux murs où prescrit
+            it: Gusci formati alle pareti dove prescritto
+        tolerances: [flatness, slope]
+      - <<: *skirting
+        requires: [covering-laid]
+
+  - id: method/access-floor
+    label:
+      en: Access floor
+      de: Doppelboden
+      fr: Plancher technique
+      it: Pavimento sopraelevato
+    definition:
+      en: Removable floor panels on adjustable pedestals with a service void beneath.
+      de: Herausnehmbare Bodenplatten auf höhenverstellbaren Stützen mit Installationshohlraum darunter.
+      fr: Panneaux de plancher amovibles sur plots réglables avec vide technique en dessous.
+      it: Pannelli di pavimento amovibili su piedini regolabili con vano impianti sottostante.
+    product: product/fcp-access-floor
+    trade: flooring
+    result: element/architecture-floor-covering
+    steps:
+      - *system-floor-pedestals
+      - *system-floor-services
+      - id: panels
+        label:
+          en: Lay panels
+          de: Platten verlegen
+          fr: Pose des panneaux
+          it: Posa dei pannelli
+        requires: [void-services-installed]
+        adds: [product/fcp-access-floor]
+        produces: [panels-laid]
+        checklist:
+          - en: Panels laid tight, cut panels at edges supported
+            de: Platten dicht verlegt, Passplatten an Rändern unterstützt
+            fr: Panneaux posés jointifs, panneaux de rive supportés
+            it: Pannelli posati a contatto, pannelli di taglio ai bordi supportati
+          - en: Outlet and air panels at modelled positions
+            de: Auslass- und Luftplatten an modellierten Positionen
+            fr: Panneaux de sortie et d'air aux positions du modèle
+            it: Pannelli di uscita e aria alle posizioni del modello
+        tolerances: [levelness, joint-width]
+      - <<: *skirting
+        requires: [panels-laid]
+
+  - id: method/cavity-floor
+    label:
+      en: Cavity floor
+      de: Hohlboden
+      fr: Plancher creux
+      it: Pavimento cavo
+    definition:
+      en: Continuous floor of boards or poured screed on pedestals over a service void, with access hatches.
+      de: Durchgehender Boden aus Platten oder Fliessestrich auf Stützen über einem Installationshohlraum, mit Revisionsöffnungen.
+      fr: Plancher continu en panneaux ou chape fluide sur plots au-dessus d'un vide technique, avec trappes de visite.
+      it: Pavimento continuo in pannelli o massetto fluido su piedini sopra un vano impianti, con aperture di ispezione.
+    product: product/fcp-cavity-floor
+    trade: flooring
+    result: element/architecture-floor-covering
+    steps:
+      - *system-floor-pedestals
+      - *system-floor-services
+      - id: deck
+        label:
+          en: Deck
+          de: Tragschicht
+          fr: Couche porteuse
+          it: Strato portante
+        requires: [void-services-installed]
+        adds: [product/fcp-cavity-floor]
+        produces: [deck-complete]
+        checklist:
+          - en: Boards laid or screed poured on the formwork boards
+            de: Platten verlegt bzw. Fliessestrich auf Schalungsplatten eingebracht
+            fr: Panneaux posés ou chape fluide coulée sur panneaux de coffrage
+            it: Pannelli posati o massetto fluido gettato su pannelli di cassero
+          - en: Access hatches at modelled positions
+            de: Revisionsöffnungen an modellierten Positionen
+            fr: Trappes de visite aux positions du modèle
+            it: Aperture di ispezione alle posizioni del modello
+        tolerances: [levelness, flatness]
+      - <<: *skirting
+        requires: [deck-complete]

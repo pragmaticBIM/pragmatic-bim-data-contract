@@ -1,0 +1,867 @@
+# Construction methods for member products: columns (CLP-*), beams (BMP-*), stairs (SRP-*), railings (RAP-*).
+
+templates:
+  setting-out: &setting-out
+    id: setting-out
+    label:
+      en: Setting out
+      de: Einmessen
+      fr: Implantation
+      it: Tracciamento
+    requires: [support-ready]
+    trades: [surveying]
+    produces: [position-marked]
+    checklist:
+      - en: Axes and levels marked from the model, starter bars or anchors checked
+        de: Achsen und Höhen gemäss Modell angezeichnet, Anschlusseisen bzw. Anker geprüft
+        fr: Axes et niveaux marqués selon le modèle, fers d'attente ou ancrages contrôlés
+        it: Assi e quote segnati secondo il modello, ferri di ripresa o ancoraggi controllati
+    tolerances: [alignment, levelness]
+
+  insitu-reinforce: &insitu-reinforce
+    id: reinforcement
+    label:
+      en: Reinforcement
+      de: Bewehrung
+      fr: Armature
+      it: Armatura
+    trades: [reinforcement]
+    produces: [reinforcement-placed]
+    checklist:
+      - en: Cage placed as in the reinforcement drawings, spacers for the cover
+        de: Korb gemäss Bewehrungsplan gestellt, Abstandhalter für die Überdeckung
+        fr: Cage posée selon le plan d'armature, écarteurs pour l'enrobage
+        it: Gabbia posata secondo il piano d'armatura, distanziatori per il copriferro
+    tolerances: [concrete-cover]
+
+  insitu-form: &insitu-form
+    id: formwork
+    label:
+      en: Formwork
+      de: Schalung
+      fr: Coffrage
+      it: Cassero
+    requires: [reinforcement-placed]
+    trades: [formwork]
+    produces: [formwork-closed]
+    checklist:
+      - en: Formwork tight, braced, and to the face class
+        de: Schalung dicht, abgestützt und gemäss Schalungstyp
+        fr: Coffrage étanche, étayé et conforme à la classe de parement
+        it: Cassero a tenuta, puntellato e conforme alla classe di facciata
+    tolerances: [verticality, dimension]
+    hold_point:
+      en: Reinforcement inspected before the formwork is closed
+      de: Bewehrung vor dem Schliessen der Schalung abgenommen
+      fr: Armature réceptionnée avant la fermeture du coffrage
+      it: Armatura collaudata prima della chiusura del cassero
+
+  insitu-pour: &insitu-pour
+    id: pour
+    label:
+      en: Pour, strike, and cure
+      de: Betonieren, Ausschalen, Nachbehandeln
+      fr: Bétonnage, décoffrage et cure
+      it: Getto, scasseratura e stagionatura
+    requires: [formwork-closed]
+    produces: [member-complete]
+    checklist:
+      - en: Concrete compacted, struck after the required strength, cured
+        de: Beton verdichtet, nach erforderlicher Festigkeit ausgeschalt, nachbehandelt
+        fr: Béton compacté, décoffré après la résistance requise, traité
+        it: Calcestruzzo costipato, scasserato dopo la resistenza richiesta, stagionato
+    meets: [requirement/sia-262]
+
+  precast-erect: &precast-erect
+    id: erect
+    label:
+      en: Set element
+      de: Element versetzen
+      fr: Pose de l'élément
+      it: Posa dell'elemento
+    requires: [position-marked]
+    trades: [precast-erection]
+    produces: [element-set]
+    checklist:
+      - en: Element lifted at approved anchors, set on shims or in the pocket, braced
+        de: Element an zugelassenen Ankern gehoben, auf Futterplatten bzw. in Köcher gesetzt, abgestützt
+        fr: Élément levé aux ancrages homologués, posé sur cales ou dans la réservation, étayé
+        it: Elemento sollevato agli ancoraggi omologati, posato su spessoratori o nel pozzetto, puntellato
+    tolerances: [verticality, alignment, levelness]
+
+  precast-connect: &precast-connect
+    id: connect
+    label:
+      en: Grout connections
+      de: Anschlüsse vergiessen
+      fr: Scellement des assemblages
+      it: Sigillatura dei collegamenti
+    requires: [element-set]
+    produces: [member-complete]
+    checklist:
+      - en: Pockets, sleeves, and bearings grouted as in the structural detail
+        de: Köcher, Hülsen und Auflager gemäss Tragwerksdetail vergossen
+        fr: Réservations, manchons et appuis injectés selon le détail de structure
+        it: Pozzetti, manicotti e appoggi iniettati secondo il dettaglio strutturale
+    hold_point:
+      en: Connections inspected before bracing is removed
+      de: Anschlüsse vor dem Entfernen der Abstützung abgenommen
+      fr: Assemblages réceptionnés avant le retrait de l'étaiement
+      it: Collegamenti collaudati prima della rimozione del puntellamento
+    meets: [requirement/sia-262]
+
+  steel-erect: &steel-erect
+    id: erect
+    label:
+      en: Erect and bolt
+      de: Montieren und verschrauben
+      fr: Monter et boulonner
+      it: Montare e bullonare
+    requires: [position-marked]
+    produces: [element-set]
+    checklist:
+      - en: Member erected as in the shop drawings, connections bolted to the specified preload
+        de: Bauteil gemäss Werkstattplänen montiert, Verbindungen mit vorgegebener Vorspannung verschraubt
+        fr: Élément monté selon les plans d'atelier, assemblages boulonnés au couple prescrit
+        it: Elemento montato secondo i piani d'officina, collegamenti bullonati al pretensionamento prescritto
+      - en: Corrosion protection touched up
+        de: Korrosionsschutz ausgebessert
+        fr: Protection anticorrosion reprise
+        it: Protezione anticorrosione ritoccata
+    tolerances: [verticality, alignment, levelness]
+    meets: [requirement/sia-263]
+
+  steel-fire: &steel-fire
+    id: fire-protection
+    label:
+      en: Fire protection
+      de: Brandschutz
+      fr: Protection incendie
+      it: Protezione antincendio
+    requires: [element-set]
+    trades: [fire-protection]
+    produces: [member-complete]
+    checklist:
+      - en: Coating or encasement to the specified rating, thickness recorded
+        de: Beschichtung oder Bekleidung gemäss Feuerwiderstand, Schichtdicke protokolliert
+        fr: Revêtement ou enrobage selon la résistance au feu, épaisseur consignée
+        it: Rivestimento o rivestimento protettivo secondo la resistenza al fuoco, spessore registrato
+    meets: [requirement/vkf-15-15]
+
+  timber-erect: &timber-erect
+    id: erect
+    label:
+      en: Erect and connect
+      de: Montieren und verbinden
+      fr: Monter et assembler
+      it: Montare e collegare
+    requires: [position-marked]
+    produces: [member-complete]
+    checklist:
+      - en: Member set with timber moisture checked, protected from rain
+        de: Bauteil mit geprüfter Holzfeuchte gesetzt, vor Regen geschützt
+        fr: Élément posé avec humidité du bois contrôlée, protégé de la pluie
+        it: Elemento posato con umidità del legno controllata, protetto dalla pioggia
+      - en: Connectors placed as in the structural detail
+        de: Verbindungsmittel gemäss Tragwerksdetail gesetzt
+        fr: Connecteurs posés selon le détail de structure
+        it: Mezzi di collegamento posati secondo il dettaglio strutturale
+    tolerances: [verticality, alignment, levelness]
+    hold_point:
+      en: Connections inspected before loading
+      de: Verbindungen vor Belastung abgenommen
+      fr: Assemblages réceptionnés avant chargement
+      it: Collegamenti collaudati prima del carico
+    meets: [requirement/sia-265]
+
+  railing-fix: &railing-fix
+    id: posts
+    label:
+      en: Posts and fixings
+      de: Pfosten und Befestigung
+      fr: Montants et fixations
+      it: Montanti e fissaggi
+    requires: [support-ready]
+    trades: [surveying]
+    produces: [posts-fixed]
+    checklist:
+      - en: Post positions set out, fixings anchored into the slab or stringer edge
+        de: Pfostenpositionen abgesteckt, Befestigungen in Decken- bzw. Wangenrand verankert
+        fr: Positions des montants implantées, fixations ancrées dans le bord de dalle ou de limon
+        it: Posizioni dei montanti tracciate, fissaggi ancorati nel bordo di soletta o di cosciale
+      - en: Fixing pull-out tested on samples where required
+        de: Ausziehversuche an Mustern wo gefordert
+        fr: Essais d'arrachement des fixations sur échantillons si exigé
+        it: Prove di estrazione dei fissaggi su campioni se richiesto
+    tolerances: [verticality, alignment]
+
+  railing-check: &railing-check
+    id: check
+    label:
+      en: Height and opening check
+      de: Höhen- und Öffnungskontrolle
+      fr: Contrôle de hauteur et d'ouverture
+      it: Controllo di altezza e aperture
+    produces: [railing-complete]
+    checklist:
+      - en: Protective height measured from the standing surface, no climbable elements
+        de: Schutzhöhe ab Standfläche gemessen, keine Aufstiegshilfen
+        fr: Hauteur de protection mesurée depuis la surface de station, pas d'éléments grimpables
+        it: Altezza di protezione misurata dalla superficie di stazionamento, nessun elemento scalabile
+      - en: No openings larger than allowed
+        de: Keine Öffnungen grösser als zulässig
+        fr: Aucune ouverture supérieure à l'admissible
+        it: Nessuna apertura maggiore del consentito
+    hold_point:
+      en: Railing accepted against fall-protection requirements before the area is used
+      de: Geländer vor Nutzung des Bereichs auf Absturzsicherung abgenommen
+      fr: Garde-corps réceptionné pour la protection antichute avant utilisation de la zone
+      it: Parapetto collaudato per la protezione anticaduta prima dell'uso dell'area
+    meets: [requirement/sia-358]
+
+methods:
+  # --- Columns ---
+  - id: method/insitu-concrete-column
+    label:
+      en: In-situ concrete column
+      de: Ortbetonstütze
+      fr: Poteau en béton coulé sur place
+      it: Pilastro in calcestruzzo gettato in opera
+    definition:
+      en: Reinforced concrete column cast in formwork on site.
+      de: Stahlbetonstütze vor Ort in Schalung betoniert.
+      fr: Poteau en béton armé coulé en coffrage sur le chantier.
+      it: Pilastro in cemento armato gettato in cassero in cantiere.
+    product: product/clp-rc-insitu
+    trade: concrete
+    result: element/architecture-column
+    steps:
+      - *setting-out
+      - <<: *insitu-reinforce
+        requires: [position-marked]
+      - *insitu-form
+      - <<: *insitu-pour
+        adds: [product/clp-rc-insitu]
+
+  - id: method/precast-concrete-column
+    label:
+      en: Precast concrete column
+      de: Betonfertigstütze
+      fr: Poteau en béton préfabriqué
+      it: Pilastro in calcestruzzo prefabbricato
+    definition:
+      en: Factory-made concrete column set by crane and grouted into pocket or sleeves.
+      de: Im Werk gefertigte Betonstütze, per Kran versetzt und in Köcher oder Hülsen vergossen.
+      fr: Poteau en béton fabriqué en usine, posé à la grue et injecté dans réservation ou manchons.
+      it: Pilastro in calcestruzzo prodotto in fabbrica, posato a gru e iniettato in pozzetto o manicotti.
+    product: product/clp-rc-precast
+    trade: precast-erection
+    result: element/architecture-column
+    steps:
+      - *setting-out
+      - <<: *precast-erect
+        adds: [product/clp-rc-precast]
+      - *precast-connect
+
+  - id: method/steel-column
+    label:
+      en: Steel column
+      de: Stahlstütze
+      fr: Poteau en acier
+      it: Pilastro in acciaio
+    definition:
+      en: Steel column on a grouted base plate, bolted to the structure and fire-protected.
+      de: Stahlstütze auf untergossener Fussplatte, mit dem Tragwerk verschraubt und brandgeschützt.
+      fr: Poteau en acier sur platine de pied injectée, boulonné à la structure et protégé au feu.
+      it: Pilastro in acciaio su piastra di base iniettata, bullonato alla struttura e protetto al fuoco.
+    product: product/clp-steel
+    trade: steel
+    result: element/architecture-column
+    steps:
+      - *setting-out
+      - <<: *steel-erect
+        adds: [product/clp-steel]
+      - *steel-fire
+
+  - id: method/timber-column
+    label:
+      en: Timber column
+      de: Holzstütze
+      fr: Poteau en bois
+      it: Pilastro in legno
+    definition:
+      en: Solid or glulam timber column on a steel shoe, connected to the structure.
+      de: Vollholz- oder Brettschichtholzstütze auf Stahlschuh, mit dem Tragwerk verbunden.
+      fr: Poteau en bois massif ou en lamellé-collé sur sabot en acier, relié à la structure.
+      it: Pilastro in legno massiccio o lamellare su scarpa in acciaio, collegato alla struttura.
+    product: product/clp-timber
+    trade: timber
+    result: element/architecture-column
+    steps:
+      - <<: *setting-out
+        checklist:
+          - en: Steel shoe set above splash level and levelled
+            de: Stahlschuh über Spritzwasserhöhe gesetzt und ausgerichtet
+            fr: Sabot en acier posé au-dessus du niveau d'éclaboussures et mis de niveau
+            it: Scarpa in acciaio posata sopra il livello di schizzi e livellata
+      - <<: *timber-erect
+        adds: [product/clp-timber]
+
+  # --- Beams ---
+  - id: method/insitu-concrete-beam
+    label:
+      en: In-situ concrete beam
+      de: Ortbetonunterzug
+      fr: Poutre (retombée) en béton coulé sur place
+      it: Trave ribassata in calcestruzzo gettato in opera
+    definition:
+      en: Reinforced concrete beam cast on shored formwork, usually with the slab.
+      de: Stahlbetonunterzug auf gespriesster Schalung betoniert, meist mit der Decke.
+      fr: Poutre en béton armé coulée sur coffrage étayé, généralement avec la dalle.
+      it: Trave in cemento armato gettata su cassero puntellato, di regola con la soletta.
+    product: product/bmp-rc-insitu
+    trade: concrete
+    result: element/architecture-beam
+    steps:
+      - <<: *setting-out
+        label:
+          en: Shoring and setting out
+          de: Spriessung und Einmessen
+          fr: Étaiement et implantation
+          it: Puntellamento e tracciamento
+        checklist:
+          - en: Shoring set, soffit level including camber
+            de: Spriessung gestellt, Untersicht inklusive Überhöhung
+            fr: Étaiement posé, sous-face de niveau y compris contreflèche
+            it: Puntellamento posto, intradossi a livello inclusa la controfreccia
+      - <<: *insitu-reinforce
+        requires: [position-marked]
+      - *insitu-form
+      - <<: *insitu-pour
+        adds: [product/bmp-rc-insitu]
+
+  - id: method/precast-concrete-beam
+    label:
+      en: Precast concrete beam
+      de: Betonfertigträger
+      fr: Poutre en béton préfabriqué
+      it: Trave in calcestruzzo prefabbricato
+    definition:
+      en: Factory-made concrete beam set on bearings by crane and connected on site.
+      de: Im Werk gefertigter Betonträger, per Kran auf Lager versetzt und vor Ort verbunden.
+      fr: Poutre en béton fabriquée en usine, posée à la grue sur appuis et assemblée sur place.
+      it: Trave in calcestruzzo prodotta in fabbrica, posata a gru sugli appoggi e collegata in opera.
+    product: product/bmp-rc-precast
+    trade: precast-erection
+    result: element/architecture-beam
+    steps:
+      - *setting-out
+      - <<: *precast-erect
+        adds: [product/bmp-rc-precast]
+      - *precast-connect
+
+  - id: method/steel-beam
+    label:
+      en: Steel beam
+      de: Stahlträger
+      fr: Poutre en acier
+      it: Trave in acciaio
+    definition:
+      en: Rolled or welded steel beam bolted to columns or walls and fire-protected.
+      de: Gewalzter oder geschweisster Stahlträger, an Stützen oder Wände geschraubt und brandgeschützt.
+      fr: Poutre en acier laminée ou soudée, boulonnée aux poteaux ou murs et protégée au feu.
+      it: Trave in acciaio laminata o saldata, bullonata a pilastri o pareti e protetta al fuoco.
+    product: product/bmp-steel
+    trade: steel
+    result: element/architecture-beam
+    steps:
+      - *setting-out
+      - <<: *steel-erect
+        adds: [product/bmp-steel]
+      - *steel-fire
+
+  - id: method/timber-beam
+    label:
+      en: Timber beam
+      de: Holzträger
+      fr: Poutre en bois
+      it: Trave in legno
+    definition:
+      en: Solid or glulam timber beam set on bearings and connected with metal fasteners.
+      de: Vollholz- oder Brettschichtholzträger, auf Auflager gesetzt und mit Stahlverbindern verbunden.
+      fr: Poutre en bois massif ou en lamellé-collé, posée sur appuis et assemblée avec connecteurs métalliques.
+      it: Trave in legno massiccio o lamellare, posata su appoggi e collegata con connettori metallici.
+    product: product/bmp-timber
+    trade: timber
+    result: element/architecture-beam
+    steps:
+      - *setting-out
+      - <<: *timber-erect
+        adds: [product/bmp-timber]
+
+  # --- Stairs ---
+  - id: method/insitu-concrete-stair
+    label:
+      en: In-situ concrete stair
+      de: Ortbetontreppe
+      fr: Escalier en béton coulé sur place
+      it: Scala in calcestruzzo gettato in opera
+    definition:
+      en: Reinforced concrete flight cast in stepped formwork on site, often acoustically separated.
+      de: Stahlbetonlauf vor Ort in Stufenschalung betoniert, oft akustisch getrennt.
+      fr: Volée en béton armé coulée sur place en coffrage à marches, souvent désolidarisée acoustiquement.
+      it: Rampa in cemento armato gettata in opera in cassero a gradini, spesso disgiunta acusticamente.
+    product: product/srp-rc-insitu
+    trade: concrete
+    result: element/architecture-stair
+    steps:
+      - *setting-out
+      - <<: *insitu-reinforce
+        requires: [position-marked]
+        checklist:
+          - en: Reinforcement placed, acoustic bearings at landings where specified
+            de: Bewehrung verlegt, Trittschalllager an Podesten wo vorgegeben
+            fr: Armature posée, appuis antivibratoires aux paliers si prescrit
+            it: Armatura posata, appoggi anticalpestio ai pianerottoli se prescritto
+      - <<: *insitu-form
+        checklist:
+          - en: Riser and going equal over the flight
+            de: Steigung und Auftritt über den Lauf gleich
+            fr: Hauteur et giron constants sur la volée
+            it: Alzata e pedata costanti sulla rampa
+        tolerances: [dimension]
+      - <<: *insitu-pour
+        adds: [product/srp-rc-insitu]
+
+  - id: method/precast-concrete-stair
+    label:
+      en: Precast concrete stair
+      de: Betonfertigtreppe
+      fr: Escalier en béton préfabriqué
+      it: Scala in calcestruzzo prefabbricato
+    definition:
+      en: Factory-made concrete flight set by crane on acoustic bearings at the landings.
+      de: Im Werk gefertigter Betontreppenlauf, per Kran auf Trittschalllager an den Podesten versetzt.
+      fr: Volée en béton fabriquée en usine, posée à la grue sur appuis antivibratoires aux paliers.
+      it: Rampa in calcestruzzo prodotta in fabbrica, posata a gru su appoggi anticalpestio ai pianerottoli.
+    product: product/srp-rc-precast
+    trade: precast-erection
+    result: element/architecture-stair
+    steps:
+      - <<: *setting-out
+        checklist:
+          - en: Landing bearings and acoustic pads set to level
+            de: Podestauflager und Trittschalllager auf Höhe gesetzt
+            fr: Appuis de palier et plots acoustiques mis de niveau
+            it: Appoggi di pianerottolo e cuscinetti acustici messi a livello
+      - <<: *precast-erect
+        adds: [product/srp-rc-precast]
+      - <<: *precast-connect
+        checklist:
+          - en: Joints to walls kept open as acoustic separation, bearings secured
+            de: Fugen zu Wänden als Schalltrennung offen, Auflager gesichert
+            fr: Joints aux murs laissés ouverts comme séparation acoustique, appuis assurés
+            it: Giunti alle pareti lasciati aperti come separazione acustica, appoggi assicurati
+        meets: [requirement/sia-181]
+
+  - id: method/steel-stair
+    label:
+      en: Steel stair
+      de: Stahltreppe
+      fr: Escalier en acier
+      it: Scala in acciaio
+    definition:
+      en: Steel stringers with treads of steel, grating, or another material, bolted to the structure.
+      de: Stahlwangen mit Stufen aus Stahl, Gitterrost oder anderem Material, mit dem Tragwerk verschraubt.
+      fr: Limons en acier avec marches en acier, caillebotis ou autre matériau, boulonnés à la structure.
+      it: Coschiali in acciaio con pedate in acciaio, grigliato o altro materiale, bullonati alla struttura.
+    product: product/srp-steel
+    trade: metal-construction
+    result: element/architecture-stair
+    steps:
+      - *setting-out
+      - <<: *steel-erect
+        adds: [product/srp-steel]
+        checklist:
+          - en: Stringers bolted at landings, treads fixed level
+            de: Wangen an Podesten verschraubt, Stufen waagrecht befestigt
+            fr: Limons boulonnés aux paliers, marches fixées de niveau
+            it: Coschiali bullonati ai pianerottoli, pedate fissate a livello
+      - <<: *steel-fire
+        checklist:
+          - en: Fire protection where the stair is part of an escape route
+            de: Brandschutz wo die Treppe Teil eines Fluchtwegs ist
+            fr: Protection incendie si l'escalier fait partie d'une voie d'évacuation
+            it: Protezione antincendio se la scala fa parte di una via di fuga
+
+  - id: method/timber-stair
+    label:
+      en: Timber stair
+      de: Holztreppe
+      fr: Escalier en bois
+      it: Scala in legno
+    definition:
+      en: Timber stair with stringers and treads, prefabricated by the joiner and fixed to the structure.
+      de: Holztreppe mit Wangen und Stufen, vom Schreiner vorgefertigt und am Tragwerk befestigt.
+      fr: Escalier en bois avec limons et marches, préfabriqué par le menuisier et fixé à la structure.
+      it: Scala in legno con coschiali e pedate, prefabbricata dal falegname e fissata alla struttura.
+    product: product/srp-timber
+    trade: joinery
+    result: element/architecture-stair
+    steps:
+      - *setting-out
+      - <<: *timber-erect
+        adds: [product/srp-timber]
+        hold_point:
+          en: Fixings and treads inspected before the stair is used
+          de: Befestigung und Stufen vor Benutzung abgenommen
+          fr: Fixations et marches réceptionnées avant utilisation de l'escalier
+          it: Fissaggi e pedate collaudati prima dell'uso della scala
+        meets: [requirement/sia-265, requirement/sia-181]
+
+  # --- Railings ---
+  - id: method/baluster-railing
+    label:
+      en: Metal baluster railing
+      de: Metallgeländer mit Stäben
+      fr: Garde-corps métallique à barreaux
+      it: Parapetto metallico a balustri
+    definition:
+      en: Metal railing with vertical balusters between posts and a handrail.
+      de: Metallgeländer mit senkrechten Stäben zwischen Pfosten und Handlauf.
+      fr: Garde-corps métallique à barreaux verticaux entre montants et main courante.
+      it: Parapetto metallico con balustri verticali tra montanti e corrimano.
+    product: product/rap-baluster
+    trade: metal-construction
+    result: element/architecture-railing
+    steps:
+      - *railing-fix
+      - id: infill
+        label:
+          en: Balusters and handrail
+          de: Stäbe und Handlauf
+          fr: Barreaux et main courante
+          it: Balustri e corrimano
+        requires: [posts-fixed]
+        adds: [product/rap-baluster]
+        produces: [infill-fixed]
+        checklist:
+          - en: Balusters at the specified spacing, handrail continuous
+            de: Stäbe im vorgegebenen Abstand, Handlauf durchgehend
+            fr: Barreaux à l'écartement prescrit, main courante continue
+            it: Balustri alla distanza prescritta, corrimano continuo
+      - <<: *railing-check
+        requires: [infill-fixed]
+
+  - id: method/cable-mesh-railing
+    label:
+      en: Cable or mesh railing
+      de: Seil- oder Netzgeländer
+      fr: Garde-corps à câbles ou à filet
+      it: Parapetto a cavi o a rete
+    definition:
+      en: Railing with tensioned cables or stainless mesh between posts.
+      de: Geländer mit gespannten Seilen oder Edelstahlnetz zwischen Pfosten.
+      fr: Garde-corps à câbles tendus ou filet inox entre montants.
+      it: Parapetto con cavi tesi o rete inox tra montanti.
+    product: product/rap-cable-mesh
+    trade: metal-construction
+    result: element/architecture-railing
+    steps:
+      - *railing-fix
+      - id: infill
+        label:
+          en: Cables or mesh
+          de: Seile oder Netz
+          fr: Câbles ou filet
+          it: Cavi o rete
+        requires: [posts-fixed]
+        adds: [product/rap-cable-mesh]
+        produces: [infill-fixed]
+        checklist:
+          - en: Cables or mesh tensioned so the allowed opening is not exceeded under load
+            de: Seile bzw. Netz so gespannt, dass die zulässige Öffnung unter Last nicht überschritten wird
+            fr: Câbles ou filet tendus de sorte que l'ouverture admissible sous charge ne soit pas dépassée
+            it: Cavi o rete tesi in modo che l'apertura ammissibile sotto carico non sia superata
+      - <<: *railing-check
+        requires: [infill-fixed]
+
+  - id: method/perforated-metal-railing
+    label:
+      en: Perforated metal railing
+      de: Lochblechgeländer
+      fr: Garde-corps en tôle perforée
+      it: Parapetto in lamiera forata
+    definition:
+      en: Railing with perforated or expanded metal infill panels between posts.
+      de: Geländer mit Füllungen aus Loch- oder Streckmetall zwischen Pfosten.
+      fr: Garde-corps avec remplissages en tôle perforée ou déployée entre montants.
+      it: Parapetto con riempimenti in lamiera forata o stirata tra montanti.
+    product: product/rap-perforated-metal
+    trade: metal-construction
+    result: element/architecture-railing
+    steps:
+      - *railing-fix
+      - id: infill
+        label:
+          en: Infill panels and handrail
+          de: Füllungen und Handlauf
+          fr: Remplissages et main courante
+          it: Riempimenti e corrimano
+        requires: [posts-fixed]
+        adds: [product/rap-perforated-metal]
+        produces: [infill-fixed]
+        checklist:
+          - en: Panels fixed without sharp edges, handrail continuous
+            de: Füllungen ohne scharfe Kanten befestigt, Handlauf durchgehend
+            fr: Remplissages fixés sans arêtes vives, main courante continue
+            it: Riempimenti fissati senza spigoli vivi, corrimano continuo
+      - <<: *railing-check
+        requires: [infill-fixed]
+
+  - id: method/glass-railing-framed
+    label:
+      en: Framed glass railing
+      de: Gerahmtes Glasgeländer
+      fr: Garde-corps en verre encadré
+      it: Parapetto in vetro incorniciato
+    definition:
+      en: Laminated safety glass panels held in a frame or base clamp profile, with handrail.
+      de: Verbundsicherheitsglas in Rahmen oder Klemmprofil, mit Handlauf.
+      fr: Verre de sécurité feuilleté tenu dans un cadre ou un profilé de serrage, avec main courante.
+      it: Vetro di sicurezza stratificato trattenuto in telaio o profilo a morsetto, con corrimano.
+    product: product/rap-glass-framed
+    trade: metal-construction
+    result: element/architecture-railing
+    steps:
+      - *railing-fix
+      - id: glazing
+        label:
+          en: Glazing and handrail
+          de: Verglasung und Handlauf
+          fr: Vitrage et main courante
+          it: Vetratura e corrimano
+        requires: [posts-fixed]
+        trades: [glazing]
+        adds: [product/rap-glass-framed]
+        produces: [infill-fixed]
+        checklist:
+          - en: Laminated safety glass marked, clamped with the specified edge cover
+            de: Verbundsicherheitsglas gekennzeichnet, mit vorgegebenem Glaseinstand geklemmt
+            fr: Verre de sécurité feuilleté marqué, serré avec l'enfoncement prescrit
+            it: Vetro di sicurezza stratificato marcato, serrato con l'incasso prescritto
+      - <<: *railing-check
+        requires: [infill-fixed]
+
+  - id: method/glass-railing-point-fixed
+    label:
+      en: Point-fixed glass railing
+      de: Punktgehaltenes Glasgeländer
+      fr: Garde-corps en verre à points
+      it: Parapetto in vetro a punti
+    definition:
+      en: Structural laminated glass panels fixed by point fittings to the slab edge, without posts.
+      de: Tragendes Verbundsicherheitsglas, mit Punkthaltern am Deckenrand befestigt, ohne Pfosten.
+      fr: Verre de sécurité feuilleté porteur fixé par points au bord de dalle, sans montants.
+      it: Vetro di sicurezza stratificato portante fissato a punti sul bordo di soletta, senza montanti.
+    product: product/rap-glass-point
+    trade: glazing
+    result: element/architecture-railing
+    steps:
+      - <<: *railing-fix
+        label:
+          en: Point fittings
+          de: Punkthalter
+          fr: Fixations ponctuelles
+          it: Supporti a punto
+        checklist:
+          - en: Fittings anchored into the slab edge at the designed positions
+            de: Halter an den bemessenen Positionen im Deckenrand verankert
+            fr: Fixations ancrées dans le bord de dalle aux positions de calcul
+            it: Supporti ancorati nel bordo di soletta nelle posizioni di progetto
+      - id: glazing
+        label:
+          en: Hang glass
+          de: Glas montieren
+          fr: Monter le verre
+          it: Montare il vetro
+        requires: [posts-fixed]
+        adds: [product/rap-glass-point]
+        produces: [infill-fixed]
+        checklist:
+          - en: Glass fixed with liners, no glass-to-metal contact, handrail where required
+            de: Glas mit Zwischenlagen befestigt, kein Glas-Metall-Kontakt, Handlauf wo gefordert
+            fr: Verre fixé avec intercalaires, sans contact verre-métal, main courante si exigée
+            it: Vetro fissato con interposti, senza contatto vetro-metallo, corrimano se richiesto
+        hold_point:
+          en: Glass type and fitting torque checked against the structural design
+          de: Glasaufbau und Anzugsmoment gegen die Bemessung geprüft
+          fr: Composition du verre et couple de serrage contrôlés par rapport au dimensionnement
+          it: Composizione del vetro e coppia di serraggio controllate rispetto al dimensionamento
+      - <<: *railing-check
+        requires: [infill-fixed]
+
+  - id: method/timber-railing
+    label:
+      en: Timber railing
+      de: Holzgeländer
+      fr: Garde-corps en bois
+      it: Parapetto in legno
+    definition:
+      en: Timber posts, infill, and handrail fixed to the slab or stair.
+      de: Holzpfosten, -füllung und -handlauf an Decke oder Treppe befestigt.
+      fr: Montants, remplissage et main courante en bois fixés à la dalle ou à l'escalier.
+      it: Montanti, riempimento e corrimano in legno fissati alla soletta o alla scala.
+    product: product/rap-timber
+    trade: joinery
+    result: element/architecture-railing
+    steps:
+      - *railing-fix
+      - id: infill
+        label:
+          en: Infill and handrail
+          de: Füllung und Handlauf
+          fr: Remplissage et main courante
+          it: Riempimento e corrimano
+        requires: [posts-fixed]
+        adds: [product/rap-timber]
+        produces: [infill-fixed]
+        checklist:
+          - en: Infill at the specified spacing, handrail continuous and smooth
+            de: Füllung im vorgegebenen Abstand, Handlauf durchgehend und glatt
+            fr: Remplissage à l'écartement prescrit, main courante continue et lisse
+            it: Riempimento alla distanza prescritta, corrimano continuo e liscio
+      - <<: *railing-check
+        requires: [infill-fixed]
+
+  - id: method/handrail
+    label:
+      en: Handrail
+      de: Handlauf
+      fr: Main courante
+      it: Corrimano
+    definition:
+      en: Wall-mounted or post-mounted handrail along a stair or ramp, without fall-protection infill.
+      de: Wand- oder pfostenmontierter Handlauf an Treppe oder Rampe, ohne absturzsichernde Füllung.
+      fr: Main courante murale ou sur montants le long d'un escalier ou d'une rampe, sans remplissage antichute.
+      it: Corrimano a parete o su montanti lungo una scala o rampa, senza riempimento anticaduta.
+    product: product/rap-handrail
+    trade: metal-construction
+    result: element/architecture-railing
+    steps:
+      - id: brackets
+        label:
+          en: Brackets
+          de: Halter
+          fr: Supports
+          it: Supporti
+        requires: [support-ready]
+        produces: [posts-fixed]
+        checklist:
+          - en: Brackets fixed at the specified height parallel to the pitch line
+            de: Halter auf vorgegebener Höhe parallel zur Lauflinie befestigt
+            fr: Supports fixés à la hauteur prescrite parallèlement à la ligne de pente
+            it: Supporti fissati all'altezza prescritta paralleli alla linea di pendenza
+        tolerances: [alignment]
+      - id: rail
+        label:
+          en: Rail
+          de: Handlauf
+          fr: Main courante
+          it: Corrimano
+        requires: [posts-fixed]
+        adds: [product/rap-handrail]
+        produces: [railing-complete]
+        checklist:
+          - en: Rail continuous across landings, ends returned
+            de: Handlauf über Podeste durchgehend, Enden zurückgeführt
+            fr: Main courante continue sur les paliers, extrémités rentrées
+            it: Corrimano continuo sui pianerottoli, estremità ripiegate
+        meets: [requirement/sia-358]
+
+  - id: method/insitu-concrete-parapet
+    label:
+      en: In-situ concrete parapet
+      de: Ortbetonbrüstung
+      fr: Garde-corps en béton coulé sur place
+      it: Parapetto in calcestruzzo gettato in opera
+    definition:
+      en: Reinforced concrete upstand cast on the slab edge as fall protection.
+      de: Stahlbetonaufbordung am Deckenrand als Absturzsicherung betoniert.
+      fr: Relevé en béton armé coulé au bord de dalle comme protection antichute.
+      it: Rialzo in cemento armato gettato sul bordo di soletta come protezione anticaduta.
+    product: product/rap-parapet-insitu
+    trade: concrete
+    result: element/architecture-railing
+    steps:
+      - *setting-out
+      - <<: *insitu-reinforce
+        requires: [position-marked]
+      - *insitu-form
+      - <<: *insitu-pour
+        adds: [product/rap-parapet-insitu]
+        produces: [parapet-cast]
+      - <<: *railing-check
+        requires: [parapet-cast]
+
+  - id: method/precast-parapet
+    label:
+      en: Precast parapet
+      de: Betonfertigteilbrüstung
+      fr: Garde-corps préfabriqué en béton
+      it: Parapetto prefabbricato in calcestruzzo
+    definition:
+      en: Factory-made concrete parapet elements set on the slab edge and connected.
+      de: Im Werk gefertigte Brüstungselemente aus Beton, am Deckenrand versetzt und verbunden.
+      fr: Éléments de garde-corps en béton fabriqués en usine, posés au bord de dalle et assemblés.
+      it: Elementi di parapetto in calcestruzzo prodotti in fabbrica, posati sul bordo di soletta e collegati.
+    product: product/rap-parapet-precast
+    trade: precast-erection
+    result: element/architecture-railing
+    steps:
+      - *setting-out
+      - <<: *precast-erect
+        adds: [product/rap-parapet-precast]
+      - <<: *precast-connect
+        produces: [parapet-connected]
+      - <<: *railing-check
+        requires: [parapet-connected]
+
+  - id: method/masonry-parapet
+    label:
+      en: Masonry parapet
+      de: Gemauerte Brüstung
+      fr: Garde-corps en maçonnerie
+      it: Parapetto in muratura
+    definition:
+      en: Masonry upstand built on the slab edge with a coping, as fall protection.
+      de: Gemauerte Aufbordung am Deckenrand mit Abdeckung, als Absturzsicherung.
+      fr: Relevé maçonné au bord de dalle avec couronnement, comme protection antichute.
+      it: Rialzo in muratura sul bordo di soletta con copertina, come protezione anticaduta.
+    product: product/rap-parapet-masonry
+    trade: masonry
+    result: element/architecture-railing
+    steps:
+      - *setting-out
+      - id: walling
+        label:
+          en: Walling and coping
+          de: Aufmauern und Abdeckung
+          fr: Maçonnerie et couronnement
+          it: Muratura e copertina
+        requires: [position-marked]
+        adds: [product/rap-parapet-masonry]
+        produces: [parapet-built]
+        checklist:
+          - en: Parapet tied to the structure for the horizontal load
+            de: Brüstung für die Horizontallast mit dem Tragwerk verbunden
+            fr: Garde-corps lié à la structure pour la charge horizontale
+            it: Parapetto collegato alla struttura per il carico orizzontale
+          - en: Coping fitted with fall and drip
+            de: Abdeckung mit Gefälle und Tropfkante montiert
+            fr: Couronnement posé avec pente et larmier
+            it: Copertina montata con pendenza e gocciolatoio
+        tolerances: [verticality, slope]
+        meets: [requirement/sia-266]
+      - <<: *railing-check
+        requires: [parapet-built]

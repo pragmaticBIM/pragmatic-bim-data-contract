@@ -1,0 +1,136 @@
+id: method/system-partition
+label:
+  en: Demountable system partition
+  de: Systemtrennwand
+  fr: Cloison système démontable
+  it: Parete sistema smontabile
+definition:
+  en: Non-load-bearing interior partition of prefabricated, demountable posts, panels, and glazing, mounted on the finished floor.
+  de: Nichttragende Innenwand aus vorgefertigten, demontierbaren Pfosten, Paneelen und Verglasungen, auf dem Fertigboden montiert.
+  fr: Cloison intérieure non porteuse en poteaux, panneaux et vitrages préfabriqués démontables, montée sur le sol fini.
+  it: Parete interna non portante in montanti, pannelli e vetrate prefabbricati smontabili, montata sul pavimento finito.
+product: product/swp-system-partition
+trade: system-partition
+result: element/architecture-wall-interior
+
+steps:
+  - id: setting-out
+    label:
+      en: Setting out
+      de: Einmessen
+      fr: Implantation
+      it: Tracciamento
+    requires: [floor-finish-complete]
+    produces: [layout-marked]
+    checklist:
+      - en: Partition axes and door positions marked from the model
+        de: Wandachsen und Türpositionen gemäss Modell angezeichnet
+        fr: Axes de cloison et positions de portes marqués selon le modèle
+        it: Assi di parete e posizioni porte segnate secondo il modello
+      - en: Ceiling connection checked against suspended ceiling or slab
+        de: Deckenanschluss an abgehängte Decke oder Rohdecke geprüft
+        fr: Raccord plafond vérifié sur faux plafond ou dalle brute
+        it: Raccordo a soffitto verificato su controsoffitto o soletta grezza
+    tolerances: [alignment]
+
+  - id: rails
+    label:
+      en: Floor and ceiling rails
+      de: Boden- und Deckenschienen
+      fr: Rails de sol et de plafond
+      it: Guide a pavimento e a soffitto
+    requires: [layout-marked]
+    adds: [product/swp-system-partition]
+    produces: [rails-fixed]
+    checklist:
+      - en: Rails fixed without damaging the finished floor
+        de: Schienen ohne Beschädigung des Fertigbodens befestigt
+        fr: Rails fixés sans endommager le sol fini
+        it: Guide fissate senza danneggiare il pavimento finito
+      - en: Acoustic seals at floor and ceiling rails as specified
+        de: Schalldichtungen an Boden- und Deckenschiene gemäss Vorgabe
+        fr: Joints acoustiques aux rails sol et plafond selon spécification
+        it: Guarnizioni acustiche alle guide pavimento e soffitto secondo specifica
+    tolerances: [alignment, levelness]
+
+  - id: posts
+    label:
+      en: Posts
+      de: Pfosten
+      fr: Poteaux
+      it: Montanti
+    requires: [rails-fixed]
+    produces: [posts-standing]
+    checklist:
+      - en: Posts plumb and clamped between the rails
+        de: Pfosten lotrecht zwischen den Schienen verspannt
+        fr: Poteaux d'aplomb et serrés entre les rails
+        it: Montanti a piombo e bloccati tra le guide
+      - en: Door frames integrated at the modelled positions
+        de: Türzargen an den modellierten Positionen integriert
+        fr: Huisseries intégrées aux positions du modèle
+        it: Telai porta integrati alle posizioni del modello
+    tolerances: [verticality]
+
+  - id: services
+    label:
+      en: Services
+      de: Installationen
+      fr: Installations
+      it: Impianti
+    requires: [posts-standing]
+    trades: [electrical]
+    produces: [services-installed]
+    checklist:
+      - en: Cables routed in the post channels
+        de: Kabel in den Pfostenkanälen geführt
+        fr: Câbles passés dans les canaux des poteaux
+        it: Cavi passati nei canali dei montanti
+      - en: Outlet and switch positions as in the model
+        de: Steckdosen- und Schalterpositionen gemäss Modell
+        fr: Positions prises et interrupteurs selon le modèle
+        it: Posizioni prese e interruttori secondo il modello
+    hold_point:
+      en: Services inspected before panels are hung
+      de: Installationen vor dem Einhängen der Paneele abgenommen
+      fr: Installations réceptionnées avant pose des panneaux
+      it: Impianti collaudati prima del montaggio dei pannelli
+
+  - id: panels
+    label:
+      en: Panels and glazing
+      de: Paneele und Verglasung
+      fr: Panneaux et vitrage
+      it: Pannelli e vetrata
+    requires: [services-installed]
+    produces: [panels-hung]
+    checklist:
+      - en: Panels and glazing hung and adjusted, joints even
+        de: Paneele und Verglasung eingehängt und justiert, Fugen gleichmässig
+        fr: Panneaux et vitrage accrochés et réglés, joints réguliers
+        it: Pannelli e vetrata agganciati e regolati, giunti uniformi
+      - en: Acoustic infill installed where specified
+        de: Schalldämmeinlage wo vorgegeben eingebaut
+        fr: Remplissage acoustique posé où prescrit
+        it: Riempimento acustico installato dove prescritto
+    tolerances: [flatness, joint-width]
+    meets: [requirement/sia-181]
+
+  - id: doors
+    label:
+      en: Doors
+      de: Türen
+      fr: Portes
+      it: Porte
+    requires: [panels-hung]
+    adds: [element/architecture-door-interior]
+    produces: [partition-complete]
+    checklist:
+      - en: Door leaves hung and adjusted, hardware working
+        de: Türblätter eingehängt und justiert, Beschläge funktionstüchtig
+        fr: Vantaux accrochés et réglés, ferrures fonctionnelles
+        it: Ante montate e regolate, ferramenta funzionante
+      - en: Door seals continuous
+        de: Türdichtungen umlaufend geschlossen
+        fr: Joints de porte continus
+        it: Guarnizioni porta continue

@@ -1282,6 +1282,2346 @@
     "source": "classification/abstract-company-sector-classification/company-sector-classification.skos.ttl",
     "uri": "https://pragmaticbim.ch/c/company-sector/scheme"
   },
+  "AbstractConstructionMethod": {
+    "concepts": {
+      "METHOD-ACCESS-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Herausnehmbare Bodenplatten auf h\u00f6henverstellbaren St\u00fctzen mit Installationshohlraum darunter.",
+          "en": "Removable floor panels on adjustable pedestals with a service void beneath."
+        },
+        "labels": {
+          "de": "Doppelboden",
+          "en": "Access floor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-ACCESS-FLOOR"
+      },
+      "METHOD-ALUMINIUM-WINDOW": {
+        "broader": null,
+        "definition": {
+          "de": "Thermisch getrenntes Aluminiumfenster, in der Wand\u00f6ffnung befestigt.",
+          "en": "Thermally broken aluminium window fixed in the wall opening."
+        },
+        "labels": {
+          "de": "Aluminiumfenster",
+          "en": "Aluminium window"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-ALUMINIUM-WINDOW"
+      },
+      "METHOD-ARTIFICIAL-STONE-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Terrazzo- oder Kunststeinplatten im Kleber- oder M\u00f6rtelbett verlegt, verfugt, geschliffen und versiegelt.",
+          "en": "Terrazzo or artificial stone tiles laid in adhesive or mortar bed, grouted, ground, and sealed."
+        },
+        "labels": {
+          "de": "Kunststeinboden",
+          "en": "Artificial stone floor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-ARTIFICIAL-STONE-FLOOR"
+      },
+      "METHOD-ARTIFICIAL-STONE-WALL-ANCHORED": {
+        "broader": null,
+        "definition": {
+          "de": "Kunststeinplatten an Ankern vor der Wand versetzt.",
+          "en": "Artificial stone panels hung on anchors in front of the wall."
+        },
+        "labels": {
+          "de": "Verankerte Kunststeinbekleidung",
+          "en": "Anchored artificial stone wall cladding"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-ARTIFICIAL-STONE-WALL-ANCHORED"
+      },
+      "METHOD-ARTIFICIAL-STONE-WALL-BONDED": {
+        "broader": null,
+        "definition": {
+          "de": "Kunststeinplatten im Kleber auf die Wand verlegt.",
+          "en": "Artificial stone tiles bonded in adhesive on the wall."
+        },
+        "labels": {
+          "de": "Geklebte Kunststeinbekleidung",
+          "en": "Bonded artificial stone wall cladding"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-ARTIFICIAL-STONE-WALL-BONDED"
+      },
+      "METHOD-BALUSTER-RAILING": {
+        "broader": null,
+        "definition": {
+          "de": "Metallgel\u00e4nder mit senkrechten St\u00e4ben zwischen Pfosten und Handlauf.",
+          "en": "Metal railing with vertical balusters between posts and a handrail."
+        },
+        "labels": {
+          "de": "Metallgel\u00e4nder mit St\u00e4ben",
+          "en": "Metal baluster railing"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-BALUSTER-RAILING"
+      },
+      "METHOD-BIPV-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Photovoltaikmodule als Fassadenbekleidung auf hinterl\u00fcfteter Unterkonstruktion, an den Wechselrichter angeschlossen.",
+          "en": "Photovoltaic modules used as the facade cladding on a ventilated subframe, wired to the inverter."
+        },
+        "labels": {
+          "de": "Geb\u00e4udeintegrierte Photovoltaikfassade",
+          "en": "Building-integrated photovoltaic facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-BIPV-FACADE"
+      },
+      "METHOD-BONDED-SCREED": {
+        "broader": null,
+        "definition": {
+          "de": "Zementunterlagsboden direkt auf die vorbereitete Rohdecke verbunden.",
+          "en": "Cement screed bonded directly to the prepared structural slab."
+        },
+        "labels": {
+          "de": "Verbundestrich",
+          "en": "Bonded screed"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-BONDED-SCREED"
+      },
+      "METHOD-BORED-PILE": {
+        "broader": null,
+        "definition": {
+          "de": "Ortbetonpfahl, bis in die tragf\u00e4hige Schicht gebohrt und mit Bewehrungskorb versehen.",
+          "en": "Cast-in-place concrete pile bored to the bearing stratum and reinforced with a cage."
+        },
+        "labels": {
+          "de": "Bohrpfahl",
+          "en": "Bored pile"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-BORED-PILE"
+      },
+      "METHOD-BRICK-SLIP-ETICS": {
+        "broader": null,
+        "definition": {
+          "de": "Klinkerriemchen in die Armierungsschicht einer Aussenw\u00e4rmed\u00e4mmung geklebt und verfugt.",
+          "en": "Brick slips bonded into the reinforced base coat of an ETICS and pointed."
+        },
+        "labels": {
+          "de": "Klinkerriemchen auf Aussenw\u00e4rmed\u00e4mmung",
+          "en": "Brick slips on ETICS"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-BRICK-SLIP-ETICS"
+      },
+      "METHOD-BRICK-SLIP-VENTILATED-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Klinkerriemchen oder -paneele auf hinterl\u00fcftetem Schienensystem \u00fcber D\u00e4mmung.",
+          "en": "Brick slips or brick panels hung on a ventilated rail system over insulation."
+        },
+        "labels": {
+          "de": "Hinterl\u00fcftete Klinkerriemchenfassade",
+          "en": "Ventilated brick slip facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-BRICK-SLIP-VENTILATED-FACADE"
+      },
+      "METHOD-CABLE-MESH-RAILING": {
+        "broader": null,
+        "definition": {
+          "de": "Gel\u00e4nder mit gespannten Seilen oder Edelstahlnetz zwischen Pfosten.",
+          "en": "Railing with tensioned cables or stainless mesh between posts."
+        },
+        "labels": {
+          "de": "Seil- oder Netzgel\u00e4nder",
+          "en": "Cable or mesh railing"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CABLE-MESH-RAILING"
+      },
+      "METHOD-CARPET-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Teppichbahnen oder -fliesen auf gespachteltem Unterlagsboden geklebt oder fixiert.",
+          "en": "Broadloom carpet or carpet tiles bonded or fixed with tackifier on levelled screed."
+        },
+        "labels": {
+          "de": "Textiler Bodenbelag",
+          "en": "Textile carpet"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CARPET-FLOOR"
+      },
+      "METHOD-CAVITY-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Durchgehender Boden aus Platten oder Fliessestrich auf St\u00fctzen \u00fcber einem Installationshohlraum, mit Revisions\u00f6ffnungen.",
+          "en": "Continuous floor of boards or poured screed on pedestals over a service void, with access hatches."
+        },
+        "labels": {
+          "de": "Hohlboden",
+          "en": "Cavity floor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CAVITY-FLOOR"
+      },
+      "METHOD-CERAMIC-TILE-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Keramik- oder Feinsteinzeugplatten im D\u00fcnnbett auf Unterlagsboden verlegt, verfugt und versiegelt.",
+          "en": "Ceramic or porcelain tiles laid in thin-bed adhesive on screed, grouted and sealed."
+        },
+        "labels": {
+          "de": "Keramischer Bodenbelag",
+          "en": "Ceramic tile floor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CERAMIC-TILE-FLOOR"
+      },
+      "METHOD-CERAMIC-VENTILATED-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Keramikplatten oder -baguettes auf hinterl\u00fcfteter Unterkonstruktion geklemmt.",
+          "en": "Ceramic tiles or baguettes clipped to a ventilated subframe over insulation."
+        },
+        "labels": {
+          "de": "Hinterl\u00fcftete Keramikfassade",
+          "en": "Ventilated ceramic facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CERAMIC-VENTILATED-FACADE"
+      },
+      "METHOD-CERAMIC-WALL-TILE": {
+        "broader": null,
+        "definition": {
+          "de": "Keramik- oder Feinsteinzeugplatten im D\u00fcnnbett geklebt, verfugt und versiegelt.",
+          "en": "Ceramic or porcelain tiles bonded in thin-bed adhesive, grouted and sealed."
+        },
+        "labels": {
+          "de": "Keramischer Wandbelag",
+          "en": "Ceramic wall tile"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CERAMIC-WALL-TILE"
+      },
+      "METHOD-CLAY-TILE-ROOF": {
+        "broader": null,
+        "definition": {
+          "de": "Steildach mit Falz- oder Biberschwanzziegeln aus Ton auf Lattung \u00fcber hinterl\u00fcftetem Unterdach.",
+          "en": "Pitched roof covered with interlocking or plain clay tiles on battens over a ventilated underlay."
+        },
+        "labels": {
+          "de": "Tonziegeldach",
+          "en": "Clay tile roof"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CLAY-TILE-ROOF"
+      },
+      "METHOD-CLT-SLAB": {
+        "broader": null,
+        "definition": {
+          "de": "Decke aus Brettsperrholzelementen, per Kran verlegt, zur Scheibe verbunden und luftdicht abgeklebt.",
+          "en": "Slab of cross-laminated timber panels laid by crane, connected into a diaphragm, and sealed airtight."
+        },
+        "labels": {
+          "de": "Brettsperrholzdecke",
+          "en": "Cross-laminated timber slab"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CLT-SLAB"
+      },
+      "METHOD-COMPOSITE-BEAM-SLAB": {
+        "broader": null,
+        "definition": {
+          "de": "Betondecke auf Stahltr\u00e4gern betoniert oder verlegt und \u00fcber Verbundmittel mit ihnen zum Verbund gebracht.",
+          "en": "Concrete slab cast or laid on steel beams and made to act compositely with them through shear connectors."
+        },
+        "labels": {
+          "de": "Verbundtr\u00e4gerdecke",
+          "en": "Composite beam slab"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-COMPOSITE-BEAM-SLAB"
+      },
+      "METHOD-COMPOSITE-DECK-SLAB": {
+        "broader": null,
+        "definition": {
+          "de": "Profilblech auf Stahltr\u00e4gern als verlorene Schalung, mit Kopfbolzend\u00fcbeln und Ortbetonauflage.",
+          "en": "Profiled steel decking laid on steel beams as permanent formwork, with shear studs and an in-situ concrete topping."
+        },
+        "labels": {
+          "de": "Profilblech-Verbunddecke",
+          "en": "Composite slab on steel decking"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-COMPOSITE-DECK-SLAB"
+      },
+      "METHOD-CONCRETE-TILE-ROOF": {
+        "broader": null,
+        "definition": {
+          "de": "Steildach mit Betondachsteinen auf Lattung \u00fcber hinterl\u00fcftetem Unterdach.",
+          "en": "Pitched roof covered with concrete roof tiles on battens over a ventilated underlay."
+        },
+        "labels": {
+          "de": "Betonziegeldach",
+          "en": "Concrete tile roof"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CONCRETE-TILE-ROOF"
+      },
+      "METHOD-CONTINUOUS-ROOFLIGHT": {
+        "broader": null,
+        "definition": {
+          "de": "Durchgehendes Lichtband aus Glas oder Polycarbonat auf langem Aufsatzkranz \u00fcber einer Dach\u00f6ffnung.",
+          "en": "Continuous rooflight of glazing or polycarbonate on a long upstand over a roof opening."
+        },
+        "labels": {
+          "de": "Lichtband",
+          "en": "Continuous rooflight"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CONTINUOUS-ROOFLIGHT"
+      },
+      "METHOD-CURTAIN-WALL-STICK": {
+        "broader": null,
+        "definition": {
+          "de": "Vorhangfassade aus Pfosten und Riegeln, vor Ort auf Konsolen an den Deckenr\u00e4ndern montiert, verglast und abgedichtet.",
+          "en": "Curtain wall of mullions and transoms assembled on site on brackets at the slab edges, glazed and sealed in place."
+        },
+        "labels": {
+          "de": "Pfosten-Riegel-Fassade",
+          "en": "Stick curtain wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CURTAIN-WALL-STICK"
+      },
+      "METHOD-CURTAIN-WALL-UNITISED": {
+        "broader": null,
+        "definition": {
+          "de": "Vorhangfassade aus geschosshohen, im Werk verglasten Elementen, an Deckenrandkonsolen eingeh\u00e4ngt und \u00fcber Steck- und Pfostenst\u00f6sse verbunden.",
+          "en": "Curtain wall of storey-high factory-glazed units hung from slab-edge brackets and joined by interlocking stack and mullion joints."
+        },
+        "labels": {
+          "de": "Elementfassade",
+          "en": "Unitised curtain wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-CURTAIN-WALL-UNITISED"
+      },
+      "METHOD-DRIVEN-PILE": {
+        "broader": null,
+        "definition": {
+          "de": "Betonfertig- oder Stahlpfahl, bis zum Abbruchkriterium gerammt.",
+          "en": "Precast concrete or steel pile driven to the set criterion."
+        },
+        "labels": {
+          "de": "Rammpfahl",
+          "en": "Driven pile"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-DRIVEN-PILE"
+      },
+      "METHOD-DRYWALL-PARTITION-SINGLE-STUD": {
+        "broader": null,
+        "definition": {
+          "de": "Nichttragende Innenwand auf einer Reihe Metallst\u00e4nder, beidseitig beplankt, mit Installationen im Hohlraum.",
+          "en": "Non-load-bearing interior partition on one row of metal studs, boarded on both sides with services in the cavity."
+        },
+        "labels": {
+          "de": "Einfachst\u00e4nderwand in Trockenbau",
+          "en": "Single-stud drywall partition"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-DRYWALL-PARTITION-SINGLE-STUD"
+      },
+      "METHOD-EXTERIOR-PAINT-COATING": {
+        "broader": null,
+        "definition": {
+          "de": "Sch\u00fctzender Anstrich oder Beschichtung auf Putz, Beton oder Mauerwerk.",
+          "en": "Protective paint or coating system applied on render, concrete, or masonry."
+        },
+        "labels": {
+          "de": "Aussenanstrich",
+          "en": "Exterior paint or coating"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-EXTERIOR-PAINT-COATING"
+      },
+      "METHOD-FACADE-GLAZING-UNIT": {
+        "broader": null,
+        "definition": {
+          "de": "Grosses festes oder \u00f6ffenbares Verglasungselement in einer Fassaden\u00f6ffnung oder zwischen Tragwerksteilen.",
+          "en": "Large fixed or opening glazing unit set into a facade opening or between structural members."
+        },
+        "labels": {
+          "de": "Fassadenverglasungselement",
+          "en": "Facade glazing unit"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-FACADE-GLAZING-UNIT"
+      },
+      "METHOD-FIBRE-CEMENT-VENTILATED-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Faserzementplatten oder -schiefer auf hinterl\u00fcfteter Unterkonstruktion \u00fcber D\u00e4mmung.",
+          "en": "Fibre-cement boards or slates fixed to a ventilated subframe over insulation."
+        },
+        "labels": {
+          "de": "Hinterl\u00fcftete Faserzementfassade",
+          "en": "Ventilated fibre-cement facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-FIBRE-CEMENT-VENTILATED-FACADE"
+      },
+      "METHOD-FLAT-ROOF-BITUMEN": {
+        "broader": null,
+        "definition": {
+          "de": "Warmdach mit Dampfbremse, Gef\u00e4lled\u00e4mmung und zweilagiger gefl\u00e4mmter Bitumenabdichtung.",
+          "en": "Warm flat roof with vapour control, tapered insulation, and two layers of torch-applied bitumen membrane."
+        },
+        "labels": {
+          "de": "Bitumen-Flachdach",
+          "en": "Bitumen flat roof"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-FLAT-ROOF-BITUMEN"
+      },
+      "METHOD-FLAT-ROOF-DOME": {
+        "broader": null,
+        "definition": {
+          "de": "Acryl- oder Polycarbonatkuppel auf Aufsatzkranz, an die Flachdachabdichtung angeschlossen.",
+          "en": "Acrylic or polycarbonate dome on an upstand sealed into the flat roof waterproofing."
+        },
+        "labels": {
+          "de": "Lichtkuppel",
+          "en": "Flat-roof dome"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-FLAT-ROOF-DOME"
+      },
+      "METHOD-FLAT-ROOF-LIQUID": {
+        "broader": null,
+        "definition": {
+          "de": "Flachdach mit armierter Fl\u00fcssigabdichtung, nahtlos an Details.",
+          "en": "Flat roof waterproofed with a reinforced liquid-applied membrane, seamless at details."
+        },
+        "labels": {
+          "de": "Fl\u00fcssigkunststoff-Flachdach",
+          "en": "Liquid-applied flat roof"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-FLAT-ROOF-LIQUID"
+      },
+      "METHOD-FLAT-ROOF-SINGLE-PLY": {
+        "broader": null,
+        "definition": {
+          "de": "Warmdach mit einlagiger Kunststoffbahn, mechanisch befestigt oder aufliegend, N\u00e4hte heissluftverschweisst.",
+          "en": "Warm flat roof with a single-ply synthetic membrane, mechanically fixed or ballasted, seams hot-air welded."
+        },
+        "labels": {
+          "de": "Kunststoffbahnen-Flachdach",
+          "en": "Single-ply membrane flat roof"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-FLAT-ROOF-SINGLE-PLY"
+      },
+      "METHOD-FLOATING-SCREED": {
+        "broader": null,
+        "definition": {
+          "de": "Unterlagsboden auf W\u00e4rme- und Trittschalld\u00e4mmung, durch Randstreifen von den W\u00e4nden getrennt.",
+          "en": "Screed laid on thermal and impact sound insulation, separated from walls by edge strips."
+        },
+        "labels": {
+          "de": "Schwimmender Unterlagsboden",
+          "en": "Floating screed"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-FLOATING-SCREED"
+      },
+      "METHOD-FOLDING-GATE": {
+        "broader": null,
+        "definition": {
+          "de": "Tor aus gelenkig verbundenen Fl\u00fcgeln, die entlang einer Laufschiene zur Seite falten.",
+          "en": "Gate of hinged leaves folding to the side along a top track."
+        },
+        "labels": {
+          "de": "Falttor",
+          "en": "Folding gate"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-FOLDING-GATE"
+      },
+      "METHOD-FOUNDATION-DRAINAGE": {
+        "broader": null,
+        "definition": {
+          "de": "Sickerleitung, Filterschicht und Schutzplatten, die Wasser von den Untergeschossw\u00e4nden fernhalten.",
+          "en": "Perimeter drain, filter layer, and protection boards that keep water away from the basement walls."
+        },
+        "labels": {
+          "de": "Sickerleitung und Schutzschicht",
+          "en": "Foundation drainage and protection"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-FOUNDATION-DRAINAGE"
+      },
+      "METHOD-GLASS-DOOR-AUTOMATIC": {
+        "broader": null,
+        "definition": {
+          "de": "Schiebe-, Dreh- oder Karussellt\u00fcr aus Glas mit Antrieb und Sicherheitssensorik.",
+          "en": "Sliding, swing, or revolving glazed door with powered drive and safety sensors."
+        },
+        "labels": {
+          "de": "Automatische Glasschiebet\u00fcr",
+          "en": "Automatic glazed door"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-GLASS-DOOR-AUTOMATIC"
+      },
+      "METHOD-GLASS-DOOR-FRAMED": {
+        "broader": null,
+        "definition": {
+          "de": "T\u00fcr mit verglastem Fl\u00fcgel in Metall- oder Holzrahmen.",
+          "en": "Door with glazed leaf in a metal or wood frame."
+        },
+        "labels": {
+          "de": "Gerahmte Glast\u00fcr",
+          "en": "Framed glazed door"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-GLASS-DOOR-FRAMED"
+      },
+      "METHOD-GLASS-DOOR-FRAMELESS": {
+        "broader": null,
+        "definition": {
+          "de": "Einscheibensicherheitsglas-Fl\u00fcgel mit Eckbeschl\u00e4gen, Drehlagern oder Laufschiene, ohne Rahmen.",
+          "en": "Toughened glass leaf on patch fittings, pivots, or a top track, without a frame."
+        },
+        "labels": {
+          "de": "Ganzglast\u00fcr",
+          "en": "Frameless glass door"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-GLASS-DOOR-FRAMELESS"
+      },
+      "METHOD-GLASS-RAILING-FRAMED": {
+        "broader": null,
+        "definition": {
+          "de": "Verbundsicherheitsglas in Rahmen oder Klemmprofil, mit Handlauf.",
+          "en": "Laminated safety glass panels held in a frame or base clamp profile, with handrail."
+        },
+        "labels": {
+          "de": "Gerahmtes Glasgel\u00e4nder",
+          "en": "Framed glass railing"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-GLASS-RAILING-FRAMED"
+      },
+      "METHOD-GLASS-RAILING-POINT-FIXED": {
+        "broader": null,
+        "definition": {
+          "de": "Tragendes Verbundsicherheitsglas, mit Punkthaltern am Deckenrand befestigt, ohne Pfosten.",
+          "en": "Structural laminated glass panels fixed by point fittings to the slab edge, without posts."
+        },
+        "labels": {
+          "de": "Punktgehaltenes Glasgel\u00e4nder",
+          "en": "Point-fixed glass railing"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-GLASS-RAILING-POINT-FIXED"
+      },
+      "METHOD-GREEN-ROOF-EXTENSIVE": {
+        "broader": null,
+        "definition": {
+          "de": "Flachdach mit wurzelfester Abdichtung, d\u00fcnner Substratschicht und pflegearmer Bepflanzung.",
+          "en": "Flat roof with root-resistant waterproofing, thin substrate layer, and low-maintenance planting."
+        },
+        "labels": {
+          "de": "Extensive Dachbegr\u00fcnung",
+          "en": "Extensive green roof"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-GREEN-ROOF-EXTENSIVE"
+      },
+      "METHOD-GREEN-ROOF-INTENSIVE": {
+        "broader": null,
+        "definition": {
+          "de": "Flachdach mit wurzelfester Abdichtung, tiefem Substrat und g\u00e4rtnerischer Bepflanzung mit Bew\u00e4sserung.",
+          "en": "Flat roof with root-resistant waterproofing, deep substrate, and garden planting with irrigation."
+        },
+        "labels": {
+          "de": "Intensive Dachbegr\u00fcnung",
+          "en": "Intensive green roof"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-GREEN-ROOF-INTENSIVE"
+      },
+      "METHOD-GROUND-INJECTION": {
+        "broader": null,
+        "definition": {
+          "de": "Injektionsgut in den Boden verpresst, um ihn unter oder neben dem Fundament zu verfestigen oder abzudichten.",
+          "en": "Grout injected into the ground to strengthen or seal it under or beside the foundation."
+        },
+        "labels": {
+          "de": "Bodeninjektion",
+          "en": "Ground injection"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-GROUND-INJECTION"
+      },
+      "METHOD-GYPSUM-CEILING-DIRECT": {
+        "broader": null,
+        "definition": {
+          "de": "Gipskartonplatten auf Lattung oder Direktabh\u00e4ngern nahe der Rohdecke, ohne Installationshohlraum.",
+          "en": "Gypsum boards fixed on battens or direct hangers close to the slab, without a service void."
+        },
+        "labels": {
+          "de": "Direkt befestigte Gipskartondecke",
+          "en": "Direct-fixed gypsum board ceiling"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-GYPSUM-CEILING-DIRECT"
+      },
+      "METHOD-GYPSUM-CEILING-SUSPENDED": {
+        "broader": null,
+        "definition": {
+          "de": "Gipskartonplatten auf abgeh\u00e4ngte Metallunterkonstruktion geschraubt, Fugen bewehrt und gespachtelt.",
+          "en": "Gypsum boards screwed to a suspended metal grid, joints taped and filled for a seamless finish."
+        },
+        "labels": {
+          "de": "Abgeh\u00e4ngte Gipskartondecke",
+          "en": "Suspended gypsum board ceiling"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-GYPSUM-CEILING-SUSPENDED"
+      },
+      "METHOD-HANDRAIL": {
+        "broader": null,
+        "definition": {
+          "de": "Wand- oder pfostenmontierter Handlauf an Treppe oder Rampe, ohne absturzsichernde F\u00fcllung.",
+          "en": "Wall-mounted or post-mounted handrail along a stair or ramp, without fall-protection infill."
+        },
+        "labels": {
+          "de": "Handlauf",
+          "en": "Handrail"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-HANDRAIL"
+      },
+      "METHOD-HEATED-SCREED": {
+        "broader": null,
+        "definition": {
+          "de": "Schwimmender Unterlagsboden mit eingebetteten Fussbodenheizungsrohren, mit kontrolliertem Aufheizprogramm getrocknet.",
+          "en": "Floating screed with embedded underfloor heating pipes, dried out by a controlled heating-up programme."
+        },
+        "labels": {
+          "de": "Heizunterlagsboden",
+          "en": "Heated screed"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-HEATED-SCREED"
+      },
+      "METHOD-HPL-VENTILATED-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "HPL- oder Kompaktplatten auf hinterl\u00fcfteter Unterkonstruktion \u00fcber D\u00e4mmung.",
+          "en": "HPL or compact laminate panels fixed to a ventilated subframe over insulation."
+        },
+        "labels": {
+          "de": "Hinterl\u00fcftete HPL-Fassade",
+          "en": "Ventilated HPL facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-HPL-VENTILATED-FACADE"
+      },
+      "METHOD-INSITU-BASEMENT-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Erdber\u00fchrte Stahlbetonwand, in zweiseitiger Schalung auf der Bodenplatte betoniert.",
+          "en": "Reinforced concrete wall against the ground, cast in two-sided formwork on the base slab."
+        },
+        "labels": {
+          "de": "Ortbeton-Untergeschosswand",
+          "en": "In-situ basement wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-INSITU-BASEMENT-WALL"
+      },
+      "METHOD-INSITU-CONCRETE-BEAM": {
+        "broader": null,
+        "definition": {
+          "de": "Stahlbetonunterzug auf gespriesster Schalung betoniert, meist mit der Decke.",
+          "en": "Reinforced concrete beam cast on shored formwork, usually with the slab."
+        },
+        "labels": {
+          "de": "Ortbetonunterzug",
+          "en": "In-situ concrete beam"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-INSITU-CONCRETE-BEAM"
+      },
+      "METHOD-INSITU-CONCRETE-COLUMN": {
+        "broader": null,
+        "definition": {
+          "de": "Stahlbetonst\u00fctze vor Ort in Schalung betoniert.",
+          "en": "Reinforced concrete column cast in formwork on site."
+        },
+        "labels": {
+          "de": "Ortbetonst\u00fctze",
+          "en": "In-situ concrete column"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-INSITU-CONCRETE-COLUMN"
+      },
+      "METHOD-INSITU-CONCRETE-PARAPET": {
+        "broader": null,
+        "definition": {
+          "de": "Stahlbetonaufbordung am Deckenrand als Absturzsicherung betoniert.",
+          "en": "Reinforced concrete upstand cast on the slab edge as fall protection."
+        },
+        "labels": {
+          "de": "Ortbetonbr\u00fcstung",
+          "en": "In-situ concrete parapet"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-INSITU-CONCRETE-PARAPET"
+      },
+      "METHOD-INSITU-CONCRETE-SLAB": {
+        "broader": null,
+        "definition": {
+          "de": "Stahlbetondecke vor Ort auf gespriesster Schalung betoniert.",
+          "en": "Reinforced concrete slab cast on shored formwork on site."
+        },
+        "labels": {
+          "de": "Ortbetondecke",
+          "en": "In-situ concrete slab"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-INSITU-CONCRETE-SLAB"
+      },
+      "METHOD-INSITU-CONCRETE-STAIR": {
+        "broader": null,
+        "definition": {
+          "de": "Stahlbetonlauf vor Ort in Stufenschalung betoniert, oft akustisch getrennt.",
+          "en": "Reinforced concrete flight cast in stepped formwork on site, often acoustically separated."
+        },
+        "labels": {
+          "de": "Ortbetontreppe",
+          "en": "In-situ concrete stair"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-INSITU-CONCRETE-STAIR"
+      },
+      "METHOD-INSITU-CONCRETE-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Stahlbetonwand vor Ort in Schalung betoniert, Einlagen und Aussparungen vor dem Betonieren gesetzt.",
+          "en": "Reinforced concrete wall cast in formwork on site, with services and openings set before the pour."
+        },
+        "labels": {
+          "de": "Ortbetonwand",
+          "en": "In-situ concrete wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-INSITU-CONCRETE-WALL"
+      },
+      "METHOD-INTERIOR-PAINT": {
+        "broader": null,
+        "definition": {
+          "de": "Anstrichsystem in mehreren Schichten auf gespachteltem und grundiertem Putz oder Platten.",
+          "en": "Paint system applied in coats on filled and primed plaster or board."
+        },
+        "labels": {
+          "de": "Innenanstrich",
+          "en": "Interior paint"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-INTERIOR-PAINT"
+      },
+      "METHOD-LAMINATE-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Laminatdielen mit Klickverbindung schwimmend auf Unterlage verlegt.",
+          "en": "Click-joined laminate boards laid floating on an underlay."
+        },
+        "labels": {
+          "de": "Laminatboden",
+          "en": "Laminate floor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-LAMINATE-FLOOR"
+      },
+      "METHOD-LIGHTWEIGHT-CONCRETE-PANEL-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Wand aus geschosshohen, im Werk gefertigten Leichtbetonelementen, per Kran ins M\u00f6rtelbett versetzt und vor Ort verbunden.",
+          "en": "Wall of storey-height lightweight concrete panels produced in the factory, set by crane on a mortar bed and joined on site."
+        },
+        "labels": {
+          "de": "Leichtbeton-Elementwand",
+          "en": "Lightweight concrete panel wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-LIGHTWEIGHT-CONCRETE-PANEL-WALL"
+      },
+      "METHOD-LIGHTWEIGHT-SLAB": {
+        "broader": null,
+        "definition": {
+          "de": "Decke aus Leichtstahl- oder Holzrahmen mit tragender Beplankung und Schallschutzaufbau.",
+          "en": "Slab of light steel or timber framing with structural boarding and an acoustic build-up."
+        },
+        "labels": {
+          "de": "Leichtbau-Decke",
+          "en": "Lightweight slab system"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-LIGHTWEIGHT-SLAB"
+      },
+      "METHOD-LIGHTWEIGHT-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Gerippe- oder Paneelwand ohne monolithischen Kern auf Metallunterkonstruktion, geschlossen mit Paneelen bzw. Beplankung, D\u00e4mmung und Bahnen.",
+          "en": "Framed or panelised non-monolithic wall on a metal subframe, closed with panels or sheathing, insulation, and membranes."
+        },
+        "labels": {
+          "de": "Leichtbauwand",
+          "en": "Lightweight framed wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-LIGHTWEIGHT-WALL"
+      },
+      "METHOD-LINOLEUM-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Linoleumbahnen oder -platten auf gespachteltem Unterlagsboden geklebt, N\u00e4hte verschweisst.",
+          "en": "Linoleum sheet or tiles bonded to levelled screed, seams welded."
+        },
+        "labels": {
+          "de": "Linoleumbelag",
+          "en": "Linoleum floor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-LINOLEUM-FLOOR"
+      },
+      "METHOD-LVT-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Vinylbahnen oder Designbel\u00e4ge auf gespachteltem Unterlagsboden geklebt oder als Klickdielen verlegt.",
+          "en": "Vinyl sheet or luxury vinyl tiles bonded to levelled screed or laid as click planks."
+        },
+        "labels": {
+          "de": "Vinyl- / LVT-Belag",
+          "en": "Vinyl / LVT floor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-LVT-FLOOR"
+      },
+      "METHOD-MASONRY-PARAPET": {
+        "broader": null,
+        "definition": {
+          "de": "Gemauerte Aufbordung am Deckenrand mit Abdeckung, als Absturzsicherung.",
+          "en": "Masonry upstand built on the slab edge with a coping, as fall protection."
+        },
+        "labels": {
+          "de": "Gemauerte Br\u00fcstung",
+          "en": "Masonry parapet"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MASONRY-PARAPET"
+      },
+      "METHOD-MASONRY-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Wand vor Ort aus Backstein-, Block- oder Natursteinen in M\u00f6rtel gemauert, Schlitze f\u00fcr Installationen nach dem Abbinden.",
+          "en": "Wall laid on site from brick, block, or stone units in mortar, with chases for services cut after the wall has set."
+        },
+        "labels": {
+          "de": "Mauerwerkswand",
+          "en": "Masonry wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MASONRY-WALL"
+      },
+      "METHOD-MEMBRANE-TANKING": {
+        "broader": null,
+        "definition": {
+          "de": "Durchgehende Abdichtungsbahn um Untergeschoss-Platte und -W\u00e4nde, vor dem Hinterf\u00fcllen gesch\u00fctzt.",
+          "en": "Continuous waterproofing membrane wrapped around the basement slab and walls, protected before backfill."
+        },
+        "labels": {
+          "de": "Schwarze Wanne",
+          "en": "Membrane tanking"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEMBRANE-TANKING"
+      },
+      "METHOD-MEP-AIR-GRILLE": {
+        "broader": null,
+        "definition": {
+          "de": "Zu-, Ab- oder \u00dcberstr\u00f6mgitter in der fertigen Wand oder Decke montiert und auf die Planluftmenge eingestellt.",
+          "en": "Supply, extract, or transfer grille fitted in the finished wall or ceiling and adjusted to its design air flow."
+        },
+        "labels": {
+          "de": "Luftgitter",
+          "en": "Air grille"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-AIR-GRILLE"
+      },
+      "METHOD-MEP-AIR-HANDLING-UNIT": {
+        "broader": null,
+        "definition": {
+          "de": "L\u00fcftungsger\u00e4t aus Sektionen in der Technikzentrale montiert, an Kan\u00e4le, Register, Strom und Steuerung angeschlossen.",
+          "en": "Air handling unit assembled from sections in the plant room, connected to ductwork, coils, power, and controls."
+        },
+        "labels": {
+          "de": "L\u00fcftungsger\u00e4t",
+          "en": "Air handling unit"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-AIR-HANDLING-UNIT"
+      },
+      "METHOD-MEP-AIR-VALVE": {
+        "broader": null,
+        "definition": {
+          "de": "Zu- oder Abluftventil bzw. Luftauslass in der fertigen Decke oder Wand montiert und auf die Planluftmenge eingestellt.",
+          "en": "Supply or extract air valve or diffuser fitted in the finished ceiling or wall and adjusted to its design air flow."
+        },
+        "labels": {
+          "de": "Luftventil oder Luftauslass",
+          "en": "Air valve or diffuser"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-AIR-VALVE"
+      },
+      "METHOD-MEP-BACKUP-GENERATOR": {
+        "broader": null,
+        "definition": {
+          "de": "Diesel- oder Gasaggregat mit Abgas-, Brennstoff- und K\u00fchlluftanschl\u00fcssen, auf die Notstromversorgung geschaltet.",
+          "en": "Diesel or gas generator set with exhaust, fuel, and cooling air connections, coupled to the emergency supply."
+        },
+        "labels": {
+          "de": "Notstromaggregat",
+          "en": "Backup generator"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-BACKUP-GENERATOR"
+      },
+      "METHOD-MEP-BOILER": {
+        "broader": null,
+        "definition": {
+          "de": "Gas-, \u00d6l- oder Holzkessel im Heizraum aufgestellt und an Heizkreise, Brennstoffversorgung und Abgasanlage angeschlossen.",
+          "en": "Gas, oil, or biomass boiler set in the boiler room and connected to the heating circuits, fuel supply, and flue."
+        },
+        "labels": {
+          "de": "Heizkessel",
+          "en": "Boiler"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-BOILER"
+      },
+      "METHOD-MEP-CHILLED-BEAM": {
+        "broader": null,
+        "definition": {
+          "de": "Aktiver oder passiver K\u00fchlbalken, an der Decke abgeh\u00e4ngt und an den Kaltwasserkreis sowie bei aktiver Ausf\u00fchrung an die Zuluft angeschlossen.",
+          "en": "Active or passive chilled beam suspended from the slab and connected to the chilled water circuit and, if active, to the supply air."
+        },
+        "labels": {
+          "de": "K\u00fchlbalken",
+          "en": "Chilled beam"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-CHILLED-BEAM"
+      },
+      "METHOD-MEP-CHILLED-CEILING-PANEL": {
+        "broader": null,
+        "definition": {
+          "de": "Metalldeckenplatten mit wasserf\u00fchrenden Registern, im Deckenraster eingeh\u00e4ngt und mit Schl\u00e4uchen an den Kaltwasserkreis angeschlossen.",
+          "en": "Metal ceiling panels with water-carrying registers, hung in the ceiling grid and connected to the chilled water circuit with hoses."
+        },
+        "labels": {
+          "de": "K\u00fchldeckenelement",
+          "en": "Chilled ceiling panel"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-CHILLED-CEILING-PANEL"
+      },
+      "METHOD-MEP-CHILLER": {
+        "broader": null,
+        "definition": {
+          "de": "K\u00e4ltemaschine in der Technikzentrale oder auf dem Dach aufgestellt und an Kaltwasser- und R\u00fcckk\u00fchlkreis angeschlossen.",
+          "en": "Chiller set in the plant room or on the roof and connected to the chilled water and recooling circuits."
+        },
+        "labels": {
+          "de": "K\u00e4ltemaschine",
+          "en": "Chiller"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-CHILLER"
+      },
+      "METHOD-MEP-COMPRESSOR": {
+        "broader": null,
+        "definition": {
+          "de": "Kompressor mit Druckbeh\u00e4lter und Aufbereitung in der Technikzentrale aufgestellt und ans Druckluftnetz angeschlossen.",
+          "en": "Compressor with receiver and air treatment set in the plant room and connected to the compressed air network."
+        },
+        "labels": {
+          "de": "Druckluftkompressor",
+          "en": "Compressed air compressor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-COMPRESSOR"
+      },
+      "METHOD-MEP-DATA-OUTLET": {
+        "broader": null,
+        "definition": {
+          "de": "Datendose als Abschluss eines horizontalen Kabels vom Patchpanel, als \u00dcbertragungsstrecke gemessen.",
+          "en": "Data outlet terminating a horizontal cable from the patch panel, certified as a permanent link."
+        },
+        "labels": {
+          "de": "Datendose",
+          "en": "Data outlet"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-DATA-OUTLET"
+      },
+      "METHOD-MEP-DISTRICT-HEAT-SUBSTATION": {
+        "broader": null,
+        "definition": {
+          "de": "\u00dcbergabestation mit W\u00e4rmetauscher, prim\u00e4rseitig am Fernw\u00e4rmenetz und sekund\u00e4rseitig an der Geb\u00e4udeheizung angeschlossen.",
+          "en": "Heat exchanger substation connected to the district heating network on the primary side and the building heating on the secondary side."
+        },
+        "labels": {
+          "de": "W\u00e4rme\u00fcbergabestation",
+          "en": "District heat substation"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-DISTRICT-HEAT-SUBSTATION"
+      },
+      "METHOD-MEP-FAN": {
+        "broader": null,
+        "definition": {
+          "de": "Rohr-, Dach- oder Boxventilator im Kanalsystem eingebaut und an Strom und Steuerung angeschlossen.",
+          "en": "Inline, roof, or box fan installed in the duct system and connected to power and controls."
+        },
+        "labels": {
+          "de": "Ventilator",
+          "en": "Fan"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-FAN"
+      },
+      "METHOD-MEP-FAN-COIL-COOLING": {
+        "broader": null,
+        "definition": {
+          "de": "Gebl\u00e4sekonvektor f\u00fcr K\u00fchlbetrieb, im Deckenhohlraum oder am Boden montiert, an Kaltwasserkreis und Kondensatablauf angeschlossen.",
+          "en": "Fan coil unit for cooling, mounted in the ceiling void or on the floor, connected to the chilled water circuit and condensate drain."
+        },
+        "labels": {
+          "de": "Gebl\u00e4sekonvektor (K\u00fchlen)",
+          "en": "Fan coil (cooling)"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-FAN-COIL-COOLING"
+      },
+      "METHOD-MEP-FAN-COIL-HEATING": {
+        "broader": null,
+        "definition": {
+          "de": "Gebl\u00e4sekonvektor f\u00fcr Heizbetrieb, im Deckenhohlraum oder am Boden montiert und an den Heizkreis angeschlossen.",
+          "en": "Fan coil unit for heating, mounted in the ceiling void or on the floor and connected to the heating circuit."
+        },
+        "labels": {
+          "de": "Gebl\u00e4sekonvektor (Heizen)",
+          "en": "Fan coil (heating)"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-FAN-COIL-HEATING"
+      },
+      "METHOD-MEP-FIRE-DAMPER": {
+        "broader": null,
+        "definition": {
+          "de": "Zertifizierte Brandschutzklappe in brandabschnittsbildender Wand oder Decke versetzt, gem\u00e4ss Pr\u00fcfung abgeschottet und an die Kan\u00e4le angeschlossen.",
+          "en": "Certified fire damper set in a fire-rated wall or slab, firestopped as tested, and connected to the ductwork."
+        },
+        "labels": {
+          "de": "Brandschutzklappe",
+          "en": "Fire damper"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-FIRE-DAMPER"
+      },
+      "METHOD-MEP-FIRE-DAMPER-ACTUATOR": {
+        "broader": null,
+        "definition": {
+          "de": "Motorischer Antrieb an einer Brandschutzklappe, auf Geb\u00e4udeautomation oder Brandmeldezentrale aufgeschaltet und auf Schliesszeit gepr\u00fcft.",
+          "en": "Motorised actuator on a fire damper, wired to the building automation or fire alarm control, and tested for closing time."
+        },
+        "labels": {
+          "de": "Brandschutzklappen-Antrieb",
+          "en": "Fire damper actuator"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-FIRE-DAMPER-ACTUATOR"
+      },
+      "METHOD-MEP-FIRE-PUMP": {
+        "broader": null,
+        "definition": {
+          "de": "L\u00f6schwasserpumpe f\u00fcr Sprinkler- oder Wandhydrantenanlage mit eigener gesicherter Stromversorgung und Pr\u00fcfleitung.",
+          "en": "Fire pump set for a sprinkler or hose reel system, with its own protected power supply and test line."
+        },
+        "labels": {
+          "de": "L\u00f6schwasserpumpe",
+          "en": "Fire pump"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-FIRE-PUMP"
+      },
+      "METHOD-MEP-FLOOR-DRAIN": {
+        "broader": null,
+        "definition": {
+          "de": "Bodenablauf in Decke oder Unterlagsboden versetzt, an die Entw\u00e4sserung angeschlossen, in die Abdichtung eingebunden und mit Rost versehen.",
+          "en": "Floor drain set in the slab or screed, connected to the drain, sealed into the waterproofing, and fitted with its grating."
+        },
+        "labels": {
+          "de": "Bodenablauf",
+          "en": "Floor drain"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-FLOOR-DRAIN"
+      },
+      "METHOD-MEP-FREE-COOLER": {
+        "broader": null,
+        "definition": {
+          "de": "R\u00fcckk\u00fchler auf dem Dach aufgestellt und mit Glykolgemisch an den K\u00fchlkreis angeschlossen.",
+          "en": "Dry cooler set on the roof and connected to the cooling circuit with a glycol mixture."
+        },
+        "labels": {
+          "de": "Freecooler",
+          "en": "Free cooler"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-FREE-COOLER"
+      },
+      "METHOD-MEP-GAS-OUTLET": {
+        "broader": null,
+        "definition": {
+          "de": "Gasentnahmeventil am Ende einer Gasleitung, auf Dichtheit gepr\u00fcft und f\u00fcr den Ger\u00e4teanschluss freigegeben.",
+          "en": "Gas outlet valve at the end of a gas branch, tightness tested and released for connection of the appliance."
+        },
+        "labels": {
+          "de": "Gasentnahmestelle",
+          "en": "Gas outlet valve"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-GAS-OUTLET"
+      },
+      "METHOD-MEP-GAS-REGULATOR": {
+        "broader": null,
+        "definition": {
+          "de": "Gasdruckregler beim Gashausanschluss mit Hauptabsperrarmatur und Z\u00e4hler montiert.",
+          "en": "Gas pressure regulator mounted at the gas service entry with main shut-off valve and meter."
+        },
+        "labels": {
+          "de": "Gasdruckregler",
+          "en": "Gas pressure regulator"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-GAS-REGULATOR"
+      },
+      "METHOD-MEP-GREASE-SEPARATOR": {
+        "broader": null,
+        "definition": {
+          "de": "Fettabscheider im Erdreich oder im Untergeschoss eingebaut und zwischen K\u00fcchenentw\u00e4sserung und Kanalisation geschaltet.",
+          "en": "Grease separator set in the ground or in the basement and connected between kitchen drainage and sewer."
+        },
+        "labels": {
+          "de": "Fettabscheider",
+          "en": "Grease separator"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-GREASE-SEPARATOR"
+      },
+      "METHOD-MEP-HEAT-PUMP-AIR": {
+        "broader": null,
+        "definition": {
+          "de": "Luft-Wasser-W\u00e4rmepumpe innen oder aussen aufgestellt und an Heizung, Kondensatablauf, Strom und Steuerung angeschlossen.",
+          "en": "Air-to-water heat pump set indoors or outdoors and connected to the heating system, condensate drain, power, and controls."
+        },
+        "labels": {
+          "de": "Luft-Wasser-W\u00e4rmepumpe",
+          "en": "Air-source heat pump"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-HEAT-PUMP-AIR"
+      },
+      "METHOD-MEP-HEAT-PUMP-GROUND": {
+        "broader": null,
+        "definition": {
+          "de": "Sole-Wasser-W\u00e4rmepumpe, angeschlossen an Erdw\u00e4rmesonden und Heizung.",
+          "en": "Brine-to-water heat pump connected to borehole heat exchangers and the heating system."
+        },
+        "labels": {
+          "de": "Sole-Wasser-W\u00e4rmepumpe",
+          "en": "Ground-source heat pump"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-HEAT-PUMP-GROUND"
+      },
+      "METHOD-MEP-HEAT-PUMP-WATER": {
+        "broader": null,
+        "definition": {
+          "de": "Wasser-Wasser-W\u00e4rmepumpe, die Grund- oder Oberfl\u00e4chenwasser \u00fcber F\u00f6rder- und R\u00fcckgabebrunnen nutzt.",
+          "en": "Water-to-water heat pump using groundwater or surface water through a supply and return well."
+        },
+        "labels": {
+          "de": "Wasser-Wasser-W\u00e4rmepumpe",
+          "en": "Water-source heat pump"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-HEAT-PUMP-WATER"
+      },
+      "METHOD-MEP-HOSE-REEL": {
+        "broader": null,
+        "definition": {
+          "de": "Wandhydrantenschrank, an die L\u00f6schwasserversorgung angeschlossen, auf Durchfluss und Druck gepr\u00fcft und signalisiert.",
+          "en": "Hose reel cabinet connected to the fire-fighting water supply, tested for flow and pressure, and signed."
+        },
+        "labels": {
+          "de": "Wandhydrant",
+          "en": "Hose reel"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-HOSE-REEL"
+      },
+      "METHOD-MEP-LIFTING-STATION": {
+        "broader": null,
+        "definition": {
+          "de": "Abwasserhebeanlage unterhalb der R\u00fcckstauebene, die \u00fcber eine R\u00fcckstauschleife in die Kanalisation f\u00f6rdert.",
+          "en": "Wastewater lifting station set below the backflow level, discharging over a backflow loop into the sewer."
+        },
+        "labels": {
+          "de": "Hebeanlage",
+          "en": "Lifting station"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-LIFTING-STATION"
+      },
+      "METHOD-MEP-LIGHT-FIXTURE": {
+        "broader": null,
+        "definition": {
+          "de": "Decken- oder Wandleuchte an einem Lichtstromkreis, nach der Deckenoberfl\u00e4che montiert.",
+          "en": "Ceiling or wall luminaire connected to a lighting circuit and fitted after the ceiling finish."
+        },
+        "labels": {
+          "de": "Leuchte",
+          "en": "Light fixture"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-LIGHT-FIXTURE"
+      },
+      "METHOD-MEP-MAIN-DISTRIBUTION-BOARD": {
+        "broader": null,
+        "definition": {
+          "de": "Niederspannungs-Hauptverteilung im Elektroraum aufgestellt und an Hausanschluss und Abg\u00e4nge angeschlossen.",
+          "en": "Main low-voltage distribution board set in the electrical room and connected to the service entry and outgoing feeders."
+        },
+        "labels": {
+          "de": "Hauptverteilung",
+          "en": "Main distribution board"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-MAIN-DISTRIBUTION-BOARD"
+      },
+      "METHOD-MEP-NETWORK-RACK": {
+        "broader": null,
+        "definition": {
+          "de": "Netzwerkrack im Technikraum aufgestellt, aktive Switches montiert, versorgt und konfiguriert.",
+          "en": "Network rack set in the communications room with active switches mounted, powered, and configured."
+        },
+        "labels": {
+          "de": "Netzwerkrack und Switch",
+          "en": "Network rack and switch"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-NETWORK-RACK"
+      },
+      "METHOD-MEP-PATCH-PANEL": {
+        "broader": null,
+        "definition": {
+          "de": "Patchpanel im Rack montiert, horizontale Kabel aufgelegt und \u00dcbertragungsstrecken gemessen.",
+          "en": "Patch panel mounted in the rack with horizontal cables terminated and permanent links certified."
+        },
+        "labels": {
+          "de": "Patchpanel",
+          "en": "Patch panel"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-PATCH-PANEL"
+      },
+      "METHOD-MEP-PRESSURE-BOOSTER": {
+        "broader": null,
+        "definition": {
+          "de": "Druckerh\u00f6hungsanlage f\u00fcr Trinkwasser beim Hausanschluss aufgestellt und ans Verteilnetz angeschlossen.",
+          "en": "Drinking water pressure booster set at the service entry and connected to the supply network."
+        },
+        "labels": {
+          "de": "Druckerh\u00f6hungsanlage",
+          "en": "Pressure booster"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-PRESSURE-BOOSTER"
+      },
+      "METHOD-MEP-RADIATOR": {
+        "broader": null,
+        "definition": {
+          "de": "Platten- oder R\u00f6hrenradiator an der fertigen Wand montiert, an den Heizkreis angeschlossen und hydraulisch abgeglichen.",
+          "en": "Panel or column radiator hung on the finished wall, connected to the heating circuit, and hydraulically balanced."
+        },
+        "labels": {
+          "de": "Heizk\u00f6rper",
+          "en": "Radiator"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-RADIATOR"
+      },
+      "METHOD-MEP-SENSOR-ACTUATOR": {
+        "broader": null,
+        "definition": {
+          "de": "Raum- oder Feldsensor bzw. Aktor am KNX- oder BACnet-Bus, adressiert und Datenpunkt f\u00fcr Datenpunkt gepr\u00fcft.",
+          "en": "Room or field sensor or actuator wired to the KNX or BACnet bus, addressed, and tested data point by data point."
+        },
+        "labels": {
+          "de": "Sensor oder Aktor",
+          "en": "Sensor or actuator"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-SENSOR-ACTUATOR"
+      },
+      "METHOD-MEP-SERVER": {
+        "broader": null,
+        "definition": {
+          "de": "Server in einem Rack im gek\u00fchlten Serverraum montiert, \u00fcber gesicherte Stromkreise versorgt und ans Netz angeschlossen.",
+          "en": "Server mounted in a rack in a cooled server room, powered from protected circuits and connected to the network."
+        },
+        "labels": {
+          "de": "Server",
+          "en": "Server"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-SERVER"
+      },
+      "METHOD-MEP-SHOWER": {
+        "broader": null,
+        "definition": {
+          "de": "Dusche mit Unterputz-Grundk\u00f6rper in der Wand, in die Abdichtung eingebunden und nach dem Plattenbelag montiert.",
+          "en": "Shower with concealed mixer body set in the wall, sealed into the waterproofing, and fitted after tiling."
+        },
+        "labels": {
+          "de": "Dusche",
+          "en": "Shower"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-SHOWER"
+      },
+      "METHOD-MEP-SINK-DRAIN": {
+        "broader": null,
+        "definition": {
+          "de": "Abwasseranschluss f\u00fcr Sp\u00fcl- oder Waschbecken, Siphon zusammen mit dem Apparat montiert.",
+          "en": "Drain connection for a sink or basin, with the trap fitted together with the fixture."
+        },
+        "labels": {
+          "de": "Sp\u00fclbeckenablauf",
+          "en": "Sink drain"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-SINK-DRAIN"
+      },
+      "METHOD-MEP-SMOKE-DETECTOR": {
+        "broader": null,
+        "definition": {
+          "de": "Automatischer Rauchmelder an einer Meldelinie, nach der Deckenoberfl\u00e4che montiert und mit der Brandmeldezentrale gepr\u00fcft.",
+          "en": "Automatic smoke detector on a detector line, mounted after the ceiling finish and tested with the fire alarm control panel."
+        },
+        "labels": {
+          "de": "Rauchmelder",
+          "en": "Smoke detector"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-SMOKE-DETECTOR"
+      },
+      "METHOD-MEP-SOCKET-OUTLET": {
+        "broader": null,
+        "definition": {
+          "de": "Unterputz- oder Aufputzsteckdose an einem Endstromkreis, vor dem Verputzen vorinstalliert und nach der Wandoberfl\u00e4che montiert.",
+          "en": "Flush or surface socket outlet on a final circuit, roughed in before plastering and fitted after the wall finish."
+        },
+        "labels": {
+          "de": "Steckdose",
+          "en": "Socket outlet"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-SOCKET-OUTLET"
+      },
+      "METHOD-MEP-SPRINKLER-HEAD": {
+        "broader": null,
+        "definition": {
+          "de": "Sprinklerkopf an einem Abgang des Sprinklernetzes, im Deckenraster positioniert und nach der Deckenoberfl\u00e4che montiert.",
+          "en": "Sprinkler head on a drop from the sprinkler network, positioned in the ceiling grid and fitted after the ceiling finish."
+        },
+        "labels": {
+          "de": "Sprinklerkopf",
+          "en": "Sprinkler head"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-SPRINKLER-HEAD"
+      },
+      "METHOD-MEP-SUB-DISTRIBUTION-BOARD": {
+        "broader": null,
+        "definition": {
+          "de": "Geschoss- oder Bereichsunterverteilung in Steigzone oder Wandnische montiert und an Zuleitung und Endstromkreise angeschlossen.",
+          "en": "Floor or area sub-distribution board mounted in a riser or wall recess and connected to its feeder and final circuits."
+        },
+        "labels": {
+          "de": "Unterverteilung",
+          "en": "Sub-distribution board"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-SUB-DISTRIBUTION-BOARD"
+      },
+      "METHOD-MEP-SWITCH": {
+        "broader": null,
+        "definition": {
+          "de": "Licht- oder Storenschalter an einem Endstromkreis, vor dem Verputzen vorinstalliert und nach der Wandoberfl\u00e4che montiert.",
+          "en": "Light or blind switch on a final circuit, roughed in before plastering and fitted after the wall finish."
+        },
+        "labels": {
+          "de": "Schalter",
+          "en": "Switch"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-SWITCH"
+      },
+      "METHOD-MEP-TAP": {
+        "broader": null,
+        "definition": {
+          "de": "Waschtisch- oder Sp\u00fcltischarmatur, an Kalt- und Warmwasser angeschlossen und nach der Wandoberfl\u00e4che montiert.",
+          "en": "Basin or sink tap connected to cold and hot water branches and fitted after the wall finish."
+        },
+        "labels": {
+          "de": "Wasserhahn",
+          "en": "Tap"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-TAP"
+      },
+      "METHOD-MEP-TRANSFORMER": {
+        "broader": null,
+        "definition": {
+          "de": "Mittelspannungstransformator in der Trafostation aufgestellt und an Mittel- und Niederspannungsnetz angeschlossen.",
+          "en": "Medium-voltage transformer set in a transformer room and connected to the medium- and low-voltage network."
+        },
+        "labels": {
+          "de": "Transformator",
+          "en": "Transformer"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-TRANSFORMER"
+      },
+      "METHOD-MEP-UNDERFLOOR-HEATING-MANIFOLD": {
+        "broader": null,
+        "definition": {
+          "de": "Verteiler im Wandschrank, an Steigleitung und Fussbodenheizkreise angeschlossen, vor dem Einbringen des Unterlagsbodens gepr\u00fcft.",
+          "en": "Manifold in a wall cabinet connected to the riser and to the underfloor heating loops, tested before the screed is laid."
+        },
+        "labels": {
+          "de": "Heizkreisverteiler Fussbodenheizung",
+          "en": "Underfloor heating manifold"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-UNDERFLOOR-HEATING-MANIFOLD"
+      },
+      "METHOD-MEP-UPS": {
+        "broader": null,
+        "definition": {
+          "de": "USV-Schr\u00e4nke und Batteriegestelle in bel\u00fcftetem Raum aufgestellt und zwischen Einspeisung und gesch\u00fctzte Stromkreise geschaltet.",
+          "en": "UPS cabinets and battery racks set in a ventilated room and connected between supply and protected circuits."
+        },
+        "labels": {
+          "de": "USV-Anlage",
+          "en": "Uninterruptible power supply"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-UPS"
+      },
+      "METHOD-MEP-WATER-HEATER": {
+        "broader": null,
+        "definition": {
+          "de": "Wassererw\u00e4rmer mit Speicher, angeschlossen an Kaltwasser, Warmwasser, Zirkulation und W\u00e4rmeerzeuger.",
+          "en": "Domestic hot water heater with storage connected to cold water, hot water, circulation, and heat source."
+        },
+        "labels": {
+          "de": "Wassererw\u00e4rmer",
+          "en": "Water heater"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-WATER-HEATER"
+      },
+      "METHOD-MEP-WC-FLUSH": {
+        "broader": null,
+        "definition": {
+          "de": "Unterputz-Sp\u00fclkasten im Vorwand-Installationselement, durch die Wand geschlossen und mit der Bet\u00e4tigungsplatte abgeschlossen.",
+          "en": "Concealed cistern in a pre-wall installation frame, closed by the wall and finished with the flush plate."
+        },
+        "labels": {
+          "de": "WC-Sp\u00fclkasten",
+          "en": "WC flush cistern"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-WC-FLUSH"
+      },
+      "METHOD-MEP-WC-OUTLET": {
+        "broader": null,
+        "definition": {
+          "de": "WC-Abwasseranschluss im Installationselement, WC-Schale nach der Wandoberfl\u00e4che montiert.",
+          "en": "WC drain connection in the installation frame, with the WC pan fitted after the wall finish."
+        },
+        "labels": {
+          "de": "WC-Ablauf",
+          "en": "WC outlet"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-WC-OUTLET"
+      },
+      "METHOD-MEP-WIFI-ACCESS-POINT": {
+        "broader": null,
+        "definition": {
+          "de": "Deckenmontierter Access Point, \u00fcber das Datenkabel gespeist und f\u00fcr die geplante Abdeckung konfiguriert.",
+          "en": "Ceiling-mounted access point powered over the data cable and configured for the planned coverage."
+        },
+        "labels": {
+          "de": "WLAN-Access-Point",
+          "en": "WiFi access point"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MEP-WIFI-ACCESS-POINT"
+      },
+      "METHOD-METAL-COMPOSITE-VENTILATED-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Aluminium-Verbundkassetten an hinterl\u00fcfteter Unterkonstruktion \u00fcber D\u00e4mmung.",
+          "en": "Metal composite cassettes hung on a ventilated subframe over insulation."
+        },
+        "labels": {
+          "de": "Hinterl\u00fcftete Aluminium-Verbundfassade",
+          "en": "Ventilated metal composite facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-METAL-COMPOSITE-VENTILATED-FACADE"
+      },
+      "METHOD-METAL-DOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Stahl- oder Aluminiumt\u00fcr mit Metallzarge, f\u00fcr innen oder aussen.",
+          "en": "Steel or aluminium door set with metal frame, for interior or exterior use."
+        },
+        "labels": {
+          "de": "Metallt\u00fcr",
+          "en": "Metal door"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-METAL-DOOR"
+      },
+      "METHOD-METAL-GRID-CEILING": {
+        "broader": null,
+        "definition": {
+          "de": "Offene Metallraster- oder Zellendecke an abgeh\u00e4ngtem Tragsystem.",
+          "en": "Open metal grid or cell ceiling hung from a suspended carrier system."
+        },
+        "labels": {
+          "de": "Metallrasterdecke",
+          "en": "Metal grid ceiling"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-METAL-GRID-CEILING"
+      },
+      "METHOD-METAL-PANEL-CEILING": {
+        "broader": null,
+        "definition": {
+          "de": "Metallkassetten oder -paneele in abgeh\u00e4ngtes Tragsystem geklemmt oder eingelegt.",
+          "en": "Metal tray or plank panels clipped or laid into a suspended carrier system."
+        },
+        "labels": {
+          "de": "Metallpaneeldecke",
+          "en": "Metal panel ceiling"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-METAL-PANEL-CEILING"
+      },
+      "METHOD-METAL-SHEET-CEILING": {
+        "broader": null,
+        "definition": {
+          "de": "Grossformatige gelochte oder glatte Metallbleche auf abgeh\u00e4ngtem Tragsystem befestigt.",
+          "en": "Large-format perforated or plain metal sheets fixed to a suspended carrier system."
+        },
+        "labels": {
+          "de": "Metallblechdecke",
+          "en": "Metal sheet ceiling"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-METAL-SHEET-CEILING"
+      },
+      "METHOD-METAL-SHEET-ROOF": {
+        "broader": null,
+        "definition": {
+          "de": "Stehfalz- oder Profilblechdach auf Schalung mit Trennlage.",
+          "en": "Standing-seam or profiled metal sheet roof on boarding with a separation layer."
+        },
+        "labels": {
+          "de": "Metallblechdach",
+          "en": "Metal sheet roof"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-METAL-SHEET-ROOF"
+      },
+      "METHOD-MICROPILE": {
+        "broader": null,
+        "definition": {
+          "de": "Gebohrter Pfahl kleinen Durchmessers mit Stahlstab oder -rohr, unter Druck verpresst.",
+          "en": "Small-diameter drilled pile with a steel bar or tube, grouted under pressure."
+        },
+        "labels": {
+          "de": "Mikropfahl",
+          "en": "Micropile"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MICROPILE"
+      },
+      "METHOD-MINERAL-FIBRE-CEILING": {
+        "broader": null,
+        "definition": {
+          "de": "Mineralfaserplatten in sichtbare oder verdeckte abgeh\u00e4ngte Metallunterkonstruktion eingelegt.",
+          "en": "Mineral-fibre tiles laid into a suspended exposed or concealed metal grid."
+        },
+        "labels": {
+          "de": "Mineralfaser-Akustikdecke",
+          "en": "Mineral-fibre acoustic ceiling"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-MINERAL-FIBRE-CEILING"
+      },
+      "METHOD-NATURAL-STONE-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Natursteinplatten im Kleber- oder M\u00f6rtelbett verlegt, verfugt und impr\u00e4gniert.",
+          "en": "Natural stone slabs laid in adhesive or mortar bed, grouted and impregnated."
+        },
+        "labels": {
+          "de": "Natursteinboden",
+          "en": "Natural stone floor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-NATURAL-STONE-FLOOR"
+      },
+      "METHOD-NATURAL-STONE-VENTILATED-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Natursteinplatten an Ankern oder Schienen vor D\u00e4mmung mit Hinterl\u00fcftung.",
+          "en": "Natural stone slabs hung on anchors or rails in front of insulation with a ventilated cavity."
+        },
+        "labels": {
+          "de": "Hinterl\u00fcftete Natursteinfassade",
+          "en": "Ventilated natural stone facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-NATURAL-STONE-VENTILATED-FACADE"
+      },
+      "METHOD-NATURAL-STONE-WALL-ANCHORED": {
+        "broader": null,
+        "definition": {
+          "de": "Natursteinplatten an nichtrostenden Ankern vor der Wand versetzt.",
+          "en": "Natural stone slabs hung on stainless anchors in front of the wall."
+        },
+        "labels": {
+          "de": "Verankerte Natursteinbekleidung",
+          "en": "Anchored natural stone wall cladding"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-NATURAL-STONE-WALL-ANCHORED"
+      },
+      "METHOD-NATURAL-STONE-WALL-BONDED": {
+        "broader": null,
+        "definition": {
+          "de": "D\u00fcnne Natursteinplatten im Kleber auf die Wand verlegt.",
+          "en": "Thin natural stone slabs bonded in adhesive on the wall."
+        },
+        "labels": {
+          "de": "Geklebte Natursteinbekleidung",
+          "en": "Bonded natural stone wall cladding"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-NATURAL-STONE-WALL-BONDED"
+      },
+      "METHOD-PAD-FOOTING": {
+        "broader": null,
+        "definition": {
+          "de": "Bewehrtes Einzelfundament unter einer St\u00fctze, in einer Fundamentgrube betoniert.",
+          "en": "Isolated reinforced concrete footing under a column, cast in an excavated pit."
+        },
+        "labels": {
+          "de": "Einzelfundament",
+          "en": "Pad footing"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PAD-FOOTING"
+      },
+      "METHOD-PARQUET-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Massiv- oder Mehrschichtparkett auf Unterlagsboden geklebt, geschliffen und behandelt.",
+          "en": "Solid or engineered wood parquet glued to screed, sanded and finished."
+        },
+        "labels": {
+          "de": "Parkett",
+          "en": "Parquet floor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PARQUET-FLOOR"
+      },
+      "METHOD-PERFORATED-METAL-RAILING": {
+        "broader": null,
+        "definition": {
+          "de": "Gel\u00e4nder mit F\u00fcllungen aus Loch- oder Streckmetall zwischen Pfosten.",
+          "en": "Railing with perforated or expanded metal infill panels between posts."
+        },
+        "labels": {
+          "de": "Lochblechgel\u00e4nder",
+          "en": "Perforated metal railing"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PERFORATED-METAL-RAILING"
+      },
+      "METHOD-PERMANENT-SHORING-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Bohrpfahl-, Spund- oder verankerte Wand, die die Baugrube sichert und Teil des Bauwerks bleibt.",
+          "en": "Bored pile, sheet pile, or anchored wall that supports the excavation and stays part of the building."
+        },
+        "labels": {
+          "de": "Dauerhafter Baugrubenabschluss",
+          "en": "Permanent excavation support wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PERMANENT-SHORING-WALL"
+      },
+      "METHOD-PITCHED-ROOF-WINDOW": {
+        "broader": null,
+        "definition": {
+          "de": "Dachfenster zwischen den Sparren mit Eindeckrahmen zur Dacheindeckung.",
+          "en": "Roof window set between rafters with a flashing kit to the roof covering."
+        },
+        "labels": {
+          "de": "Dachfl\u00e4chenfenster",
+          "en": "Pitched roof window"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PITCHED-ROOF-WINDOW"
+      },
+      "METHOD-PRECAST-BASEMENT-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Untergeschosswand aus Fertig- oder Doppelwandelementen, auf der Bodenplatte versetzt und vor Ort verf\u00fcllt bzw. verbunden.",
+          "en": "Basement wall of precast or double-wall elements set on the base slab and filled or connected on site."
+        },
+        "labels": {
+          "de": "Betonelement-Untergeschosswand",
+          "en": "Precast basement wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PRECAST-BASEMENT-WALL"
+      },
+      "METHOD-PRECAST-CONCRETE-BEAM": {
+        "broader": null,
+        "definition": {
+          "de": "Im Werk gefertigter Betontr\u00e4ger, per Kran auf Lager versetzt und vor Ort verbunden.",
+          "en": "Factory-made concrete beam set on bearings by crane and connected on site."
+        },
+        "labels": {
+          "de": "Betonfertigtr\u00e4ger",
+          "en": "Precast concrete beam"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PRECAST-CONCRETE-BEAM"
+      },
+      "METHOD-PRECAST-CONCRETE-COLUMN": {
+        "broader": null,
+        "definition": {
+          "de": "Im Werk gefertigte Betonst\u00fctze, per Kran versetzt und in K\u00f6cher oder H\u00fclsen vergossen.",
+          "en": "Factory-made concrete column set by crane and grouted into pocket or sleeves."
+        },
+        "labels": {
+          "de": "Betonfertigst\u00fctze",
+          "en": "Precast concrete column"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PRECAST-CONCRETE-COLUMN"
+      },
+      "METHOD-PRECAST-CONCRETE-STAIR": {
+        "broader": null,
+        "definition": {
+          "de": "Im Werk gefertigter Betontreppenlauf, per Kran auf Trittschalllager an den Podesten versetzt.",
+          "en": "Factory-made concrete flight set by crane on acoustic bearings at the landings."
+        },
+        "labels": {
+          "de": "Betonfertigtreppe",
+          "en": "Precast concrete stair"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PRECAST-CONCRETE-STAIR"
+      },
+      "METHOD-PRECAST-PARAPET": {
+        "broader": null,
+        "definition": {
+          "de": "Im Werk gefertigte Br\u00fcstungselemente aus Beton, am Deckenrand versetzt und verbunden.",
+          "en": "Factory-made concrete parapet elements set on the slab edge and connected."
+        },
+        "labels": {
+          "de": "Betonfertigteilbr\u00fcstung",
+          "en": "Precast parapet"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PRECAST-PARAPET"
+      },
+      "METHOD-PREFAB-CONCRETE-SLAB": {
+        "broader": null,
+        "definition": {
+          "de": "Decke aus vorgefertigten Betonelementen oder Hohldielen, per Kran verlegt, mit Ortbetonerg\u00e4nzung und Fugenverguss.",
+          "en": "Slab of precast concrete planks or hollow-core units set by crane, with in-situ topping and joint grouting."
+        },
+        "labels": {
+          "de": "Betonelementdecke",
+          "en": "Precast concrete slab"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PREFAB-CONCRETE-SLAB"
+      },
+      "METHOD-PREFAB-CONCRETE-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Wand aus vorgefertigten Normalbetonelementen mit werkseitigen Einlagen, per Kran auf Futterplatten versetzt und durch Vergiessen verbunden.",
+          "en": "Wall of precast normal-weight concrete elements with factory-set embeds, set by crane on shims and connected by grouting."
+        },
+        "labels": {
+          "de": "Betonelementwand",
+          "en": "Precast concrete wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PREFAB-CONCRETE-WALL"
+      },
+      "METHOD-PREFAB-MODULAR-METAL-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Geschosshohe Metall-Fassadenmodule mit integrierter D\u00e4mmung und Bekleidung, an Ankern eingeh\u00e4ngt.",
+          "en": "Storey-high metal facade modules with integrated insulation and cladding, hung on anchors."
+        },
+        "labels": {
+          "de": "Vorgefertigte Metall-Modulfassade",
+          "en": "Prefabricated modular metal facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PREFAB-MODULAR-METAL-FACADE"
+      },
+      "METHOD-PREFAB-MODULAR-TIMBER-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Geschosshohe Holzrahmen-Fassadenmodule mit D\u00e4mmung und Bekleidung, an Ankern eingeh\u00e4ngt.",
+          "en": "Storey-high timber frame facade modules with insulation and cladding, hung on anchors."
+        },
+        "labels": {
+          "de": "Vorgefertigte Holz-Modulfassade",
+          "en": "Prefabricated modular timber facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PREFAB-MODULAR-TIMBER-FACADE"
+      },
+      "METHOD-PV-ROOF-INTEGRATED": {
+        "broader": null,
+        "definition": {
+          "de": "Photovoltaikmodule anstelle der Dacheindeckung, in wasserf\u00fchrendem Montagesystem auf Lattung verlegt.",
+          "en": "Photovoltaic modules replacing the roof covering, laid in a watertight mounting system on battens."
+        },
+        "labels": {
+          "de": "Indach-Photovoltaik",
+          "en": "Roof-integrated photovoltaics"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PV-ROOF-INTEGRATED"
+      },
+      "METHOD-PV-ROOF-MOUNTED": {
+        "broader": null,
+        "definition": {
+          "de": "Photovoltaikmodule auf Montagegestell \u00fcber der fertigen Dacheindeckung, ballastiert oder durch sie befestigt.",
+          "en": "Photovoltaic modules on a mounting rack over the finished roof covering, ballasted or fixed through it."
+        },
+        "labels": {
+          "de": "Aufdach-Photovoltaik",
+          "en": "Rack-mounted roof photovoltaics"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PV-ROOF-MOUNTED"
+      },
+      "METHOD-PVC-DOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Kunststofft\u00fcr mit verst\u00e4rkten Profilen, in der Wand eingebaut.",
+          "en": "PVC door with reinforced profiles, set into the wall."
+        },
+        "labels": {
+          "de": "Kunststofft\u00fcr",
+          "en": "PVC door"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PVC-DOOR"
+      },
+      "METHOD-PVC-WINDOW": {
+        "broader": null,
+        "definition": {
+          "de": "Kunststofffenster mit verst\u00e4rkten Profilen und Isolierverglasung, in der Wand\u00f6ffnung befestigt.",
+          "en": "PVC window with reinforced profiles and insulating glazing, fixed in the wall opening."
+        },
+        "labels": {
+          "de": "Kunststofffenster",
+          "en": "PVC window"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-PVC-WINDOW"
+      },
+      "METHOD-RAFT-FOUNDATION": {
+        "broader": null,
+        "definition": {
+          "de": "Bewehrte Bodenplatte, die die Geb\u00e4udelast \u00fcber die ganze Grundfl\u00e4che verteilt, auf Magerbeton und D\u00e4mmung wo vorgegeben.",
+          "en": "Reinforced concrete base slab spreading the building load over the whole footprint, on blinding and insulation where specified."
+        },
+        "labels": {
+          "de": "Fundamentplatte",
+          "en": "Raft foundation"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-RAFT-FOUNDATION"
+      },
+      "METHOD-RAMMED-EARTH-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Wand aus vor Ort lagenweise in Schalung verdichtetem Lehm, auf erh\u00f6htem Sockel erstellt und bis zur Austrocknung vor Regen gesch\u00fctzt.",
+          "en": "Wall of earth compacted in layers in formwork on site, built on a raised base and protected from rain until dry."
+        },
+        "labels": {
+          "de": "Stampflehmwand",
+          "en": "Rammed earth wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-RAMMED-EARTH-WALL"
+      },
+      "METHOD-RENDER-ETICS": {
+        "broader": null,
+        "definition": {
+          "de": "D\u00e4mmplatten auf die Wand geklebt und ged\u00fcbelt, armierter Grundputz und Deckputz.",
+          "en": "Insulation boards bonded and anchored to the wall, reinforced base coat, and finishing render."
+        },
+        "labels": {
+          "de": "Verputzte Aussenw\u00e4rmed\u00e4mmung",
+          "en": "Render on ETICS"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-RENDER-ETICS"
+      },
+      "METHOD-ROLLING-GATE": {
+        "broader": null,
+        "definition": {
+          "de": "Tor aus Lamellen, die sich auf einer Welle \u00fcber der \u00d6ffnung aufwickeln, mit Antrieb.",
+          "en": "Gate of slats coiling on a barrel above the opening, with powered drive."
+        },
+        "labels": {
+          "de": "Rolltor",
+          "en": "Rolling gate"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-ROLLING-GATE"
+      },
+      "METHOD-SEAMLESS-RESIN-FLOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Epoxid-, Polyurethan- oder Methacrylatbeschichtung, fugenlos in Schichten auf vorbereiteten Unterlagsboden oder Beton aufgetragen.",
+          "en": "Epoxy, polyurethane, or methacrylate coating applied seamlessly in layers on prepared screed or concrete."
+        },
+        "labels": {
+          "de": "Fugenloser Kunstharzbelag",
+          "en": "Seamless resin floor"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-SEAMLESS-RESIN-FLOOR"
+      },
+      "METHOD-SEAMLESS-WALL-COATING": {
+        "broader": null,
+        "definition": {
+          "de": "Fugenlose mineralische oder Kunstharzbeschichtung, in Schichten auf vorbereitete Wand gespachtelt.",
+          "en": "Seamless mineral or resin coating trowelled in layers on prepared wall."
+        },
+        "labels": {
+          "de": "Fugenlose Wandbeschichtung",
+          "en": "Seamless wall coating"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-SEAMLESS-WALL-COATING"
+      },
+      "METHOD-SECTIONAL-GATE": {
+        "broader": null,
+        "definition": {
+          "de": "Deckenlauftor aus gelenkig verbundenen Paneelen in seitlichen Laufschienen, mit Antrieb.",
+          "en": "Overhead gate of hinged horizontal panels running in side tracks, with powered drive."
+        },
+        "labels": {
+          "de": "Sektionaltor",
+          "en": "Sectional gate"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-SECTIONAL-GATE"
+      },
+      "METHOD-SLATE-ROOF": {
+        "broader": null,
+        "definition": {
+          "de": "Steildach aus Naturschiefer, auf Schalung oder Lattung genagelt oder gehakt.",
+          "en": "Pitched roof of natural slates nailed or hooked on boarding or battens."
+        },
+        "labels": {
+          "de": "Naturschieferdach",
+          "en": "Natural slate roof"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-SLATE-ROOF"
+      },
+      "METHOD-SLIDING-GATE": {
+        "broader": null,
+        "definition": {
+          "de": "Torfl\u00fcgel auf Laufschiene oder freitragend verschiebbar, mit Antrieb.",
+          "en": "Gate leaf sliding along a track or cantilevered, with powered drive."
+        },
+        "labels": {
+          "de": "Schiebetor",
+          "en": "Sliding gate"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-SLIDING-GATE"
+      },
+      "METHOD-SOIL-REPLACEMENT": {
+        "broader": null,
+        "definition": {
+          "de": "Ungeeigneter Boden unter dem Fundament ausgehoben und durch verdichtetes Kiesmaterial ersetzt.",
+          "en": "Unsuitable soil under the foundation dug out and replaced by compacted granular fill."
+        },
+        "labels": {
+          "de": "Bodenersatz",
+          "en": "Soil replacement"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-SOIL-REPLACEMENT"
+      },
+      "METHOD-STANDING-SEAM-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Metallbahnen mit Stehfalz auf Schalung oder hinterl\u00fcfteter Unterkonstruktion.",
+          "en": "Metal sheet trays joined by standing seams on boarding or a ventilated subframe."
+        },
+        "labels": {
+          "de": "Stehfalz-Metallfassade",
+          "en": "Standing-seam metal facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-STANDING-SEAM-FACADE"
+      },
+      "METHOD-STEEL-BEAM": {
+        "broader": null,
+        "definition": {
+          "de": "Gewalzter oder geschweisster Stahltr\u00e4ger, an St\u00fctzen oder W\u00e4nde geschraubt und brandgesch\u00fctzt.",
+          "en": "Rolled or welded steel beam bolted to columns or walls and fire-protected."
+        },
+        "labels": {
+          "de": "Stahltr\u00e4ger",
+          "en": "Steel beam"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-STEEL-BEAM"
+      },
+      "METHOD-STEEL-COLUMN": {
+        "broader": null,
+        "definition": {
+          "de": "Stahlst\u00fctze auf untergossener Fussplatte, mit dem Tragwerk verschraubt und brandgesch\u00fctzt.",
+          "en": "Steel column on a grouted base plate, bolted to the structure and fire-protected."
+        },
+        "labels": {
+          "de": "Stahlst\u00fctze",
+          "en": "Steel column"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-STEEL-COLUMN"
+      },
+      "METHOD-STEEL-FRAME-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Wand mit prim\u00e4rem Stahltragwerk auf Ankern montiert, brandgesch\u00fctzt, anschliessend ausgefacht, ged\u00e4mmt und beplankt.",
+          "en": "Wall with a primary steel frame erected on anchors, fire-protected, then infilled, insulated, and sheathed."
+        },
+        "labels": {
+          "de": "Stahlskelettwand",
+          "en": "Steel frame wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-STEEL-FRAME-WALL"
+      },
+      "METHOD-STEEL-STAIR": {
+        "broader": null,
+        "definition": {
+          "de": "Stahlwangen mit Stufen aus Stahl, Gitterrost oder anderem Material, mit dem Tragwerk verschraubt.",
+          "en": "Steel stringers with treads of steel, grating, or another material, bolted to the structure."
+        },
+        "labels": {
+          "de": "Stahltreppe",
+          "en": "Steel stair"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-STEEL-STAIR"
+      },
+      "METHOD-STEEL-WINDOW": {
+        "broader": null,
+        "definition": {
+          "de": "Stahlfenster mit schlanken Profilen, in der Wand\u00f6ffnung befestigt.",
+          "en": "Steel window with slim profiles, fixed in the wall opening."
+        },
+        "labels": {
+          "de": "Stahlfenster",
+          "en": "Steel window"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-STEEL-WINDOW"
+      },
+      "METHOD-STRETCH-MEMBRANE-CEILING": {
+        "broader": null,
+        "definition": {
+          "de": "PVC- oder Stoffmembran unter der Rohdecke in Randprofile gespannt.",
+          "en": "PVC or fabric membrane stretched into perimeter profiles below the slab."
+        },
+        "labels": {
+          "de": "Spanndecke",
+          "en": "Stretch membrane ceiling"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-STRETCH-MEMBRANE-CEILING"
+      },
+      "METHOD-STRETCHED-FABRIC-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Stoff in Randprofile vor der Wand gespannt, mit Akustikf\u00fcllung.",
+          "en": "Fabric stretched into perimeter profiles in front of the wall, with acoustic infill."
+        },
+        "labels": {
+          "de": "Gespannte Stoffwand",
+          "en": "Stretched fabric wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-STRETCHED-FABRIC-WALL"
+      },
+      "METHOD-STRIP-FOOTING": {
+        "broader": null,
+        "definition": {
+          "de": "Durchlaufendes bewehrtes Fundament unter einer Wand, im Graben oder in Schalung betoniert.",
+          "en": "Continuous reinforced concrete footing under a wall, cast in a trench or formwork."
+        },
+        "labels": {
+          "de": "Streifenfundament",
+          "en": "Strip footing"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-STRIP-FOOTING"
+      },
+      "METHOD-SYNTHETIC-PANEL-CEILING": {
+        "broader": null,
+        "definition": {
+          "de": "Kunststoff- oder Verbundpaneele in abgeh\u00e4ngte Unterkonstruktion eingelegt oder befestigt.",
+          "en": "Synthetic or composite panels laid into or fixed to a suspended grid."
+        },
+        "labels": {
+          "de": "Kunststoffpaneeldecke",
+          "en": "Synthetic panel ceiling"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-SYNTHETIC-PANEL-CEILING"
+      },
+      "METHOD-SYNTHETIC-VENTILATED-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Kunststoffpaneele auf hinterl\u00fcfteter Unterkonstruktion \u00fcber D\u00e4mmung.",
+          "en": "Synthetic panels fixed to a ventilated subframe over insulation."
+        },
+        "labels": {
+          "de": "Hinterl\u00fcftete Kunststofffassade",
+          "en": "Ventilated synthetic facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-SYNTHETIC-VENTILATED-FACADE"
+      },
+      "METHOD-SYNTHETIC-WALL-PANEL": {
+        "broader": null,
+        "definition": {
+          "de": "Kunststoff- oder Kompaktplatten auf Lattung befestigt oder auf die Wand geklebt.",
+          "en": "Synthetic or compact panels fixed to battens or bonded to the wall."
+        },
+        "labels": {
+          "de": "Kunststoffwandverkleidung",
+          "en": "Synthetic wall panelling"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-SYNTHETIC-WALL-PANEL"
+      },
+      "METHOD-SYSTEM-PARTITION": {
+        "broader": null,
+        "definition": {
+          "de": "Nichttragende Innenwand aus vorgefertigten, demontierbaren Pfosten, Paneelen und Verglasungen, auf dem Fertigboden montiert.",
+          "en": "Non-load-bearing interior partition of prefabricated, demountable posts, panels, and glazing, mounted on the finished floor."
+        },
+        "labels": {
+          "de": "Systemtrennwand",
+          "en": "Demountable system partition"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-SYSTEM-PARTITION"
+      },
+      "METHOD-TEXTILE-WALL-COVERING": {
+        "broader": null,
+        "definition": {
+          "de": "Textiler Wandbelag in Bahnen auf vorbereitete Wand geklebt.",
+          "en": "Textile wall covering bonded in lengths on prepared wall."
+        },
+        "labels": {
+          "de": "Geklebter textiler Wandbelag",
+          "en": "Bonded textile wall covering"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TEXTILE-WALL-COVERING"
+      },
+      "METHOD-TIMBER-BEAM": {
+        "broader": null,
+        "definition": {
+          "de": "Vollholz- oder Brettschichtholztr\u00e4ger, auf Auflager gesetzt und mit Stahlverbindern verbunden.",
+          "en": "Solid or glulam timber beam set on bearings and connected with metal fasteners."
+        },
+        "labels": {
+          "de": "Holztr\u00e4ger",
+          "en": "Timber beam"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-BEAM"
+      },
+      "METHOD-TIMBER-CLAY-SLAB": {
+        "broader": null,
+        "definition": {
+          "de": "Holzdecke mit Lehmf\u00fcllung f\u00fcr Masse, Schallschutz und Feuchtepufferung.",
+          "en": "Timber slab with a clay infill layer for mass, sound insulation, and moisture buffering."
+        },
+        "labels": {
+          "de": "Holz-Lehm-Decke",
+          "en": "Timber\u2013clay slab"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-CLAY-SLAB"
+      },
+      "METHOD-TIMBER-COLUMN": {
+        "broader": null,
+        "definition": {
+          "de": "Vollholz- oder Brettschichtholzst\u00fctze auf Stahlschuh, mit dem Tragwerk verbunden.",
+          "en": "Solid or glulam timber column on a steel shoe, connected to the structure."
+        },
+        "labels": {
+          "de": "Holzst\u00fctze",
+          "en": "Timber column"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-COLUMN"
+      },
+      "METHOD-TIMBER-CONCRETE-INSITU-SLAB": {
+        "broader": null,
+        "definition": {
+          "de": "Holzdecke mit Verbundmitteln und vor Ort betonierter Ortbetonschicht.",
+          "en": "Timber slab with shear connectors and an in-situ concrete topping cast on site."
+        },
+        "labels": {
+          "de": "Holz-Beton-Verbunddecke mit Ortbeton",
+          "en": "In-situ timber\u2013concrete composite slab"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-CONCRETE-INSITU-SLAB"
+      },
+      "METHOD-TIMBER-CONCRETE-PRECAST-SLAB": {
+        "broader": null,
+        "definition": {
+          "de": "Im Werk gefertigte Holz-Beton-Verbundelemente, per Kran verlegt und vor Ort verbunden.",
+          "en": "Factory-made timber\u2013concrete composite elements set by crane and connected on site."
+        },
+        "labels": {
+          "de": "Holz-Beton-Verbunddecke aus Elementen",
+          "en": "Precast timber\u2013concrete composite slab"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-CONCRETE-PRECAST-SLAB"
+      },
+      "METHOD-TIMBER-FRAME-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Wand aus vorgefertigten Holzrahmenelementen mit D\u00e4mmung zwischen den St\u00e4ndern, auf einer Schwelle montiert und vor Ort geschlossen.",
+          "en": "Wall of prefabricated timber stud elements with insulation between the studs, erected on a sill plate and closed on site."
+        },
+        "labels": {
+          "de": "Holzrahmenbauwand",
+          "en": "Timber frame wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-FRAME-WALL"
+      },
+      "METHOD-TIMBER-RAILING": {
+        "broader": null,
+        "definition": {
+          "de": "Holzpfosten, -f\u00fcllung und -handlauf an Decke oder Treppe befestigt.",
+          "en": "Timber posts, infill, and handrail fixed to the slab or stair."
+        },
+        "labels": {
+          "de": "Holzgel\u00e4nder",
+          "en": "Timber railing"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-RAILING"
+      },
+      "METHOD-TIMBER-SLAB": {
+        "broader": null,
+        "definition": {
+          "de": "Decke aus Holzbalken oder Kastenelementen mit tragender Beplankung, Schalld\u00e4mmung und Beschwerung gem\u00e4ss Vorgabe.",
+          "en": "Slab of timber joists or box elements with structural boarding, sound insulation, and ballast as specified."
+        },
+        "labels": {
+          "de": "Holzbalkendecke",
+          "en": "Timber joist slab"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-SLAB"
+      },
+      "METHOD-TIMBER-SOLID-WALL": {
+        "broader": null,
+        "definition": {
+          "de": "Wand aus Brettsperrholz- oder Brettstapelelementen, per Kran versetzt, mit Stahlverbindern verbunden und an den St\u00f6ssen luftdicht abgeklebt.",
+          "en": "Wall of cross- or dowel-laminated timber panels set by crane, connected with metal fasteners, and sealed airtight at the joints."
+        },
+        "labels": {
+          "de": "Holzmassivwand",
+          "en": "Solid timber wall"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-SOLID-WALL"
+      },
+      "METHOD-TIMBER-STAIR": {
+        "broader": null,
+        "definition": {
+          "de": "Holztreppe mit Wangen und Stufen, vom Schreiner vorgefertigt und am Tragwerk befestigt.",
+          "en": "Timber stair with stringers and treads, prefabricated by the joiner and fixed to the structure."
+        },
+        "labels": {
+          "de": "Holztreppe",
+          "en": "Timber stair"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-STAIR"
+      },
+      "METHOD-TIMBER-VENTILATED-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Holzschalung oder -schindeln auf Lattung \u00fcber D\u00e4mmung und Winddichtung.",
+          "en": "Timber boards or shingles on battens over insulation and a wind barrier."
+        },
+        "labels": {
+          "de": "Hinterl\u00fcftete Holzfassade",
+          "en": "Ventilated timber facade"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-TIMBER-VENTILATED-FACADE"
+      },
+      "METHOD-UP-OVER-GATE": {
+        "broader": null,
+        "definition": {
+          "de": "Einteiliges Tor, das mit Federausgleich nach oben unter die Decke schwingt.",
+          "en": "Single-panel gate swinging up and under the ceiling on counterbalance springs."
+        },
+        "labels": {
+          "de": "Schwingtor",
+          "en": "Up-and-over gate"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-UP-OVER-GATE"
+      },
+      "METHOD-WALLPAPER": {
+        "broader": null,
+        "definition": {
+          "de": "Papier-, Vlies- oder Vinyltapete in Bahnen auf vorbereitete Wand geklebt.",
+          "en": "Paper, fleece, or vinyl wallpaper hung in lengths on prepared wall."
+        },
+        "labels": {
+          "de": "Tapete",
+          "en": "Wallpaper"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WALLPAPER"
+      },
+      "METHOD-WATERTIGHT-CONCRETE": {
+        "broader": null,
+        "definition": {
+          "de": "Untergeschoss-Platte und -W\u00e4nde aus wasserundurchl\u00e4ssigem Beton mit abgedichteten Arbeitsfugen, ohne Abdichtungsbahn.",
+          "en": "Basement slab and walls of watertight concrete with sealed construction joints, keeping out ground water without a membrane."
+        },
+        "labels": {
+          "de": "Weisse Wanne",
+          "en": "Watertight concrete basement"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WATERTIGHT-CONCRETE"
+      },
+      "METHOD-WOOD-CEILING": {
+        "broader": null,
+        "definition": {
+          "de": "Holzbretter, -latten oder -paneele auf Lattung oder abgeh\u00e4ngter Unterkonstruktion, mit Akustikhinterlage wo vorgegeben.",
+          "en": "Wood boards, slats, or panels fixed to battens or a suspended grid, with acoustic backing where specified."
+        },
+        "labels": {
+          "de": "Holzdecke",
+          "en": "Wood ceiling lining"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WOOD-CEILING"
+      },
+      "METHOD-WOOD-ENTRANCE-DOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Ged\u00e4mmte Holz-Haust\u00fcr in der Aussenwand mit luft- und schlagregendichtem Anschluss.",
+          "en": "Insulated wood entrance door set into the exterior wall with airtight and weathertight connections."
+        },
+        "labels": {
+          "de": "Holz-Haust\u00fcr",
+          "en": "Wood entrance door"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WOOD-ENTRANCE-DOOR"
+      },
+      "METHOD-WOOD-INTERIOR-DOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Holzt\u00fcrblatt in Holz- oder Stahlzarge in einer Innenwand.",
+          "en": "Wood door leaf hung in a wood or steel frame set in an interior wall."
+        },
+        "labels": {
+          "de": "Holz-Innent\u00fcr",
+          "en": "Interior wood door"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WOOD-INTERIOR-DOOR"
+      },
+      "METHOD-WOOD-METAL-DOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Holzt\u00fcr mit \u00e4usserer Metallschale, in der Aussenwand eingebaut.",
+          "en": "Wood door with metal outer shell, set into the exterior wall."
+        },
+        "labels": {
+          "de": "Holz-Metall-T\u00fcr",
+          "en": "Wood\u2013metal composite door"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WOOD-METAL-DOOR"
+      },
+      "METHOD-WOOD-METAL-WINDOW": {
+        "broader": null,
+        "definition": {
+          "de": "Holzfenster mit Aluminium-Wetterschale, in der Wand\u00f6ffnung mit abgedichteten Anschl\u00fcssen befestigt.",
+          "en": "Wood window with aluminium weather shell, fixed in the wall opening with sealed connections."
+        },
+        "labels": {
+          "de": "Holz-Metall-Fenster",
+          "en": "Wood\u2013metal window"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WOOD-METAL-WINDOW"
+      },
+      "METHOD-WOOD-RATED-DOOR": {
+        "broader": null,
+        "definition": {
+          "de": "Zertifiziertes Holzt\u00fcrelement, exakt wie gepr\u00fcft eingebaut, mit klassifizierten Dichtungen und T\u00fcrschliesser.",
+          "en": "Certified rated wood door set installed exactly as tested, with rated seals and closer."
+        },
+        "labels": {
+          "de": "Brandschutz-, Rauchschutz- oder Schallschutz-Holzt\u00fcr",
+          "en": "Fire, smoke or acoustic rated wood door"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WOOD-RATED-DOOR"
+      },
+      "METHOD-WOOD-SHINGLE-ROOF": {
+        "broader": null,
+        "definition": {
+          "de": "Steildach aus gespaltenen oder ges\u00e4gten Holzschindeln in mehreren Lagen auf Lattung.",
+          "en": "Pitched roof of split or sawn wood shingles in multiple layers on battens."
+        },
+        "labels": {
+          "de": "Holzschindeldach",
+          "en": "Wood shingle roof"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WOOD-SHINGLE-ROOF"
+      },
+      "METHOD-WOOD-WALL-PANEL": {
+        "broader": null,
+        "definition": {
+          "de": "Holzpaneele oder Bretter auf Lattung befestigt, mit Akustikhinterlage wo vorgegeben.",
+          "en": "Wood panels or boards fixed to battens, with acoustic backing where specified."
+        },
+        "labels": {
+          "de": "Holzwandverkleidung",
+          "en": "Wood wall panelling"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WOOD-WALL-PANEL"
+      },
+      "METHOD-WOOD-WINDOW": {
+        "broader": null,
+        "definition": {
+          "de": "Holzfenster mit Isolierverglasung, in der Wand\u00f6ffnung mit abgedichteten Anschl\u00fcssen befestigt.",
+          "en": "Wood window with insulating glazing, fixed in the wall opening with sealed connections."
+        },
+        "labels": {
+          "de": "Holzfenster",
+          "en": "Wood window"
+        },
+        "uri": "https://pragmaticbim.ch/c/construction-method/METHOD-WOOD-WINDOW"
+      }
+    },
+    "description": {},
+    "labels": {
+      "de": "Abstrakte Bauverfahren",
+      "en": "Abstract construction methods"
+    },
+    "slug": "construction-method",
+    "source": "classification/abstract-construction-method-classification/construction-methods.skos.ttl",
+    "uri": "https://pragmaticbim.ch/c/construction-method/scheme"
+  },
   "AbstractCostGroup": {
     "concepts": {
       "CG-1": {
@@ -8580,6 +10920,138 @@
     "source": "classification/abstract-separator-product-classification/slab-separator-products.skos.ttl",
     "uri": "https://pragmaticbim.ch/c/slab-separator-product/scheme"
   },
+  "AbstractTolerance": {
+    "concepts": {
+      "TOL-ALIGNMENT": {
+        "broader": null,
+        "definition": {
+          "de": "Abweichung einer Achse oder Fl\u00e4che von ihrer geplanten Lage im Grundriss.",
+          "en": "Deviation of an axis or face from its planned position in plan."
+        },
+        "labels": {
+          "de": "Flucht",
+          "en": "Alignment"
+        },
+        "uri": "https://pragmaticbim.ch/c/tolerance/TOL-ALIGNMENT"
+      },
+      "TOL-CONCRETE-COVER": {
+        "broader": null,
+        "definition": {
+          "de": "Abweichung der Beton\u00fcberdeckung der Bewehrung von der vorgegebenen Nenn\u00fcberdeckung.",
+          "en": "Deviation of the concrete cover over reinforcement from the specified nominal cover."
+        },
+        "labels": {
+          "de": "Beton\u00fcberdeckung",
+          "en": "Concrete cover"
+        },
+        "uri": "https://pragmaticbim.ch/c/tolerance/TOL-CONCRETE-COVER"
+      },
+      "TOL-DEVICE-POSITION": {
+        "broader": null,
+        "definition": {
+          "de": "Abweichung eines eingebauten Ger\u00e4ts, Endger\u00e4ts oder Anschlusspunkts von der geplanten Lage und H\u00f6he.",
+          "en": "Deviation of an installed device, terminal, or connection point from its planned position and height."
+        },
+        "labels": {
+          "de": "Ger\u00e4telage",
+          "en": "Device position"
+        },
+        "uri": "https://pragmaticbim.ch/c/tolerance/TOL-DEVICE-POSITION"
+      },
+      "TOL-DIMENSION": {
+        "broader": null,
+        "definition": {
+          "de": "Abweichung von L\u00e4nge, H\u00f6he oder Dicke vom geplanten Mass.",
+          "en": "Deviation of length, height, or thickness from the planned dimension."
+        },
+        "labels": {
+          "de": "Mass",
+          "en": "Dimension"
+        },
+        "uri": "https://pragmaticbim.ch/c/tolerance/TOL-DIMENSION"
+      },
+      "TOL-FLATNESS": {
+        "broader": null,
+        "definition": {
+          "de": "\u00d6rtliche Abweichung einer Oberfl\u00e4che von der Ebene, gemessen mit der Richtlatte.",
+          "en": "Local deviation of a surface from a plane, measured over a straightedge."
+        },
+        "labels": {
+          "de": "Ebenheit",
+          "en": "Flatness"
+        },
+        "uri": "https://pragmaticbim.ch/c/tolerance/TOL-FLATNESS"
+      },
+      "TOL-JOINT-WIDTH": {
+        "broader": null,
+        "definition": {
+          "de": "Abweichung des Abstands zwischen benachbarten Elementen oder Paneelen von der geplanten Fugenbreite.",
+          "en": "Deviation of the gap between adjacent elements or panels from the planned joint width."
+        },
+        "labels": {
+          "de": "Fugenbreite",
+          "en": "Joint width"
+        },
+        "uri": "https://pragmaticbim.ch/c/tolerance/TOL-JOINT-WIDTH"
+      },
+      "TOL-LEVELNESS": {
+        "broader": null,
+        "definition": {
+          "de": "Abweichung eines Auflagers, einer Lage oder einer Kante von der geplanten H\u00f6he.",
+          "en": "Deviation of a bearing, course, or edge from its planned level."
+        },
+        "labels": {
+          "de": "H\u00f6henlage",
+          "en": "Levelness"
+        },
+        "uri": "https://pragmaticbim.ch/c/tolerance/TOL-LEVELNESS"
+      },
+      "TOL-OPENING-POSITION": {
+        "broader": null,
+        "definition": {
+          "de": "Abweichung von \u00d6ffnungen, Aussparungen und Einlagen von modellierter Lage und Gr\u00f6sse.",
+          "en": "Deviation of openings, recesses, and embeds from their modelled position and size."
+        },
+        "labels": {
+          "de": "Lage von \u00d6ffnungen",
+          "en": "Opening position"
+        },
+        "uri": "https://pragmaticbim.ch/c/tolerance/TOL-OPENING-POSITION"
+      },
+      "TOL-SLOPE": {
+        "broader": null,
+        "definition": {
+          "de": "Abweichung einer entw\u00e4sserten Fl\u00e4che vom geplanten Gef\u00e4lle zu den Abl\u00e4ufen.",
+          "en": "Deviation of a drained surface from its planned fall towards outlets."
+        },
+        "labels": {
+          "de": "Gef\u00e4lle",
+          "en": "Slope"
+        },
+        "uri": "https://pragmaticbim.ch/c/tolerance/TOL-SLOPE"
+      },
+      "TOL-VERTICALITY": {
+        "broader": null,
+        "definition": {
+          "de": "Abweichung einer Wand, eines Pfostens oder Elements vom Lot \u00fcber die H\u00f6he.",
+          "en": "Deviation of a wall, post, or element from plumb over its height."
+        },
+        "labels": {
+          "de": "Lotrechtheit",
+          "en": "Verticality"
+        },
+        "uri": "https://pragmaticbim.ch/c/tolerance/TOL-VERTICALITY"
+      }
+    },
+    "description": {},
+    "labels": {
+      "de": "Abstrakte Bautoleranzen",
+      "en": "Abstract construction tolerances"
+    },
+    "slug": "tolerance",
+    "source": "classification/abstract-tolerance-classification/tolerances.skos.ttl",
+    "uri": "https://pragmaticbim.ch/c/tolerance/scheme"
+  },
   "AbstractTopicClassification": {
     "concepts": {
       "ART": {
@@ -9206,6 +11678,534 @@
     "slug": "topic",
     "source": "classification/abstract-topic-classification/topic-classification.skos.ttl",
     "uri": "https://pragmaticbim.ch/c/topic/scheme"
+  },
+  "AbstractTrade": {
+    "concepts": {
+      "TRADE-BUILDING-AUTOMATION": {
+        "broader": null,
+        "definition": {
+          "de": "Schaltschr\u00e4nke, Feldger\u00e4te, Busverkabelung, Programmierung und Datenpunkttests der Geb\u00e4udetechnik.",
+          "en": "Control panels, field devices, bus wiring, programming, and data point testing of building services."
+        },
+        "labels": {
+          "de": "Geb\u00e4udeautomation",
+          "en": "Building automation"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-BUILDING-AUTOMATION"
+      },
+      "TRADE-CEILING": {
+        "broader": null,
+        "definition": {
+          "de": "Abgeh\u00e4ngte und direkt befestigte Decken aus Metall, Mineralfaser, Holz und Paneelen.",
+          "en": "Suspended and direct-fixed ceilings of metal, mineral fibre, wood, and panels."
+        },
+        "labels": {
+          "de": "Deckenbekleidungen",
+          "en": "Ceiling systems"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-CEILING"
+      },
+      "TRADE-CONCRETE": {
+        "broader": null,
+        "definition": {
+          "de": "Einbringen, Verdichten und Nachbehandeln von Ortbeton.",
+          "en": "Placing, compacting, and curing in-situ concrete."
+        },
+        "labels": {
+          "de": "Betonarbeiten",
+          "en": "Concrete works"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-CONCRETE"
+      },
+      "TRADE-DRYWALL": {
+        "broader": null,
+        "definition": {
+          "de": "Unterkonstruktion, Beplankung und Spachtelung von Trockenbauw\u00e4nden und Vorsatzschalen.",
+          "en": "Stud framing, boarding, and finishing of drywall partitions and linings."
+        },
+        "labels": {
+          "de": "Trockenbau",
+          "en": "Drywall"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-DRYWALL"
+      },
+      "TRADE-EARTH-CONSTRUCTION": {
+        "broader": null,
+        "definition": {
+          "de": "Bauen mit Stampf-, Guss- oder Steinlehm.",
+          "en": "Building with rammed, cast, or block earth."
+        },
+        "labels": {
+          "de": "Lehmbau",
+          "en": "Earth construction"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-EARTH-CONSTRUCTION"
+      },
+      "TRADE-EARTHWORKS": {
+        "broader": null,
+        "definition": {
+          "de": "Aushub, Hinterf\u00fcllung, Bodenersatz und Sickergr\u00e4ben.",
+          "en": "Excavation, backfill, soil replacement, and drainage trenches."
+        },
+        "labels": {
+          "de": "Erdarbeiten",
+          "en": "Earthworks"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-EARTHWORKS"
+      },
+      "TRADE-ELECTRICAL": {
+        "broader": null,
+        "definition": {
+          "de": "Einbau von Leerrohren, Kabeln, Dosen und Elektroger\u00e4ten.",
+          "en": "Installing conduits, cables, boxes, and electrical devices."
+        },
+        "labels": {
+          "de": "Elektroinstallation",
+          "en": "Electrical installation"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-ELECTRICAL"
+      },
+      "TRADE-FACADE": {
+        "broader": null,
+        "definition": {
+          "de": "Vorhangfassaden und verglaste Fassadensysteme inklusive Verglasung und Abdichtung.",
+          "en": "Curtain walls and glazed facade systems, including glazing and sealing."
+        },
+        "labels": {
+          "de": "Fassadenbau",
+          "en": "Facade construction"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-FACADE"
+      },
+      "TRADE-FIRE-ALARM": {
+        "broader": null,
+        "definition": {
+          "de": "Brandmelder, Alarmgeber, Meldelinien und Brandmeldezentralen.",
+          "en": "Fire detectors, alarm devices, detector lines, and fire alarm control panels."
+        },
+        "labels": {
+          "de": "Brandmeldeanlagen",
+          "en": "Fire detection and alarm"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-FIRE-ALARM"
+      },
+      "TRADE-FIRE-PROTECTION": {
+        "broader": null,
+        "definition": {
+          "de": "Brandschutzabschottungen von Durchdringungen und Fugen sowie Brandschutz von Tragwerksteilen.",
+          "en": "Firestopping penetrations and joints, and fire protection of structural members."
+        },
+        "labels": {
+          "de": "Baulicher Brandschutz",
+          "en": "Passive fire protection"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-FIRE-PROTECTION"
+      },
+      "TRADE-FLOORING": {
+        "broader": null,
+        "definition": {
+          "de": "Elastische, textile, Holz-, Laminat-, Kunstharz- und Systemb\u00f6den.",
+          "en": "Resilient, textile, wood, laminate, resin, and system floors."
+        },
+        "labels": {
+          "de": "Bodenbel\u00e4ge",
+          "en": "Floor coverings"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-FLOORING"
+      },
+      "TRADE-FORMWORK": {
+        "broader": null,
+        "definition": {
+          "de": "Auf- und Abbau von Schalungen f\u00fcr gegossene oder gestampfte Bauteile.",
+          "en": "Erecting and striking formwork for cast or rammed elements."
+        },
+        "labels": {
+          "de": "Schalungsarbeiten",
+          "en": "Formwork"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-FORMWORK"
+      },
+      "TRADE-GLAZING": {
+        "broader": null,
+        "definition": {
+          "de": "Glast\u00fcren, Glasgel\u00e4nder und tragende Verglasungen.",
+          "en": "Glass doors, glass railings, and structural glazing."
+        },
+        "labels": {
+          "de": "Glaserarbeiten",
+          "en": "Glazing"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-GLAZING"
+      },
+      "TRADE-HVAC": {
+        "broader": null,
+        "definition": {
+          "de": "Einbau von Heizungs-, L\u00fcftungs- und K\u00e4lteleitungen und Endger\u00e4ten.",
+          "en": "Installing heating, ventilation, and cooling ducts, pipes, and terminals."
+        },
+        "labels": {
+          "de": "Heizung, L\u00fcftung, Klima",
+          "en": "Heating, ventilation, and air conditioning"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-HVAC"
+      },
+      "TRADE-INSULATION": {
+        "broader": null,
+        "definition": {
+          "de": "Einbau von W\u00e4rme- und Schalld\u00e4mmung.",
+          "en": "Installing thermal and acoustic insulation."
+        },
+        "labels": {
+          "de": "D\u00e4mmarbeiten",
+          "en": "Insulation"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-INSULATION"
+      },
+      "TRADE-JOINERY": {
+        "broader": null,
+        "definition": {
+          "de": "Holzt\u00fcren, Holzpaneele und eingebaute Holzteile.",
+          "en": "Wood doors, wood panels, and built-in wood components."
+        },
+        "labels": {
+          "de": "Schreinerarbeiten",
+          "en": "Joinery"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-JOINERY"
+      },
+      "TRADE-JOINT-SEALING": {
+        "broader": null,
+        "definition": {
+          "de": "Abdichten von Bewegungs- und Elementfugen gegen Luft, Wasser, Feuer und Schall.",
+          "en": "Sealing movement and element joints against air, water, fire, and sound."
+        },
+        "labels": {
+          "de": "Fugenabdichtung",
+          "en": "Joint sealing"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-JOINT-SEALING"
+      },
+      "TRADE-LANDSCAPING": {
+        "broader": null,
+        "definition": {
+          "de": "Substrat und Bepflanzung, auch auf begr\u00fcnten D\u00e4chern.",
+          "en": "Substrate and planting, including green roofs."
+        },
+        "labels": {
+          "de": "G\u00e4rtnerarbeiten",
+          "en": "Landscaping"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-LANDSCAPING"
+      },
+      "TRADE-MASONRY": {
+        "broader": null,
+        "definition": {
+          "de": "Vermauern von Backstein-, Block- oder Natursteinen in M\u00f6rtel.",
+          "en": "Laying brick, block, or stone units in mortar."
+        },
+        "labels": {
+          "de": "Maurerarbeiten",
+          "en": "Masonry"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-MASONRY"
+      },
+      "TRADE-METAL-CONSTRUCTION": {
+        "broader": null,
+        "definition": {
+          "de": "Nichttragende Metallunterkonstruktionen, Paneele und Gerippew\u00e4nde.",
+          "en": "Non-structural metal subframes, panels, and framed walls."
+        },
+        "labels": {
+          "de": "Metallbau",
+          "en": "Metal construction"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-METAL-CONSTRUCTION"
+      },
+      "TRADE-PAINTING": {
+        "broader": null,
+        "definition": {
+          "de": "Anstriche, Beschichtungen, Tapeten und geklebte Wandbel\u00e4ge.",
+          "en": "Paints, coatings, wallpaper, and bonded wall coverings."
+        },
+        "labels": {
+          "de": "Maler- und Tapezierarbeiten",
+          "en": "Painting and decorating"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-PAINTING"
+      },
+      "TRADE-PLASTERING": {
+        "broader": null,
+        "definition": {
+          "de": "Innenputz, Aussenputz und verputzte Aussenw\u00e4rmed\u00e4mmung.",
+          "en": "Interior plaster, exterior render, and ETICS."
+        },
+        "labels": {
+          "de": "Gipser- und Verputzarbeiten",
+          "en": "Plastering"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-PLASTERING"
+      },
+      "TRADE-PLUMBING": {
+        "broader": null,
+        "definition": {
+          "de": "Einbau von Wasserversorgung, Abwasserleitungen und Sanit\u00e4rapparaten.",
+          "en": "Installing water supply, drainage pipes, and sanitary fixtures."
+        },
+        "labels": {
+          "de": "Sanit\u00e4rinstallation",
+          "en": "Plumbing"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-PLUMBING"
+      },
+      "TRADE-PRECAST-ERECTION": {
+        "broader": null,
+        "definition": {
+          "de": "Versetzen und Verbinden von im Werk gefertigten Beton- oder Leichtbetonelementen per Kran.",
+          "en": "Setting and connecting factory-made concrete or lightweight concrete elements by crane."
+        },
+        "labels": {
+          "de": "Elementmontage",
+          "en": "Precast erection"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-PRECAST-ERECTION"
+      },
+      "TRADE-REFRIGERATION": {
+        "broader": null,
+        "definition": {
+          "de": "K\u00e4ltemittelkreisl\u00e4ufe von K\u00e4ltemaschinen, W\u00e4rmepumpen und Split-Ger\u00e4ten inklusive Dichtheitspr\u00fcfung und K\u00e4ltemittelhandhabung.",
+          "en": "Refrigerant circuits of chillers, heat pumps, and split units, including leak testing and refrigerant handling."
+        },
+        "labels": {
+          "de": "K\u00e4ltetechnik",
+          "en": "Refrigeration"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-REFRIGERATION"
+      },
+      "TRADE-REINFORCEMENT": {
+        "broader": null,
+        "definition": {
+          "de": "Schneiden, Biegen und Verlegen von Betonstahl.",
+          "en": "Cutting, bending, and placing reinforcing steel."
+        },
+        "labels": {
+          "de": "Bewehrungsarbeiten",
+          "en": "Reinforcement works"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-REINFORCEMENT"
+      },
+      "TRADE-RIGGING": {
+        "broader": null,
+        "definition": {
+          "de": "Einbringen schwerer Anlagen ins Geb\u00e4ude und Absetzen auf dem Sockel.",
+          "en": "Bringing heavy plant into the building and setting it on its base."
+        },
+        "labels": {
+          "de": "Einbringung und Schwertransport",
+          "en": "Rigging and heavy lifting"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-RIGGING"
+      },
+      "TRADE-ROOFING": {
+        "broader": null,
+        "definition": {
+          "de": "Steildachdeckungen aus Ziegeln, Schiefer und Schindeln inklusive Lattung.",
+          "en": "Pitched roof coverings of tiles, slate, and shingles, including battens."
+        },
+        "labels": {
+          "de": "Bedachungen",
+          "en": "Roofing"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-ROOFING"
+      },
+      "TRADE-SCREED": {
+        "broader": null,
+        "definition": {
+          "de": "Verbundene, schwimmende und beheizte Unterlagsb\u00f6den inklusive Trittschalld\u00e4mmung.",
+          "en": "Bonded, floating, and heated screeds including impact sound insulation."
+        },
+        "labels": {
+          "de": "Unterlagsb\u00f6den",
+          "en": "Screed works"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-SCREED"
+      },
+      "TRADE-SHEET-METAL": {
+        "broader": null,
+        "definition": {
+          "de": "Metallblechd\u00e4cher und -fassaden, Anschlussbleche und Rinnen.",
+          "en": "Metal sheet roofs and facades, flashings, and gutters."
+        },
+        "labels": {
+          "de": "Spenglerarbeiten",
+          "en": "Sheet metal works"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-SHEET-METAL"
+      },
+      "TRADE-SOLAR": {
+        "broader": null,
+        "definition": {
+          "de": "Montage und Anschluss von Photovoltaikmodulen.",
+          "en": "Mounting and connecting photovoltaic modules."
+        },
+        "labels": {
+          "de": "Solarinstallation",
+          "en": "Solar installation"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-SOLAR"
+      },
+      "TRADE-SPECIALIST-FOUNDATION": {
+        "broader": null,
+        "definition": {
+          "de": "Pf\u00e4hle, Mikropf\u00e4hle, Injektionen und dauerhafte Baugrubenabschl\u00fcsse.",
+          "en": "Piles, micropiles, ground injection, and permanent excavation support."
+        },
+        "labels": {
+          "de": "Spezialtiefbau",
+          "en": "Specialist foundation works"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-SPECIALIST-FOUNDATION"
+      },
+      "TRADE-SPRINKLER": {
+        "broader": null,
+        "definition": {
+          "de": "Sprinklernetze, L\u00f6schwasserpumpen, Wandhydranten sowie nasse und trockene Steigleitungen.",
+          "en": "Sprinkler networks, fire pumps, hose reels, and wet or dry risers."
+        },
+        "labels": {
+          "de": "Sprinkler- und L\u00f6schwasseranlagen",
+          "en": "Sprinkler and fire-fighting water systems"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-SPRINKLER"
+      },
+      "TRADE-STEEL": {
+        "broader": null,
+        "definition": {
+          "de": "Montage und Verbinden von Stahltragwerken.",
+          "en": "Erecting and connecting primary steel structures."
+        },
+        "labels": {
+          "de": "Stahlbau",
+          "en": "Structural steelwork"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-STEEL"
+      },
+      "TRADE-STONE": {
+        "broader": null,
+        "definition": {
+          "de": "Natursteinb\u00f6den und -bekleidungen, geklebt oder verankert.",
+          "en": "Natural stone floors and claddings, bonded or anchored."
+        },
+        "labels": {
+          "de": "Natursteinarbeiten",
+          "en": "Natural stone works"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-STONE"
+      },
+      "TRADE-SURVEYING": {
+        "broader": null,
+        "definition": {
+          "de": "Abstecken von Achsen, H\u00f6hen und Ankerpositionen aus dem Modell und Kontrolle nach dem Einbau.",
+          "en": "Setting out axes, levels, and anchor positions from the model and checking them after installation."
+        },
+        "labels": {
+          "de": "Vermessung",
+          "en": "Surveying"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-SURVEYING"
+      },
+      "TRADE-SYSTEM-PARTITION": {
+        "broader": null,
+        "definition": {
+          "de": "Montage demontierbarer, vorgefertigter Trennwandsysteme.",
+          "en": "Mounting demountable prefabricated partition systems."
+        },
+        "labels": {
+          "de": "Systemtrennw\u00e4nde",
+          "en": "System partitions"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-SYSTEM-PARTITION"
+      },
+      "TRADE-TELECOMMUNICATIONS": {
+        "broader": null,
+        "definition": {
+          "de": "Universelle Kommunikationsverkabelung, Racks, aktive Netzwerkkomponenten und Messung der \u00dcbertragungsstrecken.",
+          "en": "Structured cabling, racks, active network components, and link certification."
+        },
+        "labels": {
+          "de": "Kommunikations- und Datennetze",
+          "en": "Telecommunications and data networks"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-TELECOMMUNICATIONS"
+      },
+      "TRADE-TEXTILE-SYSTEMS": {
+        "broader": null,
+        "definition": {
+          "de": "Gespannte Stoffw\u00e4nde und Spanndecken.",
+          "en": "Stretched fabric walls and stretch membrane ceilings."
+        },
+        "labels": {
+          "de": "Spannsysteme",
+          "en": "Stretch systems"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-TEXTILE-SYSTEMS"
+      },
+      "TRADE-TILING": {
+        "broader": null,
+        "definition": {
+          "de": "Keramik- und Kunststeinplatten an Boden und Wand.",
+          "en": "Ceramic and artificial stone tiles on floors and walls."
+        },
+        "labels": {
+          "de": "Plattenarbeiten",
+          "en": "Tiling"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-TILING"
+      },
+      "TRADE-TIMBER": {
+        "broader": null,
+        "definition": {
+          "de": "Montage und Verbinden von Holzrahmen- und Holzmassivelementen.",
+          "en": "Erecting and connecting timber frame and solid timber elements."
+        },
+        "labels": {
+          "de": "Holzbau",
+          "en": "Timber construction"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-TIMBER"
+      },
+      "TRADE-WATERPROOFING": {
+        "broader": null,
+        "definition": {
+          "de": "Bahnen und Beschichtungen gegen Grundwasser und auf Flachd\u00e4chern.",
+          "en": "Membranes and coatings against ground water and on flat roofs."
+        },
+        "labels": {
+          "de": "Abdichtungen",
+          "en": "Waterproofing"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-WATERPROOFING"
+      },
+      "TRADE-WINDOW": {
+        "broader": null,
+        "definition": {
+          "de": "Herstellung und Einbau von Fenstern und Dachfenstern.",
+          "en": "Manufacturing and installing windows and roof windows."
+        },
+        "labels": {
+          "de": "Fensterbau",
+          "en": "Window installation"
+        },
+        "uri": "https://pragmaticbim.ch/c/trade/TRADE-WINDOW"
+      }
+    },
+    "description": {},
+    "labels": {
+      "de": "Abstrakte Gewerke",
+      "en": "Abstract construction trades"
+    },
+    "slug": "trade",
+    "source": "classification/abstract-trade-classification/trades.skos.ttl",
+    "uri": "https://pragmaticbim.ch/c/trade/scheme"
   },
   "AbstractUseClassification": {
     "concepts": {

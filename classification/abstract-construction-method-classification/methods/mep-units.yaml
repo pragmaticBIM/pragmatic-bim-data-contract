@@ -1,0 +1,1347 @@
+# Construction methods for MEP unit products (MUP-*).
+# MUP-HEAT-HEAT-PUMP is deprecated and has no method; use the HP-AIR, HP-GROUND, or HP-WATER variants.
+
+templates:
+  place: &place
+    id: place
+    label:
+      en: Bring in and set
+      de: Einbringen und aufstellen
+      fr: Amener et poser
+      it: Introdurre e posizionare
+    requires: [plant-room-ready]
+    trades: [rigging]
+    produces: [unit-placed]
+    checklist:
+      - en: Transport route and lifting points checked against weight and dimensions
+        de: Einbringweg und Anschlagpunkte gegen Gewicht und Abmessungen geprüft
+        fr: Chemin d'amenée et points de levage contrôlés selon poids et dimensions
+        it: Percorso di introduzione e punti di sollevamento controllati rispetto a peso e dimensioni
+      - en: Unit set on plinth or frame with vibration isolators and levelled
+        de: Gerät auf Sockel oder Rahmen mit Schwingungsdämpfern abgesetzt und ausgerichtet
+        fr: Appareil posé sur socle ou cadre avec anti-vibratoires et mis de niveau
+        it: Apparecchio posato su basamento o telaio con antivibranti e livellato
+      - en: Service and maintenance clearances kept as specified by the manufacturer
+        de: Service- und Wartungsabstände gemäss Hersteller eingehalten
+        fr: Espaces de service et d'entretien respectés selon le fabricant
+        it: Spazi di servizio e manutenzione rispettati secondo il produttore
+    tolerances: [levelness, device-position]
+
+  connect-pipework: &connect-pipework
+    id: connect-pipework
+    label:
+      en: Connect pipework
+      de: Rohrleitungen anschliessen
+      fr: Raccorder les tuyauteries
+      it: Collegare le tubazioni
+    requires: [unit-placed, distribution-network-ready]
+    produces: [pipework-connected]
+    checklist:
+      - en: Flexible connections, shut-off valves, strainers, and measuring points fitted at the unit
+        de: Kompensatoren, Absperrarmaturen, Schmutzfänger und Messstellen am Gerät montiert
+        fr: Compensateurs, vannes d'arrêt, filtres et points de mesure montés sur l'appareil
+        it: Compensatori, valvole di intercettazione, filtri e punti di misura montati sull'apparecchio
+      - en: Pipework supported independently so that no loads act on the unit connections
+        de: Leitungen unabhängig abgestützt, keine Lasten auf den Geräteanschlüssen
+        fr: Tuyauteries supportées indépendamment, sans charges sur les raccords de l'appareil
+        it: Tubazioni supportate indipendentemente, senza carichi sui collegamenti dell'apparecchio
+
+  pressure-test: &pressure-test
+    id: pressure-test
+    label:
+      en: Pressure test
+      de: Druckprobe
+      fr: Essai de pression
+      it: Prova di pressione
+    requires: [pipework-connected]
+    produces: [pipework-tested]
+    checklist:
+      - en: Pipework held at test pressure for the specified time without pressure drop
+        de: Leitungen während der vorgegebenen Zeit ohne Druckabfall auf Prüfdruck gehalten
+        fr: Tuyauteries maintenues à la pression d'essai pendant le temps prescrit sans chute de pression
+        it: Tubazioni mantenute alla pressione di prova per il tempo prescritto senza calo di pressione
+    hold_point:
+      en: Pressure test recorded before pipework is insulated
+      de: Druckprobe vor dem Dämmen der Leitungen protokolliert
+      fr: Essai de pression consigné avant l'isolation des tuyauteries
+      it: Prova di pressione registrata prima dell'isolamento delle tubazioni
+
+  fill: &fill
+    id: fill-and-insulate
+    label:
+      en: Flush, fill, and insulate
+      de: Spülen, füllen und dämmen
+      fr: Rincer, remplir et isoler
+      it: Sciacquare, riempire e isolare
+    requires: [pipework-tested]
+    trades: [insulation]
+    produces: [system-filled]
+    checklist:
+      - en: System flushed, filled with treated water or brine, and vented
+        de: Anlage gespült, mit aufbereitetem Wasser bzw. Sole gefüllt und entlüftet
+        fr: Installation rincée, remplie d'eau traitée ou de saumure, et purgée
+        it: Impianto sciacquato, riempito con acqua trattata o salamoia, e sfiattato
+      - en: Pipes, valves, and fittings insulated without gaps, vapour-tight on cold lines
+        de: Leitungen, Armaturen und Formstücke lückenlos gedämmt, Kaltleitungen dampfdicht
+        fr: Tuyaux, vannes et raccords isolés sans lacunes, étanches à la vapeur sur lignes froides
+        it: Tubi, valvole e raccordi isolati senza lacune, a tenuta di vapore sulle linee fredde
+
+  connect-ducts: &connect-ducts
+    id: connect-ducts
+    label:
+      en: Connect ductwork
+      de: Luftkanäle anschliessen
+      fr: Raccorder les gaines
+      it: Collegare i canali
+    requires: [unit-placed, distribution-network-ready]
+    produces: [ducts-connected]
+    checklist:
+      - en: Ducts connected with flexible connectors, joints airtight
+        de: Kanäle mit elastischen Stutzen angeschlossen, Verbindungen luftdicht
+        fr: Gaines raccordées avec manchons souples, joints étanches à l'air
+        it: Canali collegati con manicotti flessibili, giunti a tenuta d'aria
+      - en: Dampers, sound attenuators, and cleaning openings accessible
+        de: Klappen, Schalldämpfer und Reinigungsöffnungen zugänglich
+        fr: Registres, silencieux et ouvertures de nettoyage accessibles
+        it: Serrande, silenziatori e aperture di pulizia accessibili
+
+  wire: &wire
+    id: wire
+    label:
+      en: Power and controls
+      de: Stromversorgung und Steuerung
+      fr: Alimentation et commande
+      it: Alimentazione e comando
+    requires: [system-filled, power-supply-available]
+    trades: [electrical, building-automation]
+    produces: [unit-wired]
+    checklist:
+      - en: Supply cable terminated, protective conductor and residual current device tested
+        de: Zuleitung angeschlossen, Schutzleiter und Fehlerstromschutz geprüft
+        fr: Câble d'alimentation raccordé, conducteur de protection et différentiel contrôlés
+        it: Cavo di alimentazione collegato, conduttore di protezione e interruttore differenziale controllati
+      - en: Sensors, actuators, and data points wired and addressed to the building automation
+        de: Fühler, Antriebe und Datenpunkte verdrahtet und auf die Gebäudeautomation aufgeschaltet
+        fr: Sondes, actionneurs et points de données câblés et raccordés à l'automatisation du bâtiment
+        it: Sonde, attuatori e punti dati cablati e collegati all'automazione dell'edificio
+
+  commission: &commission
+    id: commissioning
+    label:
+      en: Commissioning
+      de: Inbetriebnahme
+      fr: Mise en service
+      it: Messa in servizio
+    requires: [unit-wired]
+    trades: [building-automation]
+    produces: [unit-commissioned]
+    checklist:
+      - en: Set points and operating modes set as designed, safety devices tested
+        de: Sollwerte und Betriebsarten gemäss Planung eingestellt, Sicherheitseinrichtungen geprüft
+        fr: Consignes et modes de fonctionnement réglés selon le projet, dispositifs de sécurité contrôlés
+        it: Setpoint e modalità di funzionamento impostati secondo progetto, dispositivi di sicurezza controllati
+      - en: Flow rates, temperatures, and power measured and recorded
+        de: Volumenströme, Temperaturen und Leistung gemessen und protokolliert
+        fr: Débits, températures et puissance mesurés et consignés
+        it: Portate, temperature e potenza misurate e registrate
+    hold_point:
+      en: Commissioning report and operating instructions handed over
+      de: Inbetriebnahmeprotokoll und Bedienungsanleitung übergeben
+      fr: Procès-verbal de mise en service et notice d'utilisation remis
+      it: Verbale di messa in servizio e istruzioni d'uso consegnati
+
+  terminate: &terminate
+    id: terminate
+    label:
+      en: Terminate cables
+      de: Kabel anschliessen
+      fr: Raccorder les câbles
+      it: Collegare i cavi
+    requires: [unit-placed, distribution-network-ready]
+    produces: [cables-terminated]
+    checklist:
+      - en: Incoming and outgoing cables terminated, labelled, and strain-relieved
+        de: Ein- und abgehende Kabel angeschlossen, beschriftet und zugentlastet
+        fr: Câbles entrants et sortants raccordés, étiquetés et délestés
+        it: Cavi in entrata e in uscita collegati, etichettati e scaricati dalla trazione
+      - en: Equipotential bonding and earthing connected
+        de: Potenzialausgleich und Erdung angeschlossen
+        fr: Liaison équipotentielle et mise à la terre raccordées
+        it: Collegamento equipotenziale e messa a terra collegati
+
+  initial-verification: &initial-verification
+    id: initial-verification
+    label:
+      en: Initial verification
+      de: Erstprüfung
+      fr: Vérification initiale
+      it: Verifica iniziale
+    requires: [cables-terminated]
+    produces: [installation-verified]
+    checklist:
+      - en: Insulation resistance, loop impedance, and protective devices measured
+        de: Isolationswiderstand, Schleifenimpedanz und Schutzorgane gemessen
+        fr: Résistance d'isolement, impédance de boucle et organes de protection mesurés
+        it: Resistenza di isolamento, impedenza dell'anello e dispositivi di protezione misurati
+    hold_point:
+      en: Safety certificate issued before energising
+      de: Sicherheitsnachweis vor dem Einschalten ausgestellt
+      fr: Attestation de sécurité établie avant la mise sous tension
+      it: Certificato di sicurezza emesso prima dell'inserimento
+    meets: [requirement/sn-411000]
+
+  energise: &energise
+    id: energise
+    label:
+      en: Energise and hand over
+      de: Einschalten und übergeben
+      fr: Mettre sous tension et remettre
+      it: Mettere in tensione e consegnare
+    requires: [installation-verified]
+    produces: [unit-commissioned]
+    checklist:
+      - en: Circuits energised in sequence, phase rotation and voltages checked
+        de: Stromkreise schrittweise eingeschaltet, Drehfeld und Spannungen geprüft
+        fr: Circuits mis sous tension progressivement, sens de rotation et tensions contrôlés
+        it: Circuiti inseriti progressivamente, sequenza di fase e tensioni controllate
+      - en: As-built schematic stored in the board, all outgoing circuits labelled
+        de: Revidiertes Schema im Verteiler abgelegt, alle Abgänge beschriftet
+        fr: Schéma révisé déposé dans le tableau, tous les départs étiquetés
+        it: Schema as-built depositato nel quadro, tutte le uscite etichettate
+
+methods:
+  # --- Electrical ---
+
+  - id: method/mep-transformer
+    label:
+      en: Transformer
+      de: Transformator
+      fr: Transformateur
+      it: Trasformatore
+    definition:
+      en: Medium-voltage transformer set in a transformer room and connected to the medium- and low-voltage network.
+      de: Mittelspannungstransformator in der Trafostation aufgestellt und an Mittel- und Niederspannungsnetz angeschlossen.
+      fr: Transformateur moyenne tension placé dans le local transformateur et raccordé aux réseaux MT et BT.
+      it: Trasformatore di media tensione posizionato nel locale trasformatore e collegato alle reti MT e BT.
+    product: product/mup-elec-transformer
+    trade: electrical
+    result: element/mep-transformer
+    steps:
+      - <<: *place
+        adds: [product/mup-elec-transformer]
+        checklist:
+          - en: Transformer set on rails or foundation, oil sump or dry-type enclosure in place
+            de: Transformator auf Schienen oder Fundament abgesetzt, Ölwanne bzw. Gehäuse für Trockentrafo vorhanden
+            fr: Transformateur posé sur rails ou fondation, bac à huile ou enveloppe pour sec présent
+            it: Trasformatore posato su rotaie o fondazione, vasca olio o involucro per secco presente
+          - en: Clearances and ventilation openings of the transformer room kept
+            de: Abstände und Lüftungsöffnungen der Trafostation eingehalten
+            fr: Distances et ouvertures de ventilation du local transformateur respectées
+            it: Distanze e aperture di ventilazione del locale trasformatore rispettate
+      - <<: *terminate
+        checklist:
+          - en: Medium-voltage and low-voltage cables terminated, labelled, and strain-relieved
+            de: Mittel- und Niederspannungskabel angeschlossen, beschriftet und zugentlastet
+            fr: Câbles moyenne et basse tension raccordés, étiquetés et délestés
+            it: Cavi di media e bassa tensione collegati, etichettati e scaricati dalla trazione
+          - en: Earthing system connected and earth resistance measured
+            de: Erdungsanlage angeschlossen und Erdungswiderstand gemessen
+            fr: Installation de terre raccordée et résistance de terre mesurée
+            it: Impianto di terra collegato e resistenza di terra misurata
+      - <<: *initial-verification
+        hold_point:
+          en: Acceptance by the grid operator before energising
+          de: Abnahme durch den Netzbetreiber vor dem Einschalten
+          fr: Réception par le gestionnaire de réseau avant la mise sous tension
+          it: Collaudo da parte del gestore di rete prima dell'inserimento
+      - *energise
+
+  - id: method/mep-main-distribution-board
+    label:
+      en: Main distribution board
+      de: Hauptverteilung
+      fr: Tableau principal
+      it: Quadro principale
+    definition:
+      en: Main low-voltage distribution board set in the electrical room and connected to the service entry and outgoing feeders.
+      de: Niederspannungs-Hauptverteilung im Elektroraum aufgestellt und an Hausanschluss und Abgänge angeschlossen.
+      fr: Tableau principal basse tension placé dans le local électrique et raccordé au branchement et aux départs.
+      it: Quadro principale di bassa tensione posizionato nel locale elettrico e collegato all'allaccio e alle uscite.
+    product: product/mup-elec-main-dist-board
+    trade: electrical
+    result: element/mep-electric-distribution-board
+    steps:
+      - <<: *place
+        trades: []
+        adds: [product/mup-elec-main-dist-board]
+        checklist:
+          - en: Board sections set on the base frame, levelled, and bolted together
+            de: Verteilerfelder auf Sockelrahmen gestellt, ausgerichtet und verschraubt
+            fr: Champs de tableau posés sur le cadre de socle, alignés et boulonnés entre eux
+            it: Campate del quadro posate sul telaio di basamento, allineate e bullonate tra loro
+          - en: Operating and escape clearance in front of the board kept
+            de: Bedien- und Fluchtgang vor dem Verteiler freigehalten
+            fr: Couloir de manœuvre et de fuite devant le tableau libre
+            it: Corridoio di manovra e di fuga davanti al quadro libero
+      - *terminate
+      - *initial-verification
+      - <<: *energise
+        hold_point:
+          en: Service connection released by the grid operator and meter installed
+          de: Hausanschluss durch den Netzbetreiber freigegeben und Zähler montiert
+          fr: Branchement libéré par le gestionnaire de réseau et compteur monté
+          it: Allaccio rilasciato dal gestore di rete e contatore montato
+
+  - id: method/mep-sub-distribution-board
+    label:
+      en: Sub-distribution board
+      de: Unterverteilung
+      fr: Tableau secondaire
+      it: Quadro secondario
+    definition:
+      en: Floor or area sub-distribution board mounted in a riser or wall recess and connected to its feeder and final circuits.
+      de: Geschoss- oder Bereichsunterverteilung in Steigzone oder Wandnische montiert und an Zuleitung und Endstromkreise angeschlossen.
+      fr: Tableau secondaire d'étage ou de zone monté dans une gaine ou niche murale et raccordé à son arrivée et aux circuits finaux.
+      it: Quadro secondario di piano o di zona montato in colonna o nicchia a parete e collegato alla sua alimentazione e ai circuiti finali.
+    product: product/mup-elec-sub-dist-board
+    trade: electrical
+    result: element/mep-electric-distribution-board
+    steps:
+      - <<: *place
+        label:
+          en: Mount enclosure
+          de: Gehäuse montieren
+          fr: Monter l'enveloppe
+          it: Montare l'involucro
+        requires: [rough-construction-dry]
+        trades: []
+        adds: [product/mup-elec-sub-dist-board]
+        checklist:
+          - en: Enclosure fixed plumb at the planned position and height
+            de: Gehäuse an geplanter Lage und Höhe lotrecht befestigt
+            fr: Enveloppe fixée d'aplomb à la position et hauteur prévues
+            it: Involucro fissato a piombo nella posizione e all'altezza previste
+          - en: Cable entries sealed, fire rating of the riser restored
+            de: Kabeleinführungen abgedichtet, Brandschutz der Steigzone wiederhergestellt
+            fr: Entrées de câbles étanchées, résistance au feu de la gaine rétablie
+            it: Ingressi cavi sigillati, resistenza al fuoco della colonna ripristinata
+        tolerances: [verticality, device-position]
+      - *terminate
+      - *initial-verification
+      - *energise
+
+  - id: method/mep-ups
+    label:
+      en: Uninterruptible power supply
+      de: USV-Anlage
+      fr: Alimentation sans interruption (ASI)
+      it: Gruppo di continuità (UPS)
+    definition:
+      en: UPS cabinets and battery racks set in a ventilated room and connected between supply and protected circuits.
+      de: USV-Schränke und Batteriegestelle in belüftetem Raum aufgestellt und zwischen Einspeisung und geschützte Stromkreise geschaltet.
+      fr: Armoires UPS et racks de batteries placés dans un local ventilé et intercalés entre alimentation et circuits protégés.
+      it: Armadi UPS e rack batterie posizionati in un locale ventilato e intercalati tra alimentazione e circuiti protetti.
+    product: product/mup-elec-ups
+    trade: electrical
+    result: element/mep-ups
+    steps:
+      - <<: *place
+        adds: [product/mup-elec-ups]
+      - id: batteries
+        label:
+          en: Install batteries
+          de: Batterien einbauen
+          fr: Installer les batteries
+          it: Installare le batterie
+        requires: [unit-placed]
+        produces: [batteries-installed]
+        checklist:
+          - en: Batteries placed in racks, interconnected, and polarity checked
+            de: Batterien in Gestelle eingesetzt, verbunden und Polarität geprüft
+            fr: Batteries placées dans les racks, interconnectées et polarité contrôlée
+            it: Batterie collocate nei rack, interconnesse e polarità controllata
+          - en: Battery room ventilation in operation
+            de: Lüftung des Batterieraums in Betrieb
+            fr: Ventilation du local batteries en service
+            it: Ventilazione del locale batterie in funzione
+      - <<: *terminate
+        requires: [batteries-installed, distribution-network-ready]
+      - *initial-verification
+      - <<: *energise
+        checklist:
+          - en: Switchover to battery and bypass tested, autonomy time measured under load
+            de: Umschaltung auf Batterie und Bypass geprüft, Überbrückungszeit unter Last gemessen
+            fr: Basculement sur batterie et bypass contrôlés, autonomie mesurée sous charge
+            it: Commutazione su batteria e bypass controllate, autonomia misurata sotto carico
+
+  - id: method/mep-backup-generator
+    label:
+      en: Backup generator
+      de: Notstromaggregat
+      fr: Groupe électrogène de secours
+      it: Gruppo elettrogeno di emergenza
+    definition:
+      en: Diesel or gas generator set with exhaust, fuel, and cooling air connections, coupled to the emergency supply.
+      de: Diesel- oder Gasaggregat mit Abgas-, Brennstoff- und Kühlluftanschlüssen, auf die Notstromversorgung geschaltet.
+      fr: Groupe diesel ou gaz avec raccordements échappement, combustible et air de refroidissement, couplé à l'alimentation de secours.
+      it: Gruppo diesel o a gas con collegamenti scarico, combustibile e aria di raffreddamento, collegato all'alimentazione di emergenza.
+    product: product/mup-elec-generator
+    trade: electrical
+    result: element/mep-electric-generator
+    steps:
+      - <<: *place
+        adds: [product/mup-elec-generator]
+      - id: exhaust-and-fuel
+        label:
+          en: Exhaust, fuel, and cooling air
+          de: Abgas, Brennstoff und Kühlluft
+          fr: Échappement, combustible et air de refroidissement
+          it: Scarico, combustibile e aria di raffreddamento
+        requires: [unit-placed]
+        trades: [hvac, plumbing]
+        produces: [auxiliaries-connected]
+        checklist:
+          - en: Exhaust pipe with silencer and expansion joint led outside, insulated
+            de: Abgasleitung mit Schalldämpfer und Kompensator ins Freie geführt, gedämmt
+            fr: Conduit d'échappement avec silencieux et compensateur mené à l'extérieur, isolé
+            it: Condotto di scarico con silenziatore e compensatore portato all'esterno, isolato
+          - en: Fuel tank and lines installed with leak protection
+            de: Tank und Brennstoffleitungen mit Leckschutz eingebaut
+            fr: Réservoir et conduites de combustible installés avec protection contre les fuites
+            it: Serbatoio e linee di combustibile installati con protezione contro le perdite
+          - en: Supply and exhaust air openings free and fitted with louvres
+            de: Zu- und Abluftöffnungen frei und mit Wetterschutzgittern versehen
+            fr: Ouvertures d'amenée et d'évacuation d'air libres et munies de grilles
+            it: Aperture di immissione e espulsione aria libere e munite di griglie
+      - <<: *terminate
+        requires: [auxiliaries-connected, distribution-network-ready]
+      - *initial-verification
+      - <<: *energise
+        checklist:
+          - en: Automatic start on mains failure and load transfer tested
+            de: Automatischer Start bei Netzausfall und Lastübernahme geprüft
+            fr: Démarrage automatique en cas de panne réseau et transfert de charge contrôlés
+            it: Avviamento automatico in caso di mancanza rete e trasferimento di carico controllati
+          - en: Load test run at rated power and recorded
+            de: Lastprobe mit Nennleistung gefahren und protokolliert
+            fr: Essai en charge à puissance nominale effectué et consigné
+            it: Prova di carico a potenza nominale eseguita e registrata
+
+  # --- Data ---
+
+  - id: method/mep-patch-panel
+    label:
+      en: Patch panel
+      de: Patchpanel
+      fr: Panneau de brassage
+      it: Pannello di permutazione
+    definition:
+      en: Patch panel mounted in the rack with horizontal cables terminated and permanent links certified.
+      de: Patchpanel im Rack montiert, horizontale Kabel aufgelegt und Übertragungsstrecken gemessen.
+      fr: Panneau de brassage monté dans le rack, câbles horizontaux raccordés et liaisons permanentes certifiées.
+      it: Pannello di permutazione montato nel rack, cavi orizzontali terminati e collegamenti permanenti certificati.
+    product: product/mup-data-patch-panel
+    trade: telecommunications
+    result: element/mep-communications-appliance
+    steps:
+      - id: mount
+        label:
+          en: Mount panel
+          de: Panel montieren
+          fr: Monter le panneau
+          it: Montare il pannello
+        requires: [plant-room-ready]
+        produces: [panel-mounted]
+        adds: [product/mup-data-patch-panel]
+        checklist:
+          - en: Panel mounted in the planned rack unit with cable management
+            de: Panel in der geplanten Höheneinheit mit Kabelführung montiert
+            fr: Panneau monté dans l'unité de hauteur prévue avec gestion des câbles
+            it: Pannello montato nell'unità di altezza prevista con gestione dei cavi
+      - id: terminate
+        label:
+          en: Terminate cables
+          de: Kabel auflegen
+          fr: Poser les câbles
+          it: Posare i cavi
+        requires: [panel-mounted, distribution-network-ready]
+        produces: [cables-terminated]
+        checklist:
+          - en: Cables terminated per the labelling scheme, bend radius kept
+            de: Kabel gemäss Beschriftungskonzept aufgelegt, Biegeradien eingehalten
+            fr: Câbles raccordés selon le schéma d'étiquetage, rayons de courbure respectés
+            it: Cavi terminati secondo lo schema di etichettatura, raggi di curvatura rispettati
+          - en: Cable screens bonded to the rack earth
+            de: Kabelschirme mit der Rack-Erdung verbunden
+            fr: Blindages des câbles reliés à la terre du rack
+            it: Schermature dei cavi collegate alla terra del rack
+      - id: certify
+        label:
+          en: Certify links
+          de: Strecken messen
+          fr: Certifier les liaisons
+          it: Certificare i collegamenti
+        requires: [cables-terminated]
+        produces: [links-certified]
+        checklist:
+          - en: Every permanent link measured against the specified cabling class
+            de: Jede Übertragungsstrecke gegen die vorgegebene Verkabelungsklasse gemessen
+            fr: Chaque liaison permanente mesurée par rapport à la classe de câblage prescrite
+            it: Ogni collegamento permanente misurato rispetto alla classe di cablaggio prescritta
+        hold_point:
+          en: Measurement report for all links handed over
+          de: Messprotokoll aller Strecken übergeben
+          fr: Rapport de mesure de toutes les liaisons remis
+          it: Verbale di misura di tutti i collegamenti consegnato
+
+  - id: method/mep-network-rack
+    label:
+      en: Network rack and switch
+      de: Netzwerkrack und Switch
+      fr: Baie réseau et switch
+      it: Rack di rete e switch
+    definition:
+      en: Network rack set in the communications room with active switches mounted, powered, and configured.
+      de: Netzwerkrack im Technikraum aufgestellt, aktive Switches montiert, versorgt und konfiguriert.
+      fr: Baie réseau placée dans le local technique, switches actifs montés, alimentés et configurés.
+      it: Rack di rete posizionato nel locale tecnico, switch attivi montati, alimentati e configurati.
+    product: product/mup-data-network-switch
+    trade: telecommunications
+    result: element/mep-communications-appliance
+    steps:
+      - <<: *place
+        label:
+          en: Set rack
+          de: Rack aufstellen
+          fr: Poser la baie
+          it: Posizionare il rack
+        trades: []
+        checklist:
+          - en: Rack set, levelled, fixed against tipping, and earthed
+            de: Rack aufgestellt, ausgerichtet, gegen Kippen gesichert und geerdet
+            fr: Baie posée, mise de niveau, fixée contre le basculement et mise à la terre
+            it: Rack posizionato, livellato, fissato contro il ribaltamento e messo a terra
+      - id: mount-switches
+        label:
+          en: Mount switches
+          de: Switches montieren
+          fr: Monter les switches
+          it: Montare gli switch
+        requires: [unit-placed, power-supply-available]
+        produces: [switches-mounted]
+        adds: [product/mup-data-network-switch]
+        checklist:
+          - en: Switches mounted with airflow direction matching the room cooling
+            de: Switches mit zur Raumkühlung passender Luftrichtung montiert
+            fr: Switches montés avec sens d'air correspondant au refroidissement du local
+            it: Switch montati con direzione del flusso d'aria coerente con il raffreddamento del locale
+          - en: Redundant power supplies on separate circuits
+            de: Redundante Netzteile an getrennten Stromkreisen
+            fr: Alimentations redondantes sur circuits séparés
+            it: Alimentatori ridondanti su circuiti separati
+      - id: configure
+        label:
+          en: Patch and configure
+          de: Patchen und konfigurieren
+          fr: Brasser et configurer
+          it: Patchare e configurare
+        requires: [switches-mounted]
+        produces: [network-operational]
+        checklist:
+          - en: Ports patched per the port list, configuration loaded and backed up
+            de: Ports gemäss Portliste gepatcht, Konfiguration eingespielt und gesichert
+            fr: Ports brassés selon la liste des ports, configuration chargée et sauvegardée
+            it: Porte patchate secondo la lista porte, configurazione caricata e salvata
+          - en: Uplinks and network segments tested
+            de: Uplinks und Netzsegmente geprüft
+            fr: Uplinks et segments de réseau contrôlés
+            it: Uplink e segmenti di rete controllati
+
+  - id: method/mep-server
+    label:
+      en: Server
+      de: Server
+      fr: Serveur
+      it: Server
+    definition:
+      en: Server mounted in a rack in a cooled server room, powered from protected circuits and connected to the network.
+      de: Server in einem Rack im gekühlten Serverraum montiert, über gesicherte Stromkreise versorgt und ans Netz angeschlossen.
+      fr: Serveur monté dans une baie en salle serveurs climatisée, alimenté par circuits protégés et raccordé au réseau.
+      it: Server montato in un rack in sala server climatizzata, alimentato da circuiti protetti e collegato alla rete.
+    product: product/mup-data-server
+    trade: telecommunications
+    result: element/mep-communications-appliance
+    steps:
+      - id: mount
+        label:
+          en: Mount server
+          de: Server montieren
+          fr: Monter le serveur
+          it: Montare il server
+        requires: [plant-room-ready, power-supply-available]
+        produces: [server-mounted]
+        adds: [product/mup-data-server]
+        checklist:
+          - en: Room cooling and protected power supply in operation before mounting
+            de: Raumkühlung und gesicherte Stromversorgung vor der Montage in Betrieb
+            fr: Refroidissement du local et alimentation protégée en service avant le montage
+            it: Raffreddamento del locale e alimentazione protetta in funzione prima del montaggio
+          - en: Server mounted on rails in the planned rack units
+            de: Server auf Schienen in den geplanten Höheneinheiten montiert
+            fr: Serveur monté sur glissières dans les unités de hauteur prévues
+            it: Server montato su guide nelle unità di altezza previste
+      - id: connect
+        label:
+          en: Connect power and network
+          de: Strom und Netzwerk anschliessen
+          fr: Raccorder alimentation et réseau
+          it: Collegare alimentazione e rete
+        requires: [server-mounted]
+        produces: [server-connected]
+        checklist:
+          - en: Redundant power supplies on separate circuits, network ports patched per the port list
+            de: Redundante Netzteile an getrennten Stromkreisen, Netzwerkports gemäss Portliste gepatcht
+            fr: Alimentations redondantes sur circuits séparés, ports réseau brassés selon la liste des ports
+            it: Alimentatori ridondanti su circuiti separati, porte di rete patchate secondo la lista porte
+      - id: commissioning
+        label:
+          en: Commissioning
+          de: Inbetriebnahme
+          fr: Mise en service
+          it: Messa in servizio
+        requires: [server-connected]
+        produces: [server-operational]
+        checklist:
+          - en: Hardware self-test passed, management interface reachable, temperatures within limits
+            de: Hardware-Selbsttest bestanden, Management-Schnittstelle erreichbar, Temperaturen im Grenzbereich
+            fr: Autotest matériel réussi, interface de gestion accessible, températures dans les limites
+            it: Autotest hardware superato, interfaccia di gestione raggiungibile, temperature entro i limiti
+
+  # --- Ventilation ---
+
+  - id: method/mep-air-handling-unit
+    label:
+      en: Air handling unit
+      de: Lüftungsgerät
+      fr: Centrale de traitement d'air
+      it: Unità di trattamento aria
+    definition:
+      en: Air handling unit assembled from sections in the plant room, connected to ductwork, coils, power, and controls.
+      de: Lüftungsgerät aus Sektionen in der Technikzentrale montiert, an Kanäle, Register, Strom und Steuerung angeschlossen.
+      fr: Centrale de traitement d'air assemblée par sections dans la centrale technique, raccordée aux gaines, batteries, alimentation et commande.
+      it: Unità di trattamento aria assemblata a sezioni nella centrale tecnica, collegata a canali, batterie, alimentazione e comando.
+    product: product/mup-vent-ahu
+    trade: hvac
+    result: element/mep-unitary-equipment
+    steps:
+      - <<: *place
+        adds: [product/mup-vent-ahu]
+        checklist:
+          - en: Sections joined airtight, unit levelled on the plinth
+            de: Sektionen luftdicht verbunden, Gerät auf dem Sockel ausgerichtet
+            fr: Sections assemblées étanches à l'air, appareil mis de niveau sur le socle
+            it: Sezioni unite a tenuta d'aria, apparecchio livellato sul basamento
+          - en: Condensate drain with siphon connected, filters inserted only before commissioning
+            de: Kondensatablauf mit Siphon angeschlossen, Filter erst vor Inbetriebnahme eingesetzt
+            fr: Évacuation des condensats avec siphon raccordée, filtres posés seulement avant la mise en service
+            it: Scarico condensa con sifone collegato, filtri inseriti solo prima della messa in servizio
+      - *connect-ducts
+      - <<: *connect-pipework
+        requires: [ducts-connected, distribution-network-ready]
+      - *pressure-test
+      - *fill
+      - *wire
+      - <<: *commission
+        checklist:
+          - en: Air flows measured and adjusted, heat recovery and frost protection tested
+            de: Luftmengen gemessen und eingeregelt, Wärmerückgewinnung und Frostschutz geprüft
+            fr: Débits d'air mesurés et réglés, récupération de chaleur et protection antigel contrôlées
+            it: Portate d'aria misurate e regolate, recupero di calore e protezione antigelo controllati
+          - en: Hygiene inspection of the unit carried out
+            de: Hygieneinspektion des Geräts durchgeführt
+            fr: Inspection d'hygiène de l'appareil effectuée
+            it: Ispezione igienica dell'apparecchio eseguita
+        meets: [requirement/sia-382-1]
+
+  - id: method/mep-fan
+    label:
+      en: Fan
+      de: Ventilator
+      fr: Ventilateur
+      it: Ventilatore
+    definition:
+      en: Inline, roof, or box fan installed in the duct system and connected to power and controls.
+      de: Rohr-, Dach- oder Boxventilator im Kanalsystem eingebaut und an Strom und Steuerung angeschlossen.
+      fr: Ventilateur en ligne, de toiture ou en caisson installé dans le réseau de gaines et raccordé à l'alimentation et à la commande.
+      it: Ventilatore in linea, da tetto o a cassa installato nel sistema di canali e collegato ad alimentazione e comando.
+    product: product/mup-vent-fan
+    trade: hvac
+    result: element/mep-fan
+    steps:
+      - <<: *place
+        trades: []
+        adds: [product/mup-vent-fan]
+      - *connect-ducts
+      - <<: *wire
+        requires: [ducts-connected, power-supply-available]
+      - <<: *commission
+        checklist:
+          - en: Direction of rotation checked, air flow measured and adjusted
+            de: Drehrichtung geprüft, Luftmenge gemessen und eingeregelt
+            fr: Sens de rotation contrôlé, débit d'air mesuré et réglé
+            it: Senso di rotazione controllato, portata d'aria misurata e regolata
+        meets: [requirement/sia-382-1]
+
+  # --- Heating ---
+
+  - id: method/mep-boiler
+    label:
+      en: Boiler
+      de: Heizkessel
+      fr: Chaudière
+      it: Caldaia
+    definition:
+      en: Gas, oil, or biomass boiler set in the boiler room and connected to the heating circuits, fuel supply, and flue.
+      de: Gas-, Öl- oder Holzkessel im Heizraum aufgestellt und an Heizkreise, Brennstoffversorgung und Abgasanlage angeschlossen.
+      fr: Chaudière à gaz, mazout ou biomasse placée dans la chaufferie et raccordée aux circuits de chauffage, à l'alimentation en combustible et au conduit de fumée.
+      it: Caldaia a gas, olio o biomassa posizionata nella centrale termica e collegata ai circuiti di riscaldamento, all'alimentazione di combustibile e al camino.
+    product: product/mup-heat-boiler
+    trade: hvac
+    result: element/mep-boiler
+    steps:
+      - <<: *place
+        adds: [product/mup-heat-boiler]
+      - *connect-pipework
+      - *pressure-test
+      - *fill
+      - id: flue
+        label:
+          en: Flue and fuel connection
+          de: Abgas- und Brennstoffanschluss
+          fr: Raccordement fumée et combustible
+          it: Collegamento fumi e combustibile
+        requires: [system-filled]
+        produces: [flue-connected]
+        checklist:
+          - en: Flue pipe connected to the chimney, tightness tested
+            de: Abgasrohr an den Kamin angeschlossen, Dichtheit geprüft
+            fr: Conduit de fumée raccordé à la cheminée, étanchéité contrôlée
+            it: Condotto fumi collegato al camino, tenuta controllata
+          - en: Fuel line connected and tightness tested, combustion air opening free
+            de: Brennstoffleitung angeschlossen und auf Dichtheit geprüft, Verbrennungsluftöffnung frei
+            fr: Conduite de combustible raccordée et étanchéité contrôlée, ouverture d'air de combustion libre
+            it: Linea combustibile collegata e tenuta controllata, apertura aria comburente libera
+        meets: [requirement/vkf-24-15]
+      - <<: *wire
+        requires: [flue-connected, power-supply-available]
+      - <<: *commission
+        hold_point:
+          en: Flue gas measurement recorded before handover
+          de: Abgasmessung vor der Übergabe protokolliert
+          fr: Mesure des gaz de combustion consignée avant la remise
+          it: Misura dei gas di combustione registrata prima della consegna
+        meets: [requirement/sia-384-1]
+
+  - id: method/mep-heat-pump-air
+    label:
+      en: Air-source heat pump
+      de: Luft-Wasser-Wärmepumpe
+      fr: Pompe à chaleur air-eau
+      it: Pompa di calore aria-acqua
+    definition:
+      en: Air-to-water heat pump set indoors or outdoors and connected to the heating system, condensate drain, power, and controls.
+      de: Luft-Wasser-Wärmepumpe innen oder aussen aufgestellt und an Heizung, Kondensatablauf, Strom und Steuerung angeschlossen.
+      fr: Pompe à chaleur air-eau placée à l'intérieur ou à l'extérieur et raccordée au chauffage, à l'évacuation des condensats, à l'alimentation et à la commande.
+      it: Pompa di calore aria-acqua posizionata all'interno o all'esterno e collegata al riscaldamento, allo scarico condensa, all'alimentazione e al comando.
+    product: product/mup-heat-hp-air
+    trade: hvac
+    result: element/mep-unitary-equipment
+    steps:
+      - <<: *place
+        adds: [product/mup-heat-hp-air]
+        checklist:
+          - en: Unit set on vibration isolators, distance to neighbours as in the noise assessment
+            de: Gerät auf Schwingungsdämpfern abgesetzt, Abstand zu Nachbarn gemäss Lärmnachweis
+            fr: Appareil posé sur anti-vibratoires, distance aux voisins selon le rapport acoustique
+            it: Apparecchio posato su antivibranti, distanza dai vicini secondo la valutazione acustica
+          - en: Condensate drained frost-free, air intake and exhaust free
+            de: Kondensat frostsicher abgeleitet, Luftansaugung und -ausblas frei
+            fr: Condensats évacués hors gel, aspiration et soufflage d'air libres
+            it: Condensa scaricata al riparo dal gelo, aspirazione e mandata aria libere
+      - *connect-pipework
+      - *pressure-test
+      - *fill
+      - *wire
+      - <<: *commission
+        meets: [requirement/sia-384-1]
+
+  - id: method/mep-heat-pump-ground
+    label:
+      en: Ground-source heat pump
+      de: Sole-Wasser-Wärmepumpe
+      fr: Pompe à chaleur saumure-eau
+      it: Pompa di calore salamoia-acqua
+    definition:
+      en: Brine-to-water heat pump connected to borehole heat exchangers and the heating system.
+      de: Sole-Wasser-Wärmepumpe, angeschlossen an Erdwärmesonden und Heizung.
+      fr: Pompe à chaleur saumure-eau raccordée aux sondes géothermiques et au chauffage.
+      it: Pompa di calore salamoia-acqua collegata alle sonde geotermiche e al riscaldamento.
+    product: product/mup-heat-hp-ground
+    trade: hvac
+    result: element/mep-unitary-equipment
+    steps:
+      - id: boreholes
+        label:
+          en: Drill borehole heat exchangers
+          de: Erdwärmesonden bohren
+          fr: Forer les sondes géothermiques
+          it: Perforare le sonde geotermiche
+        requires: [excavation-complete]
+        trades: [specialist-foundation]
+        produces: [boreholes-complete]
+        checklist:
+          - en: Boreholes drilled at the permitted positions and depths
+            de: Bohrungen an den bewilligten Lagen und Tiefen abgeteuft
+            fr: Forages réalisés aux emplacements et profondeurs autorisés
+            it: Perforazioni eseguite nelle posizioni e profondità autorizzate
+          - en: Probes inserted, grouted, and pressure tested
+            de: Sonden eingebaut, hinterfüllt und druckgeprüft
+            fr: Sondes mises en place, injectées et éprouvées en pression
+            it: Sonde inserite, iniettate e collaudate in pressione
+        hold_point:
+          en: Drilling log and probe pressure test handed over before the collector is connected
+          de: Bohrprotokoll und Sondendruckprobe vor dem Anschluss des Verteilers übergeben
+          fr: Journal de forage et essai de pression des sondes remis avant le raccordement du collecteur
+          it: Giornale di perforazione e prova di pressione delle sonde consegnati prima del collegamento del collettore
+        meets: [requirement/sia-384-6]
+      - <<: *place
+        requires: [plant-room-ready, boreholes-complete]
+        adds: [product/mup-heat-hp-ground]
+      - *connect-pipework
+      - *pressure-test
+      - *fill
+      - *wire
+      - <<: *commission
+        meets: [requirement/sia-384-1]
+
+  - id: method/mep-heat-pump-water
+    label:
+      en: Water-source heat pump
+      de: Wasser-Wasser-Wärmepumpe
+      fr: Pompe à chaleur eau-eau
+      it: Pompa di calore acqua-acqua
+    definition:
+      en: Water-to-water heat pump using groundwater or surface water through a supply and return well.
+      de: Wasser-Wasser-Wärmepumpe, die Grund- oder Oberflächenwasser über Förder- und Rückgabebrunnen nutzt.
+      fr: Pompe à chaleur eau-eau utilisant l'eau souterraine ou de surface via un puits de captage et de restitution.
+      it: Pompa di calore acqua-acqua che utilizza acqua di falda o superficiale tramite pozzo di prelievo e di restituzione.
+    product: product/mup-heat-hp-water
+    trade: hvac
+    result: element/mep-unitary-equipment
+    steps:
+      - id: wells
+        label:
+          en: Build wells
+          de: Brunnen erstellen
+          fr: Réaliser les puits
+          it: Realizzare i pozzi
+        requires: [excavation-complete]
+        trades: [specialist-foundation]
+        produces: [wells-complete]
+        checklist:
+          - en: Supply and return wells drilled and developed at the permitted positions
+            de: Förder- und Rückgabebrunnen an den bewilligten Lagen gebohrt und ausgebaut
+            fr: Puits de captage et de restitution forés et développés aux emplacements autorisés
+            it: Pozzi di prelievo e di restituzione perforati e sviluppati nelle posizioni autorizzate
+          - en: Pumping test carried out, yield and water quality recorded
+            de: Pumpversuch durchgeführt, Ergiebigkeit und Wasserqualität protokolliert
+            fr: Essai de pompage effectué, débit et qualité de l'eau consignés
+            it: Prova di pompaggio eseguita, portata e qualità dell'acqua registrate
+        hold_point:
+          en: Pumping test result accepted by the water authority
+          de: Ergebnis des Pumpversuchs durch die Gewässerschutzbehörde akzeptiert
+          fr: Résultat de l'essai de pompage accepté par l'autorité de protection des eaux
+          it: Risultato della prova di pompaggio accettato dall'autorità di protezione delle acque
+      - <<: *place
+        requires: [plant-room-ready, wells-complete]
+        adds: [product/mup-heat-hp-water]
+      - *connect-pipework
+      - *pressure-test
+      - *fill
+      - *wire
+      - <<: *commission
+        meets: [requirement/sia-384-1]
+
+  - id: method/mep-district-heat-substation
+    label:
+      en: District heat substation
+      de: Wärmeübergabestation
+      fr: Sous-station de chaleur à distance
+      it: Sottostazione di teleriscaldamento
+    definition:
+      en: Heat exchanger substation connected to the district heating network on the primary side and the building heating on the secondary side.
+      de: Übergabestation mit Wärmetauscher, primärseitig am Fernwärmenetz und sekundärseitig an der Gebäudeheizung angeschlossen.
+      fr: Sous-station à échangeur raccordée au réseau de chaleur à distance côté primaire et au chauffage du bâtiment côté secondaire.
+      it: Sottostazione con scambiatore collegata alla rete di teleriscaldamento sul lato primario e al riscaldamento dell'edificio sul lato secondario.
+    product: product/mup-heat-district-heat-substation
+    trade: hvac
+    result: element/mep-heat-exchanger
+    steps:
+      - <<: *place
+        adds: [product/mup-heat-district-heat-substation]
+      - <<: *connect-pipework
+        checklist:
+          - en: Secondary side connected with shut-off valves, strainer, and measuring points
+            de: Sekundärseite mit Absperrarmaturen, Schmutzfänger und Messstellen angeschlossen
+            fr: Côté secondaire raccordé avec vannes d'arrêt, filtre et points de mesure
+            it: Lato secondario collegato con valvole di intercettazione, filtro e punti di misura
+          - en: Primary side connected by the utility, heat meter installed
+            de: Primärseite durch den Versorger angeschlossen, Wärmezähler eingebaut
+            fr: Côté primaire raccordé par le fournisseur, compteur de chaleur installé
+            it: Lato primario collegato dal fornitore, contatore di calore installato
+        hold_point:
+          en: Primary connection and metering accepted by the utility
+          de: Primäranschluss und Messung durch den Versorger abgenommen
+          fr: Raccordement primaire et comptage réceptionnés par le fournisseur
+          it: Collegamento primario e misurazione collaudati dal fornitore
+      - *pressure-test
+      - *fill
+      - *wire
+      - <<: *commission
+        meets: [requirement/sia-384-1]
+
+  # --- Cooling ---
+
+  - id: method/mep-chiller
+    label:
+      en: Chiller
+      de: Kältemaschine
+      fr: Groupe frigorifique
+      it: Gruppo frigorifero
+    definition:
+      en: Chiller set in the plant room or on the roof and connected to the chilled water and recooling circuits.
+      de: Kältemaschine in der Technikzentrale oder auf dem Dach aufgestellt und an Kaltwasser- und Rückkühlkreis angeschlossen.
+      fr: Groupe frigorifique placé en centrale technique ou en toiture et raccordé aux circuits d'eau glacée et de refroidissement.
+      it: Gruppo frigorifero posizionato in centrale tecnica o sul tetto e collegato ai circuiti di acqua refrigerata e di raffreddamento.
+    product: product/mup-cool-chiller
+    trade: hvac
+    result: element/mep-chiller
+    steps:
+      - <<: *place
+        adds: [product/mup-cool-chiller]
+      - *connect-pipework
+      - *pressure-test
+      - *fill
+      - id: refrigerant-circuit
+        label:
+          en: Check refrigerant circuit
+          de: Kältekreis prüfen
+          fr: Contrôler le circuit frigorifique
+          it: Controllare il circuito frigorifero
+        requires: [system-filled]
+        trades: [refrigeration]
+        produces: [refrigerant-checked]
+        checklist:
+          - en: Refrigerant circuit leak tested, charge recorded in the logbook
+            de: Kältekreis auf Dichtheit geprüft, Füllmenge im Kälteanlagenbuch eingetragen
+            fr: Circuit frigorifique contrôlé pour étanchéité, charge inscrite dans le journal
+            it: Circuito frigorifero controllato a tenuta, carica registrata nel libretto
+      - <<: *wire
+        requires: [refrigerant-checked, power-supply-available]
+      - *commission
+
+  - id: method/mep-free-cooler
+    label:
+      en: Free cooler
+      de: Freecooler
+      fr: Free cooler
+      it: Free cooler
+    definition:
+      en: Dry cooler set on the roof and connected to the cooling circuit with a glycol mixture.
+      de: Rückkühler auf dem Dach aufgestellt und mit Glykolgemisch an den Kühlkreis angeschlossen.
+      fr: Aéroréfrigérant placé en toiture et raccordé au circuit de refroidissement avec mélange glycolé.
+      it: Refrigeratore a secco posizionato sul tetto e collegato al circuito di raffreddamento con miscela glicole.
+    product: product/mup-cool-free-cooler
+    trade: hvac
+    result: element/mep-cooling-tower
+    steps:
+      - <<: *place
+        requires: [roof-covering-complete]
+        adds: [product/mup-cool-free-cooler]
+        checklist:
+          - en: Support frame on the roof fixed without penetrating the waterproofing, or with sealed penetrations
+            de: Tragrahmen auf dem Dach ohne Durchdringung der Abdichtung oder mit abgedichteten Durchdringungen befestigt
+            fr: Cadre porteur en toiture fixé sans percer l'étanchéité, ou avec pénétrations étanchées
+            it: Telaio portante sul tetto fissato senza forare l'impermeabilizzazione, o con penetrazioni sigillate
+          - en: Unit set on vibration isolators, air flow unobstructed
+            de: Gerät auf Schwingungsdämpfern abgesetzt, Luftstrom ungehindert
+            fr: Appareil posé sur anti-vibratoires, flux d'air non obstrué
+            it: Apparecchio posato su antivibranti, flusso d'aria non ostruito
+      - *connect-pipework
+      - *pressure-test
+      - <<: *fill
+        checklist:
+          - en: Circuit filled with glycol mixture at the specified concentration and vented
+            de: Kreislauf mit Glykolgemisch in vorgegebener Konzentration gefüllt und entlüftet
+            fr: Circuit rempli de mélange glycolé à la concentration prescrite et purgé
+            it: Circuito riempito con miscela glicole alla concentrazione prescritta e sfiattato
+          - en: Outdoor pipes insulated and protected against UV and weather
+            de: Aussenleitungen gedämmt und gegen UV und Witterung geschützt
+            fr: Tuyauteries extérieures isolées et protégées contre UV et intempéries
+            it: Tubazioni esterne isolate e protette contro UV e intemperie
+      - *wire
+      - *commission
+
+  # --- Fresh water ---
+
+  - id: method/mep-pressure-booster
+    label:
+      en: Pressure booster
+      de: Druckerhöhungsanlage
+      fr: Surpresseur
+      it: Gruppo di aumento di pressione
+    definition:
+      en: Drinking water pressure booster set at the service entry and connected to the supply network.
+      de: Druckerhöhungsanlage für Trinkwasser beim Hausanschluss aufgestellt und ans Verteilnetz angeschlossen.
+      fr: Surpresseur d'eau potable placé au branchement et raccordé au réseau de distribution.
+      it: Gruppo di aumento di pressione per acqua potabile posizionato all'allaccio e collegato alla rete di distribuzione.
+    product: product/mup-fw-pressure-booster
+    trade: plumbing
+    result: element/mep-pump
+    steps:
+      - <<: *place
+        trades: []
+        adds: [product/mup-fw-pressure-booster]
+      - *connect-pipework
+      - *pressure-test
+      - <<: *fill
+        trades: []
+        checklist:
+          - en: Pipework flushed and disinfected
+            de: Leitungen gespült und desinfiziert
+            fr: Tuyauteries rincées et désinfectées
+            it: Tubazioni sciacquate e disinfettate
+        hold_point:
+          en: Drinking water sample passed before the system is put into service
+          de: Trinkwasserprobe vor der Inbetriebnahme bestanden
+          fr: Analyse d'eau potable réussie avant la mise en service
+          it: Campione di acqua potabile superato prima della messa in servizio
+      - *wire
+      - <<: *commission
+        trades: []
+        meets: [requirement/svgw-w3]
+
+  - id: method/mep-water-heater
+    label:
+      en: Water heater
+      de: Wassererwärmer
+      fr: Chauffe-eau
+      it: Scaldacqua
+    definition:
+      en: Domestic hot water heater with storage connected to cold water, hot water, circulation, and heat source.
+      de: Wassererwärmer mit Speicher, angeschlossen an Kaltwasser, Warmwasser, Zirkulation und Wärmeerzeuger.
+      fr: Chauffe-eau avec stockage raccordé à l'eau froide, l'eau chaude, la circulation et le générateur de chaleur.
+      it: Scaldacqua con accumulo collegato ad acqua fredda, acqua calda, circolazione e generatore di calore.
+    product: product/mup-fw-water-heater
+    trade: plumbing
+    result: element/mep-boiler
+    steps:
+      - <<: *place
+        adds: [product/mup-fw-water-heater]
+      - <<: *connect-pipework
+        checklist:
+          - en: Cold water with safety group, hot water, and circulation connected
+            de: Kaltwasser mit Sicherheitsgruppe, Warmwasser und Zirkulation angeschlossen
+            fr: Eau froide avec groupe de sécurité, eau chaude et circulation raccordées
+            it: Acqua fredda con gruppo di sicurezza, acqua calda e circolazione collegate
+          - en: Heating coil connected to the heat source
+            de: Heizregister an den Wärmeerzeuger angeschlossen
+            fr: Batterie de chauffe raccordée au générateur de chaleur
+            it: Serpentino di riscaldamento collegato al generatore di calore
+      - *pressure-test
+      - <<: *fill
+        checklist:
+          - en: Storage filled, pipework flushed, and all draw-off points vented
+            de: Speicher gefüllt, Leitungen gespült und alle Entnahmestellen entlüftet
+            fr: Stockage rempli, tuyauteries rincées et tous les points de puisage purgés
+            it: Accumulo riempito, tubazioni sciacquate e tutti i punti di prelievo sfiatati
+          - en: Hot water and circulation pipes insulated
+            de: Warmwasser- und Zirkulationsleitungen gedämmt
+            fr: Tuyauteries d'eau chaude et de circulation isolées
+            it: Tubazioni di acqua calda e di circolazione isolate
+      - *wire
+      - <<: *commission
+        checklist:
+          - en: Storage temperature and legionella heating set, circulation return temperature measured
+            de: Speichertemperatur und Legionellenschaltung eingestellt, Zirkulationsrücklauftemperatur gemessen
+            fr: Température de stockage et cycle anti-légionelles réglés, température de retour de circulation mesurée
+            it: Temperatura di accumulo e ciclo antilegionella impostati, temperatura di ritorno di circolazione misurata
+        meets: [requirement/sia-385-1, requirement/svgw-w3]
+
+  # --- Waste water ---
+
+  - id: method/mep-lifting-station
+    label:
+      en: Lifting station
+      de: Hebeanlage
+      fr: Poste de relevage
+      it: Stazione di sollevamento
+    definition:
+      en: Wastewater lifting station set below the backflow level, discharging over a backflow loop into the sewer.
+      de: Abwasserhebeanlage unterhalb der Rückstauebene, die über eine Rückstauschleife in die Kanalisation fördert.
+      fr: Poste de relevage des eaux usées situé sous le niveau de refoulement, refoulant via une boucle anti-retour vers l'égout.
+      it: Stazione di sollevamento acque reflue sotto il livello di riflusso, che scarica tramite anello antireflusso nella fognatura.
+    product: product/mup-ww-lifting-station
+    trade: plumbing
+    result: element/mep-pump
+    steps:
+      - <<: *place
+        trades: []
+        adds: [product/mup-ww-lifting-station]
+        checklist:
+          - en: Collecting tank set in the pit and anchored against buoyancy
+            de: Sammelbehälter in der Grube abgesetzt und gegen Auftrieb verankert
+            fr: Réservoir collecteur posé dans la fosse et ancré contre la poussée
+            it: Serbatoio di raccolta posato nella fossa e ancorato contro la spinta di galleggiamento
+      - <<: *connect-pipework
+        checklist:
+          - en: Pressure pipe led over a backflow loop above the backflow level
+            de: Druckleitung über eine Rückstauschleife oberhalb der Rückstauebene geführt
+            fr: Conduite de refoulement menée via une boucle anti-retour au-dessus du niveau de refoulement
+            it: Tubazione in pressione condotta tramite anello antireflusso sopra il livello di riflusso
+          - en: Tank vent led through the roof
+            de: Behälterentlüftung über Dach geführt
+            fr: Ventilation du réservoir menée hors toiture
+            it: Sfiato del serbatoio portato fuori tetto
+      - <<: *pressure-test
+        label:
+          en: Leak test
+          de: Dichtheitsprüfung
+          fr: Essai d'étanchéité
+          it: Prova di tenuta
+        checklist:
+          - en: Tank and pipework tested for leaks with water
+            de: Behälter und Leitungen mit Wasser auf Dichtheit geprüft
+            fr: Réservoir et tuyauteries éprouvés à l'eau pour étanchéité
+            it: Serbatoio e tubazioni collaudati ad acqua per la tenuta
+        hold_point:
+          en: Leak test recorded before the pit is closed
+          de: Dichtheitsprüfung vor dem Schliessen der Grube protokolliert
+          fr: Essai d'étanchéité consigné avant la fermeture de la fosse
+          it: Prova di tenuta registrata prima della chiusura della fossa
+      - <<: *wire
+        requires: [pipework-tested, power-supply-available]
+      - <<: *commission
+        trades: []
+        checklist:
+          - en: Switching levels and high-level alarm tested
+            de: Schaltniveaus und Hochwasseralarm geprüft
+            fr: Niveaux de commutation et alarme de niveau haut contrôlés
+            it: Livelli di commutazione e allarme di livello alto controllati
+        meets: [requirement/sn-592000]
+
+  - id: method/mep-grease-separator
+    label:
+      en: Grease separator
+      de: Fettabscheider
+      fr: Séparateur à graisses
+      it: Separatore di grassi
+    definition:
+      en: Grease separator set in the ground or in the basement and connected between kitchen drainage and sewer.
+      de: Fettabscheider im Erdreich oder im Untergeschoss eingebaut und zwischen Küchenentwässerung und Kanalisation geschaltet.
+      fr: Séparateur à graisses placé en terre ou en sous-sol et intercalé entre l'évacuation de cuisine et l'égout.
+      it: Separatore di grassi posizionato nel terreno o nel piano interrato e intercalato tra lo scarico cucina e la fognatura.
+    product: product/mup-ww-grease-separator
+    trade: plumbing
+    result: element/mep-tank
+    steps:
+      - <<: *place
+        requires: [excavation-complete]
+        adds: [product/mup-ww-grease-separator]
+        checklist:
+          - en: Separator set level on the specified bedding, access cover at finished level
+            de: Abscheider auf vorgegebenem Auflager waagrecht versetzt, Schachtabdeckung auf Fertigniveau
+            fr: Séparateur posé de niveau sur l'assise prescrite, couvercle au niveau fini
+            it: Separatore posato a livello sul letto prescritto, chiusino a livello finito
+        tolerances: [levelness]
+      - <<: *connect-pipework
+        checklist:
+          - en: Inlet, outlet, vent, and sampling chamber connected
+            de: Zulauf, Ablauf, Entlüftung und Probenahmeschacht angeschlossen
+            fr: Arrivée, départ, ventilation et regard de prélèvement raccordés
+            it: Ingresso, uscita, sfiato e pozzetto di campionamento collegati
+      - <<: *pressure-test
+        label:
+          en: Leak test
+          de: Dichtheitsprüfung
+          fr: Essai d'étanchéité
+          it: Prova di tenuta
+        checklist:
+          - en: Separator and pipes filled with water and tested for leaks
+            de: Abscheider und Leitungen mit Wasser gefüllt und auf Dichtheit geprüft
+            fr: Séparateur et tuyaux remplis d'eau et contrôlés pour étanchéité
+            it: Separatore e tubi riempiti d'acqua e controllati a tenuta
+        hold_point:
+          en: Leak test accepted before backfilling
+          de: Dichtheitsprüfung vor dem Hinterfüllen abgenommen
+          fr: Essai d'étanchéité réceptionné avant le remblai
+          it: Prova di tenuta collaudata prima del rinterro
+        meets: [requirement/sn-592000]
+      - id: commissioning
+        label:
+          en: Commissioning
+          de: Inbetriebnahme
+          fr: Mise en service
+          it: Messa in servizio
+        requires: [pipework-tested]
+        produces: [separator-commissioned]
+        checklist:
+          - en: Separator filled with clean water, emptying contract in place
+            de: Abscheider mit Frischwasser gefüllt, Entsorgungsvertrag vorhanden
+            fr: Séparateur rempli d'eau claire, contrat d'évacuation en place
+            it: Separatore riempito con acqua fresca, contratto di svuotamento in essere
+
+  # --- Special media ---
+
+  - id: method/mep-compressor
+    label:
+      en: Compressed air compressor
+      de: Druckluftkompressor
+      fr: Compresseur d'air comprimé
+      it: Compressore aria compressa
+    definition:
+      en: Compressor with receiver and air treatment set in the plant room and connected to the compressed air network.
+      de: Kompressor mit Druckbehälter und Aufbereitung in der Technikzentrale aufgestellt und ans Druckluftnetz angeschlossen.
+      fr: Compresseur avec réservoir et traitement d'air placé en centrale technique et raccordé au réseau d'air comprimé.
+      it: Compressore con serbatoio e trattamento aria posizionato in centrale tecnica e collegato alla rete di aria compressa.
+    product: product/mup-sm-compressor
+    trade: plumbing
+    result: element/mep-compressor
+    steps:
+      - <<: *place
+        adds: [product/mup-sm-compressor]
+      - <<: *connect-pipework
+        checklist:
+          - en: Receiver, dryer, filters, and condensate treatment connected
+            de: Druckbehälter, Trockner, Filter und Kondensataufbereitung angeschlossen
+            fr: Réservoir, sécheur, filtres et traitement des condensats raccordés
+            it: Serbatoio, essiccatore, filtri e trattamento condensa collegati
+      - *pressure-test
+      - <<: *wire
+        requires: [pipework-tested, power-supply-available]
+      - <<: *commission
+        checklist:
+          - en: Safety valve and pressure switch settings tested
+            de: Sicherheitsventil und Druckschalter geprüft
+            fr: Soupape de sécurité et pressostat contrôlés
+            it: Valvola di sicurezza e pressostato controllati
+
+  - id: method/mep-gas-regulator
+    label:
+      en: Gas pressure regulator
+      de: Gasdruckregler
+      fr: Détendeur de gaz
+      it: Riduttore di pressione gas
+    definition:
+      en: Gas pressure regulator mounted at the gas service entry with main shut-off valve and meter.
+      de: Gasdruckregler beim Gashausanschluss mit Hauptabsperrarmatur und Zähler montiert.
+      fr: Détendeur de gaz monté au branchement gaz avec vanne d'arrêt principale et compteur.
+      it: Riduttore di pressione gas montato all'allaccio gas con valvola di intercettazione principale e contatore.
+    product: product/mup-sm-gas-regulator
+    trade: plumbing
+    result: element/mep-gas-regulator
+    steps:
+      - <<: *place
+        label:
+          en: Mount regulator
+          de: Regler montieren
+          fr: Monter le détendeur
+          it: Montare il riduttore
+        trades: []
+        adds: [product/mup-sm-gas-regulator]
+        checklist:
+          - en: Regulator mounted after the main shut-off valve, accessible and ventilated
+            de: Regler nach der Hauptabsperrarmatur montiert, zugänglich und belüftet
+            fr: Détendeur monté après la vanne d'arrêt principale, accessible et ventilé
+            it: Riduttore montato dopo la valvola di intercettazione principale, accessibile e ventilato
+      - *connect-pipework
+      - <<: *pressure-test
+        label:
+          en: Gas tightness test
+          de: Gasdichtheitsprüfung
+          fr: Essai d'étanchéité gaz
+          it: Prova di tenuta gas
+        checklist:
+          - en: Load test and tightness test of the gas line carried out
+            de: Belastungs- und Dichtheitsprüfung der Gasleitung durchgeführt
+            fr: Essai de charge et d'étanchéité de la conduite de gaz effectués
+            it: Prova di carico e di tenuta della linea gas eseguite
+        hold_point:
+          en: Tightness test recorded and gas supply released by the utility
+          de: Dichtheitsprüfung protokolliert und Gaszufuhr durch den Versorger freigegeben
+          fr: Essai d'étanchéité consigné et alimentation gaz libérée par le fournisseur
+          it: Prova di tenuta registrata e fornitura gas rilasciata dal fornitore
+        meets: [requirement/svgw-g1]
+      - id: commissioning
+        label:
+          en: Commissioning
+          de: Inbetriebnahme
+          fr: Mise en service
+          it: Messa in servizio
+        requires: [pipework-tested]
+        produces: [regulator-commissioned]
+        checklist:
+          - en: Line purged, outlet pressure set, and safety shut-off tested
+            de: Leitung gespült, Ausgangsdruck eingestellt und Sicherheitsabsperrventil geprüft
+            fr: Conduite purgée, pression de sortie réglée et vanne de sécurité contrôlée
+            it: Linea spurgata, pressione di uscita impostata e valvola di sicurezza controllata
+
+  - id: method/mep-fire-pump
+    label:
+      en: Fire pump
+      de: Löschwasserpumpe
+      fr: Pompe incendie
+      it: Pompa antincendio
+    definition:
+      en: Fire pump set for a sprinkler or hose reel system, with its own protected power supply and test line.
+      de: Löschwasserpumpe für Sprinkler- oder Wandhydrantenanlage mit eigener gesicherter Stromversorgung und Prüfleitung.
+      fr: Pompe incendie pour installation sprinkler ou hydrants muraux, avec alimentation électrique protégée propre et ligne d'essai.
+      it: Pompa antincendio per impianto sprinkler o idranti a muro, con propria alimentazione elettrica protetta e linea di prova.
+    product: product/mup-sm-fire-pump
+    trade: sprinkler
+    result: element/mep-pump
+    steps:
+      - <<: *place
+        adds: [product/mup-sm-fire-pump]
+      - <<: *connect-pipework
+        checklist:
+          - en: Suction, delivery, and test line with flow meter connected
+            de: Saug-, Druck- und Prüfleitung mit Durchflussmesser angeschlossen
+            fr: Aspiration, refoulement et ligne d'essai avec débitmètre raccordés
+            it: Aspirazione, mandata e linea di prova con flussimetro collegati
+      - *pressure-test
+      - <<: *wire
+        requires: [pipework-tested, power-supply-available]
+        trades: [electrical]
+        checklist:
+          - en: Supply from a separate circuit ahead of the main switch, cables with functional integrity
+            de: Speisung über separaten Stromkreis vor dem Hauptschalter, Kabel mit Funktionserhalt
+            fr: Alimentation depuis un circuit séparé en amont de l'interrupteur principal, câbles à tenue fonctionnelle
+            it: Alimentazione da un circuito separato a monte dell'interruttore principale, cavi con integrità funzionale
+          - en: Pump running and fault signals transmitted to the sprinkler control
+            de: Betriebs- und Störmeldungen an die Sprinklerzentrale übertragen
+            fr: Signaux de marche et de défaut transmis à la centrale sprinkler
+            it: Segnali di funzionamento e di guasto trasmessi alla centrale sprinkler
+      - <<: *commission
+        trades: []
+        checklist:
+          - en: Automatic start on pressure drop tested, pump curve measured on the test line
+            de: Automatischer Start bei Druckabfall geprüft, Pumpenkennlinie über die Prüfleitung gemessen
+            fr: Démarrage automatique en cas de chute de pression contrôlé, courbe de pompe mesurée sur la ligne d'essai
+            it: Avviamento automatico in caso di calo di pressione controllato, curva della pompa misurata sulla linea di prova
+        hold_point:
+          en: Acceptance by the fire authority before handover
+          de: Abnahme durch die Brandschutzbehörde vor der Übergabe
+          fr: Réception par l'autorité de protection incendie avant la remise
+          it: Collaudo da parte dell'autorità antincendio prima della consegna
+        meets: [requirement/vkf-19-15]

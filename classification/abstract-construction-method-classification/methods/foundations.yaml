@@ -1,0 +1,818 @@
+# Construction methods for foundation products (FDP-*).
+# Drainage, ground injection, and soil replacement have no reference element yet: result is empty.
+
+templates:
+  blinding: &blinding
+    id: blinding
+    label:
+      en: Blinding
+      de: Magerbeton
+      fr: Béton de propreté
+      it: Magrone
+    requires: [excavation-complete]
+    trades: [surveying]
+    produces: [blinding-cast]
+    checklist:
+      - en: Formation inspected and blinding cast to level
+        de: Aushubsohle abgenommen, Magerbeton auf Höhe eingebracht
+        fr: Fond de fouille réceptionné, béton de propreté coulé de niveau
+        it: Fondo scavo collaudato, magrone gettato a livello
+      - en: Foundation outline marked on the blinding
+        de: Fundamentumriss auf dem Magerbeton angezeichnet
+        fr: Contour de fondation tracé sur le béton de propreté
+        it: Contorno fondazione tracciato sul magrone
+    tolerances: [levelness, alignment]
+
+  reinforcement: &reinforcement
+    id: reinforcement
+    label:
+      en: Reinforcement
+      de: Bewehrung
+      fr: Armature
+      it: Armatura
+    trades: [reinforcement]
+    produces: [reinforcement-placed]
+    checklist:
+      - en: Bars placed as in the reinforcement drawings, spacers for the specified cover
+        de: Bewehrung gemäss Bewehrungsplan verlegt, Abstandhalter für die geforderte Überdeckung
+        fr: Armatures posées selon plan d'armature, cales pour l'enrobage prescrit
+        it: Armature posate secondo piano d'armatura, distanziatori per il copriferro richiesto
+      - en: Starter bars for walls and columns positioned
+        de: Anschlusseisen für Wände und Stützen ausgerichtet
+        fr: Fers d'attente pour murs et poteaux positionnés
+        it: Ferri di ripresa per pareti e pilastri allineati
+    tolerances: [concrete-cover]
+    hold_point:
+      en: Reinforcement inspected before the pour
+      de: Bewehrung vor dem Betonieren abgenommen
+      fr: Armature réceptionnée avant le bétonnage
+      it: Armatura collaudata prima del getto
+
+  pour: &pour
+    id: pour
+    label:
+      en: Pour and cure
+      de: Betonieren und Nachbehandeln
+      fr: Bétonnage et cure
+      it: Getto e maturazione
+    produces: [concrete-cast]
+    checklist:
+      - en: Concrete type and exposure class match the delivery note
+        de: Betonsorte und Expositionsklasse gemäss Lieferschein
+        fr: Type de béton et classe d'exposition conformes au bon de livraison
+        it: Tipo di calcestruzzo e classe di esposizione conformi al documento di consegna
+      - en: Concrete compacted, curing applied, test specimens taken
+        de: Beton verdichtet, nachbehandelt, Prüfkörper entnommen
+        fr: Béton compacté, cure appliquée, éprouvettes prélevées
+        it: Calcestruzzo compattato, maturazione applicata, provini prelevati
+    tolerances: [levelness]
+    meets: [requirement/sia-262]
+
+  piling-platform: &piling-platform
+    id: platform
+    label:
+      en: Piling platform and setting out
+      de: Arbeitsebene und Absteckung
+      fr: Plateforme de travail et implantation
+      it: Piano di lavoro e tracciamento
+    requires: [excavation-complete]
+    trades: [surveying, earthworks]
+    produces: [pile-positions-marked]
+    checklist:
+      - en: Working platform able to carry the rig
+        de: Arbeitsebene für das Bohrgerät tragfähig
+        fr: Plateforme de travail apte à porter l'engin
+        it: Piano di lavoro idoneo a sostenere la macchina
+      - en: Pile positions set out from the model
+        de: Pfahlpositionen gemäss Modell abgesteckt
+        fr: Positions des pieux implantées selon le modèle
+        it: Posizioni dei pali tracciate secondo il modello
+    tolerances: [alignment]
+
+  pile-test: &pile-test
+    id: testing
+    label:
+      en: Testing and cut-off
+      de: Prüfung und Pfahlkopf
+      fr: Essais et tête de pieu
+      it: Prove e testa del palo
+    trades: [surveying]
+    produces: [piles-complete]
+    checklist:
+      - en: Integrity or load tests carried out as specified
+        de: Integritäts- bzw. Belastungsprüfungen gemäss Vorgabe durchgeführt
+        fr: Essais d'intégrité ou de charge réalisés selon prescription
+        it: Prove di integrità o di carico eseguite secondo specifica
+      - en: Pile heads cut to level, reinforcement exposed for the cap
+        de: Pfahlköpfe auf Höhe abgespitzt, Anschlussbewehrung freigelegt
+        fr: Têtes de pieux arasées de niveau, armature d'attente dégagée
+        it: Teste dei pali spuntate a livello, armatura di ripresa scoperta
+    tolerances: [levelness, alignment]
+    hold_point:
+      en: Test results and as-built positions accepted by the geotechnical engineer
+      de: Prüfergebnisse und Lage der Pfähle durch den Geotechniker freigegeben
+      fr: Résultats d'essais et positions as-built acceptés par le géotechnicien
+      it: Risultati delle prove e posizioni as-built accettati dal geotecnico
+    meets: [requirement/sia-267]
+
+methods:
+  - id: method/pad-footing
+    label:
+      en: Pad footing
+      de: Einzelfundament
+      fr: Semelle isolée
+      it: Plinto isolato
+    definition:
+      en: Isolated reinforced concrete footing under a column, cast in an excavated pit.
+      de: Bewehrtes Einzelfundament unter einer Stütze, in einer Fundamentgrube betoniert.
+      fr: Semelle isolée en béton armé sous un poteau, coulée dans une fouille.
+      it: Plinto isolato in calcestruzzo armato sotto un pilastro, gettato in una fossa.
+    product: product/fdp-pad
+    trade: concrete
+    result: element/architecture-footing
+    steps:
+      - *blinding
+      - <<: *reinforcement
+        requires: [blinding-cast]
+      - <<: *pour
+        requires: [reinforcement-placed]
+        adds: [product/fdp-pad]
+
+  - id: method/strip-footing
+    label:
+      en: Strip footing
+      de: Streifenfundament
+      fr: Semelle filante
+      it: Fondazione continua
+    definition:
+      en: Continuous reinforced concrete footing under a wall, cast in a trench or formwork.
+      de: Durchlaufendes bewehrtes Fundament unter einer Wand, im Graben oder in Schalung betoniert.
+      fr: Semelle continue en béton armé sous un mur, coulée en tranchée ou en coffrage.
+      it: Fondazione continua in calcestruzzo armato sotto una parete, gettata in scavo o in cassero.
+    product: product/fdp-strip
+    trade: concrete
+    result: element/architecture-footing
+    steps:
+      - *blinding
+      - id: formwork
+        label:
+          en: Side formwork
+          de: Seitenschalung
+          fr: Coffrage latéral
+          it: Cassero laterale
+        requires: [blinding-cast]
+        trades: [formwork]
+        produces: [formwork-set]
+        tolerances: [alignment, dimension]
+      - <<: *reinforcement
+        requires: [formwork-set]
+      - <<: *pour
+        requires: [reinforcement-placed]
+        adds: [product/fdp-strip]
+
+  - id: method/raft-foundation
+    label:
+      en: Raft foundation
+      de: Fundamentplatte
+      fr: Radier
+      it: Platea di fondazione
+    definition:
+      en: Reinforced concrete base slab spreading the building load over the whole footprint, on blinding and insulation where specified.
+      de: Bewehrte Bodenplatte, die die Gebäudelast über die ganze Grundfläche verteilt, auf Magerbeton und Dämmung wo vorgegeben.
+      fr: Dalle de fondation en béton armé répartissant la charge sur toute l'emprise, sur béton de propreté et isolation selon prescription.
+      it: Platea in calcestruzzo armato che ripartisce il carico su tutta l'impronta, su magrone e isolamento dove prescritto.
+    product: product/fdp-raft
+    trade: concrete
+    result: element/architecture-slab-base
+    steps:
+      - *blinding
+      - id: insulation
+        label:
+          en: Under-slab insulation
+          de: Dämmung unter Platte
+          fr: Isolation sous dalle
+          it: Isolamento sotto la platea
+        requires: [blinding-cast]
+        trades: [insulation]
+        produces: [insulation-laid]
+        checklist:
+          - en: Load-bearing insulation boards laid tight, joints offset
+            de: Druckfeste Dämmplatten dicht gestossen, Fugen versetzt
+            fr: Panneaux d'isolation porteurs jointifs, joints décalés
+            it: Pannelli isolanti portanti posati a contatto, giunti sfalsati
+      - id: edge-formwork
+        label:
+          en: Edge formwork and embeds
+          de: Randschalung und Einlagen
+          fr: Coffrage de rive et inserts
+          it: Cassero di bordo e inserti
+        requires: [insulation-laid]
+        trades: [formwork, plumbing, electrical]
+        produces: [edges-formed]
+        checklist:
+          - en: Drainage pipes, earthing, and sleeves placed as in the model
+            de: Grundleitungen, Erdung und Hülsen gemäss Modell verlegt
+            fr: Canalisations de fond, mise à la terre et fourreaux posés selon le modèle
+            it: Condotti di fondazione, messa a terra e manicotti posati secondo il modello
+        tolerances: [alignment, opening-position]
+      - <<: *reinforcement
+        requires: [edges-formed]
+      - <<: *pour
+        requires: [reinforcement-placed]
+        adds: [product/fdp-raft]
+        tolerances: [levelness, flatness]
+
+  - id: method/watertight-concrete
+    label:
+      en: Watertight concrete basement
+      de: Weisse Wanne
+      fr: Cuvelage blanc
+      it: Vasca bianca
+    definition:
+      en: Basement slab and walls of watertight concrete with sealed construction joints, keeping out ground water without a membrane.
+      de: Untergeschoss-Platte und -Wände aus wasserundurchlässigem Beton mit abgedichteten Arbeitsfugen, ohne Abdichtungsbahn.
+      fr: Dalle et murs de sous-sol en béton étanche avec joints de construction étanchés, sans membrane.
+      it: Soletta e pareti di cantina in calcestruzzo impermeabile con giunti di ripresa sigillati, senza membrana.
+    product: product/fdp-waterproof-concrete
+    trade: concrete
+    result:
+      - element/architecture-slab-base
+      - element/architecture-wall-exterior
+    steps:
+      - *blinding
+      - id: joint-plan
+        label:
+          en: Joint sealing
+          de: Fugenabdichtung
+          fr: Étanchéité des joints
+          it: Sigillatura dei giunti
+        requires: [blinding-cast]
+        trades: [waterproofing]
+        produces: [joint-seals-placed]
+        checklist:
+          - en: Water bars or injection hoses at every construction joint as in the joint plan
+            de: Fugenbänder bzw. Injektionsschläuche an jeder Arbeitsfuge gemäss Fugenplan
+            fr: Bandes d'étanchéité ou tuyaux d'injection à chaque joint de construction selon le plan des joints
+            it: Nastri di tenuta o tubi di iniezione a ogni giunto di ripresa secondo il piano giunti
+      - <<: *reinforcement
+        requires: [joint-seals-placed]
+        checklist:
+          - en: Crack-control reinforcement as designed
+            de: Rissbewehrung gemäss Bemessung
+            fr: Armature anti-fissuration selon calcul
+            it: Armatura antirritiro secondo calcolo
+      - <<: *pour
+        requires: [reinforcement-placed]
+        adds: [product/fdp-waterproof-concrete]
+        checklist:
+          - en: Concrete with the specified water resistance, cured to limit cracking
+            de: Beton mit geforderter Wasserdichtigkeit, rissarm nachbehandelt
+            fr: Béton à l'étanchéité prescrite, cure limitant la fissuration
+            it: Calcestruzzo con impermeabilità prescritta, maturato per limitare le fessure
+        meets: [requirement/sia-272, requirement/sia-262]
+      - id: leak-check
+        label:
+          en: Leak check
+          de: Dichtheitskontrolle
+          fr: Contrôle d'étanchéité
+          it: Controllo di tenuta
+        requires: [concrete-cast]
+        produces: [basement-watertight]
+        checklist:
+          - en: Wet spots and cracks recorded and injected
+            de: Feuchtstellen und Risse protokolliert und verpresst
+            fr: Zones humides et fissures consignées et injectées
+            it: Zone umide e fessure registrate e iniettate
+        hold_point:
+          en: Basement accepted as watertight before backfill
+          de: Wanne vor dem Hinterfüllen als dicht abgenommen
+          fr: Cuvelage réceptionné étanche avant remblayage
+          it: Vasca collaudata come stagna prima del rinterro
+
+  - id: method/membrane-tanking
+    label:
+      en: Membrane tanking
+      de: Schwarze Wanne
+      fr: Cuvelage noir
+      it: Vasca nera
+    definition:
+      en: Continuous waterproofing membrane wrapped around the basement slab and walls, protected before backfill.
+      de: Durchgehende Abdichtungsbahn um Untergeschoss-Platte und -Wände, vor dem Hinterfüllen geschützt.
+      fr: Membrane d'étanchéité continue autour de la dalle et des murs de sous-sol, protégée avant remblayage.
+      it: Membrana impermeabile continua intorno a soletta e pareti di cantina, protetta prima del rinterro.
+    product: product/fdp-waterproof-membrane
+    trade: waterproofing
+    result:
+      - element/architecture-slab-base
+      - element/architecture-wall-exterior
+    steps:
+      - *blinding
+      - id: base-membrane
+        label:
+          en: Base membrane
+          de: Sohlenabdichtung
+          fr: Étanchéité de radier
+          it: Impermeabilizzazione del fondo
+        requires: [blinding-cast]
+        adds: [product/fdp-waterproof-membrane]
+        produces: [base-sealed]
+        checklist:
+          - en: Membrane laid with specified laps, upstands left for the wall
+            de: Bahn mit vorgegebenen Überlappungen verlegt, Anschlüsse für die Wand vorbereitet
+            fr: Membrane posée avec recouvrements prescrits, relevés préparés pour le mur
+            it: Membrana posata con sormonti prescritti, risvolti preparati per la parete
+          - en: Protection screed over the membrane
+            de: Schutzbeton über der Abdichtung
+            fr: Chape de protection sur la membrane
+            it: Massetto di protezione sulla membrana
+        hold_point:
+          en: Base membrane inspected before the slab is built
+          de: Sohlenabdichtung vor dem Bau der Platte abgenommen
+          fr: Étanchéité de radier réceptionnée avant la construction de la dalle
+          it: Impermeabilizzazione del fondo collaudata prima della costruzione della soletta
+        meets: [requirement/sia-272]
+      - id: wall-membrane
+        label:
+          en: Wall membrane
+          de: Wandabdichtung
+          fr: Étanchéité murale
+          it: Impermeabilizzazione a parete
+        requires: [base-sealed]
+        produces: [walls-sealed]
+        checklist:
+          - en: Membrane bonded to the wall and joined to the base upstands
+            de: Bahn auf die Wand geklebt und an die Sohlenanschlüsse angeschlossen
+            fr: Membrane collée au mur et raccordée aux relevés de radier
+            it: Membrana incollata alla parete e collegata ai risvolti del fondo
+          - en: Penetrations sealed with flanges
+            de: Durchdringungen mit Flanschen abgedichtet
+            fr: Pénétrations étanchées avec brides
+            it: Attraversamenti sigillati con flange
+      - id: protection
+        label:
+          en: Protection layer
+          de: Schutzschicht
+          fr: Couche de protection
+          it: Strato di protezione
+        requires: [walls-sealed]
+        produces: [membrane-protected]
+        checklist:
+          - en: Protection or drainage boards placed before backfill
+            de: Schutz- bzw. Drainageplatten vor dem Hinterfüllen versetzt
+            fr: Panneaux de protection ou de drainage posés avant remblayage
+            it: Pannelli di protezione o drenaggio posati prima del rinterro
+
+  - id: method/insitu-basement-wall
+    label:
+      en: In-situ basement wall
+      de: Ortbeton-Untergeschosswand
+      fr: Mur de sous-sol en béton coulé en place
+      it: Parete di cantina in calcestruzzo gettato in opera
+    definition:
+      en: Reinforced concrete wall against the ground, cast in two-sided formwork on the base slab.
+      de: Erdberührte Stahlbetonwand, in zweiseitiger Schalung auf der Bodenplatte betoniert.
+      fr: Mur en béton armé en contact avec le sol, coulé en coffrage bilatéral sur la dalle de base.
+      it: Parete in calcestruzzo armato a contatto col terreno, gettata in cassero bilaterale sulla soletta di base.
+    product: product/fdp-retaining-insitu
+    trade: concrete
+    result:
+      - element/structural-wall
+      - element/architecture-wall-exterior
+    steps:
+      - id: setting-out
+        label:
+          en: Setting out
+          de: Einmessen
+          fr: Implantation
+          it: Tracciamento
+        requires: [support-ready]
+        trades: [surveying]
+        produces: [layout-marked]
+        tolerances: [alignment]
+      - <<: *reinforcement
+        requires: [layout-marked]
+      - id: formwork
+        label:
+          en: Formwork
+          de: Schalung
+          fr: Coffrage
+          it: Cassero
+        requires: [reinforcement-placed]
+        trades: [formwork]
+        produces: [formwork-closed]
+        checklist:
+          - en: Sleeves for pipes entering the building placed and sealed
+            de: Hauseinführungen gesetzt und abgedichtet
+            fr: Fourreaux d'entrée de bâtiment posés et étanchés
+            it: Manicotti di ingresso edificio posati e sigillati
+        tolerances: [verticality, opening-position]
+      - <<: *pour
+        requires: [formwork-closed]
+        adds: [product/fdp-retaining-insitu]
+        tolerances: [verticality, flatness]
+
+  - id: method/precast-basement-wall
+    label:
+      en: Precast basement wall
+      de: Betonelement-Untergeschosswand
+      fr: Mur de sous-sol en éléments préfabriqués
+      it: Parete di cantina in elementi prefabbricati
+    definition:
+      en: Basement wall of precast or double-wall elements set on the base slab and filled or connected on site.
+      de: Untergeschosswand aus Fertig- oder Doppelwandelementen, auf der Bodenplatte versetzt und vor Ort verfüllt bzw. verbunden.
+      fr: Mur de sous-sol en éléments préfabriqués ou double paroi, posés sur la dalle de base et remplis ou assemblés sur site.
+      it: Parete di cantina in elementi prefabbricati o a doppia parete, posati sulla soletta di base e riempiti o collegati in cantiere.
+    product: product/fdp-retaining-precast
+    trade: precast-erection
+    result:
+      - element/structural-wall
+      - element/architecture-wall-exterior
+    steps:
+      - id: setting-out
+        label:
+          en: Setting out
+          de: Einmessen
+          fr: Implantation
+          it: Tracciamento
+        requires: [support-ready]
+        trades: [surveying]
+        produces: [layout-marked]
+        tolerances: [alignment, levelness]
+      - id: erect
+        label:
+          en: Set elements
+          de: Elemente versetzen
+          fr: Pose des éléments
+          it: Posa degli elementi
+        requires: [layout-marked]
+        adds: [product/fdp-retaining-precast]
+        produces: [elements-set]
+        checklist:
+          - en: Elements set on shims, braced, joints aligned
+            de: Elemente auf Futterplatten versetzt, abgestützt, Fugen ausgerichtet
+            fr: Éléments posés sur cales, étayés, joints alignés
+            it: Elementi posati su spessori, puntellati, giunti allineati
+        tolerances: [verticality, joint-width]
+      - id: fill
+        label:
+          en: Core fill and joints
+          de: Kernbeton und Fugen
+          fr: Béton de noyau et joints
+          it: Calcestruzzo del nucleo e giunti
+        requires: [elements-set]
+        trades: [concrete, waterproofing]
+        produces: [wall-complete]
+        checklist:
+          - en: Core concrete placed in lifts, joint seals installed
+            de: Kernbeton lagenweise eingebracht, Fugenabdichtung eingebaut
+            fr: Béton de noyau mis en place par couches, étanchéité des joints installée
+            it: Calcestruzzo del nucleo gettato a strati, sigillatura giunti installata
+        meets: [requirement/sia-262, requirement/sia-272]
+
+  - id: method/permanent-shoring-wall
+    label:
+      en: Permanent excavation support wall
+      de: Dauerhafter Baugrubenabschluss
+      fr: Paroi de soutènement permanente
+      it: Parete di sostegno permanente dello scavo
+    definition:
+      en: Bored pile, sheet pile, or anchored wall that supports the excavation and stays part of the building.
+      de: Bohrpfahl-, Spund- oder verankerte Wand, die die Baugrube sichert und Teil des Bauwerks bleibt.
+      fr: Paroi en pieux forés, palplanches ou ancrée qui soutient la fouille et reste partie de l'ouvrage.
+      it: Parete a pali trivellati, palancole o ancorata che sostiene lo scavo e resta parte dell'edificio.
+    product: product/fdp-retaining-shoring
+    trade: specialist-foundation
+    result: element/structural-wall
+    steps:
+      - id: guide
+        label:
+          en: Guide wall and setting out
+          de: Leitwand und Absteckung
+          fr: Murets-guides et implantation
+          it: Muri guida e tracciamento
+        requires: [support-ready]
+        trades: [surveying]
+        produces: [guide-ready]
+        tolerances: [alignment]
+      - id: wall-elements
+        label:
+          en: Install wall elements
+          de: Wandelemente herstellen
+          fr: Exécution des éléments de paroi
+          it: Realizzazione degli elementi di parete
+        requires: [guide-ready]
+        adds: [product/fdp-retaining-shoring]
+        produces: [wall-installed]
+        checklist:
+          - en: Piles or sheets installed to depth and in sequence
+            de: Pfähle bzw. Spundbohlen in Tiefe und Reihenfolge hergestellt
+            fr: Pieux ou palplanches exécutés à la profondeur et dans l'ordre prescrits
+            it: Pali o palancole eseguiti a profondità e in sequenza prescritte
+        tolerances: [verticality]
+      - id: excavate-anchor
+        label:
+          en: Excavate and anchor
+          de: Aushub und Verankerung
+          fr: Fouille et ancrage
+          it: Scavo e ancoraggio
+        requires: [wall-installed]
+        trades: [earthworks]
+        produces: [excavation-supported]
+        checklist:
+          - en: Excavation in stages, anchors or struts installed at each level
+            de: Aushub in Etappen, Anker bzw. Steifen je Lage eingebaut
+            fr: Fouille par étapes, ancrages ou butons installés à chaque niveau
+            it: Scavo a tappe, ancoraggi o puntoni installati a ogni livello
+          - en: Wall deformation monitored
+            de: Wandverformung überwacht
+            fr: Déformation de la paroi surveillée
+            it: Deformazione della parete monitorata
+        hold_point:
+          en: Anchor acceptance tests passed before the next excavation stage
+          de: Ankerabnahmeprüfungen vor der nächsten Aushubetappe bestanden
+          fr: Essais de réception des ancrages réussis avant l'étape de fouille suivante
+          it: Prove di accettazione degli ancoraggi superate prima della fase di scavo successiva
+        meets: [requirement/sia-267]
+
+  - id: method/bored-pile
+    label:
+      en: Bored pile
+      de: Bohrpfahl
+      fr: Pieu foré
+      it: Palo trivellato
+    definition:
+      en: Cast-in-place concrete pile bored to the bearing stratum and reinforced with a cage.
+      de: Ortbetonpfahl, bis in die tragfähige Schicht gebohrt und mit Bewehrungskorb versehen.
+      fr: Pieu en béton coulé en place foré jusqu'à la couche portante et armé d'une cage.
+      it: Palo in calcestruzzo gettato in opera trivellato fino allo strato portante e armato con gabbia.
+    product: product/fdp-pile-bored
+    trade: specialist-foundation
+    result: element/structural-footing
+    steps:
+      - *piling-platform
+      - id: bore-cast
+        label:
+          en: Bore and cast
+          de: Bohren und Betonieren
+          fr: Forage et bétonnage
+          it: Trivellazione e getto
+        requires: [pile-positions-marked]
+        trades: [concrete]
+        adds: [product/fdp-pile-bored]
+        produces: [piles-cast]
+        checklist:
+          - en: Bore depth and soil layers recorded per pile
+            de: Bohrtiefe und Bodenschichten je Pfahl protokolliert
+            fr: Profondeur de forage et couches de sol consignées par pieu
+            it: Profondità di trivellazione e strati di terreno registrati per palo
+          - en: Cage placed, concrete by tremie without interruption
+            de: Korb eingestellt, Beton im Kontraktorverfahren ohne Unterbruch
+            fr: Cage mise en place, bétonnage au tube plongeur sans interruption
+            it: Gabbia inserita, getto con tubo di convogliamento senza interruzione
+        tolerances: [verticality]
+      - <<: *pile-test
+        requires: [piles-cast]
+
+  - id: method/driven-pile
+    label:
+      en: Driven pile
+      de: Rammpfahl
+      fr: Pieu battu
+      it: Palo battuto
+    definition:
+      en: Precast concrete or steel pile driven to the set criterion.
+      de: Betonfertig- oder Stahlpfahl, bis zum Abbruchkriterium gerammt.
+      fr: Pieu préfabriqué en béton ou acier battu jusqu'au critère d'arrêt.
+      it: Palo prefabbricato in calcestruzzo o acciaio battuto fino al criterio di rifiuto.
+    product: product/fdp-pile-driven
+    trade: specialist-foundation
+    result: element/structural-footing
+    steps:
+      - *piling-platform
+      - id: drive
+        label:
+          en: Drive
+          de: Rammen
+          fr: Battage
+          it: Battitura
+        requires: [pile-positions-marked]
+        adds: [product/fdp-pile-driven]
+        produces: [piles-driven]
+        checklist:
+          - en: Driving record with set per pile
+            de: Rammprotokoll mit Eindringung je Pfahl
+            fr: Procès-verbal de battage avec refus par pieu
+            it: Verbale di battitura con rifiuto per palo
+          - en: Vibration at neighbouring buildings monitored
+            de: Erschütterungen an Nachbargebäuden überwacht
+            fr: Vibrations aux bâtiments voisins surveillées
+            it: Vibrazioni agli edifici vicini monitorate
+        tolerances: [verticality]
+      - <<: *pile-test
+        requires: [piles-driven]
+
+  - id: method/micropile
+    label:
+      en: Micropile
+      de: Mikropfahl
+      fr: Micropieu
+      it: Micropalo
+    definition:
+      en: Small-diameter drilled pile with a steel bar or tube, grouted under pressure.
+      de: Gebohrter Pfahl kleinen Durchmessers mit Stahlstab oder -rohr, unter Druck verpresst.
+      fr: Pieu foré de petit diamètre avec barre ou tube d'acier, injecté sous pression.
+      it: Palo trivellato di piccolo diametro con barra o tubo d'acciaio, iniettato sotto pressione.
+    product: product/fdp-micro-pile-grouted
+    trade: specialist-foundation
+    result: element/structural-footing
+    steps:
+      - *piling-platform
+      - id: drill-grout
+        label:
+          en: Drill and grout
+          de: Bohren und Verpressen
+          fr: Forage et injection
+          it: Trivellazione e iniezione
+        requires: [pile-positions-marked]
+        adds: [product/fdp-micro-pile-grouted]
+        produces: [piles-grouted]
+        checklist:
+          - en: Drill depth recorded, bar centred
+            de: Bohrtiefe protokolliert, Stab zentriert
+            fr: Profondeur de forage consignée, barre centrée
+            it: Profondità di trivellazione registrata, barra centrata
+          - en: Grout pressure and volume recorded
+            de: Verpressdruck und -menge protokolliert
+            fr: Pression et volume d'injection consignés
+            it: Pressione e volume di iniezione registrati
+      - <<: *pile-test
+        requires: [piles-grouted]
+
+  - id: method/ground-injection
+    label:
+      en: Ground injection
+      de: Bodeninjektion
+      fr: Injection de sol
+      it: Iniezione del terreno
+    definition:
+      en: Grout injected into the ground to strengthen or seal it under or beside the foundation.
+      de: Injektionsgut in den Boden verpresst, um ihn unter oder neben dem Fundament zu verfestigen oder abzudichten.
+      fr: Coulis injecté dans le sol pour le consolider ou l'étancher sous ou à côté de la fondation.
+      it: Miscela iniettata nel terreno per consolidarlo o impermeabilizzarlo sotto o accanto alla fondazione.
+    product: product/fdp-ground-injection
+    trade: specialist-foundation
+    result: []
+    steps:
+      - id: drill
+        label:
+          en: Drill injection holes
+          de: Injektionsbohrungen
+          fr: Forages d'injection
+          it: Fori di iniezione
+        requires: [excavation-complete]
+        trades: [surveying]
+        produces: [holes-drilled]
+        checklist:
+          - en: Holes drilled on the injection grid to depth
+            de: Bohrungen im Injektionsraster auf Tiefe abgeteuft
+            fr: Forages exécutés selon le maillage d'injection à la profondeur prescrite
+            it: Fori eseguiti sulla griglia di iniezione alla profondità prescritta
+        tolerances: [alignment]
+      - id: inject
+        label:
+          en: Inject
+          de: Verpressen
+          fr: Injecter
+          it: Iniettare
+        requires: [holes-drilled]
+        adds: [product/fdp-ground-injection]
+        produces: [ground-treated]
+        checklist:
+          - en: Pressure and volume per stage recorded
+            de: Druck und Menge je Stufe protokolliert
+            fr: Pression et volume par étape consignés
+            it: Pressione e volume per fase registrati
+          - en: Heave of neighbouring structures monitored
+            de: Hebungen benachbarter Bauwerke überwacht
+            fr: Soulèvements des ouvrages voisins surveillés
+            it: Sollevamenti delle strutture vicine monitorati
+        hold_point:
+          en: Treated ground verified by test before loading
+          de: Behandelter Boden vor Belastung durch Prüfung nachgewiesen
+          fr: Sol traité vérifié par essai avant mise en charge
+          it: Terreno trattato verificato con prova prima del carico
+        meets: [requirement/sia-267]
+
+  - id: method/soil-replacement
+    label:
+      en: Soil replacement
+      de: Bodenersatz
+      fr: Substitution de sol
+      it: Sostituzione del terreno
+    definition:
+      en: Unsuitable soil under the foundation dug out and replaced by compacted granular fill.
+      de: Ungeeigneter Boden unter dem Fundament ausgehoben und durch verdichtetes Kiesmaterial ersetzt.
+      fr: Sol inapte sous la fondation excavé et remplacé par un remblai granulaire compacté.
+      it: Terreno inadatto sotto la fondazione scavato e sostituito con riempimento granulare compattato.
+    product: product/fdp-soil-replacement
+    trade: earthworks
+    result: []
+    steps:
+      - id: excavate
+        label:
+          en: Excavate unsuitable soil
+          de: Ungeeigneten Boden ausheben
+          fr: Excavation du sol inapte
+          it: Scavo del terreno inadatto
+        requires: [excavation-complete]
+        produces: [soft-soil-removed]
+        checklist:
+          - en: Excavation to the depth set by the geotechnical engineer
+            de: Aushub bis auf die vom Geotechniker festgelegte Tiefe
+            fr: Excavation jusqu'à la profondeur fixée par le géotechnicien
+            it: Scavo fino alla profondità fissata dal geotecnico
+      - id: fill
+        label:
+          en: Fill and compact
+          de: Einbauen und Verdichten
+          fr: Mise en place et compactage
+          it: Posa in opera e compattazione
+        requires: [soft-soil-removed]
+        adds: [product/fdp-soil-replacement]
+        produces: [fill-compacted]
+        checklist:
+          - en: Fill placed in layers and compacted
+            de: Material lagenweise eingebaut und verdichtet
+            fr: Remblai mis en place par couches et compacté
+            it: Materiale posato a strati e compattato
+        tolerances: [levelness]
+        hold_point:
+          en: Plate load tests passed before foundations are built
+          de: Plattendruckversuche vor dem Fundamentbau bestanden
+          fr: Essais de plaque réussis avant la construction des fondations
+          it: Prove di carico su piastra superate prima della costruzione delle fondazioni
+        meets: [requirement/sia-267]
+
+  - id: method/foundation-drainage
+    label:
+      en: Foundation drainage and protection
+      de: Sickerleitung und Schutzschicht
+      fr: Drainage de fondation et couche de protection
+      it: Drenaggio di fondazione e strato di protezione
+    definition:
+      en: Perimeter drain, filter layer, and protection boards that keep water away from the basement walls.
+      de: Sickerleitung, Filterschicht und Schutzplatten, die Wasser von den Untergeschosswänden fernhalten.
+      fr: Drain périphérique, couche filtrante et panneaux de protection éloignant l'eau des murs de sous-sol.
+      it: Dreno perimetrale, strato filtrante e pannelli di protezione che tengono l'acqua lontana dalle pareti di cantina.
+    product: product/fdp-drainage
+    trade: earthworks
+    result: []
+    steps:
+      - id: drain
+        label:
+          en: Lay drain
+          de: Sickerleitung verlegen
+          fr: Pose du drain
+          it: Posa del dreno
+        requires: [excavation-complete]
+        trades: [plumbing]
+        adds: [product/fdp-drainage]
+        produces: [drain-laid]
+        checklist:
+          - en: Drain laid to fall with inspection shafts at corners
+            de: Leitung im Gefälle mit Kontrollschächten an den Ecken verlegt
+            fr: Drain posé en pente avec regards de visite aux angles
+            it: Dreno posato in pendenza con pozzetti di ispezione agli angoli
+        tolerances: [slope]
+      - id: protect
+        label:
+          en: Protection and filter
+          de: Schutz und Filter
+          fr: Protection et filtre
+          it: Protezione e filtro
+        requires: [drain-laid]
+        produces: [walls-protected]
+        checklist:
+          - en: Drainage boards on the walls, filter fleece around the gravel
+            de: Drainageplatten an den Wänden, Filtervlies um den Kies
+            fr: Panneaux drainants sur les murs, géotextile filtrant autour du gravier
+            it: Pannelli drenanti sulle pareti, tessuto filtrante intorno alla ghiaia
+      - id: backfill
+        label:
+          en: Backfill
+          de: Hinterfüllung
+          fr: Remblayage
+          it: Rinterro
+        requires: [walls-protected]
+        produces: [backfill-complete]
+        checklist:
+          - en: Backfill in layers without damaging the protection
+            de: Lagenweise hinterfüllt ohne Beschädigung der Schutzschicht
+            fr: Remblayage par couches sans endommager la protection
+            it: Rinterro a strati senza danneggiare la protezione
+        hold_point:
+          en: Drain flushed and inspected before backfill is closed
+          de: Leitung vor dem Schliessen gespült und kontrolliert
+          fr: Drain rincé et contrôlé avant la fermeture du remblai
+          it: Dreno lavato e controllato prima della chiusura del rinterro
+        meets: [requirement/sia-272]

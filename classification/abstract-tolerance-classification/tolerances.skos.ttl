@@ -1,0 +1,128 @@
+@prefix : <https://pragmaticbim.ch/c/tolerance/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+:scheme a skos:ConceptScheme ;
+  skos:prefLabel "Abstract construction tolerances"@en ;
+  skos:prefLabel "Abstrakte Bautoleranzen"@de ;
+  dcterms:title "Abstract construction tolerances"@en ;
+  dcterms:identifier "AbstractTolerance" ;
+  dcterms:creator "abstract" ;
+  dcterms:issued "2026-12-05" ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:source <https://github.com/pragmaticBIM/pragmatic-bim-data-contract> ;
+  skos:definition "Kinds of dimensional deviation measured at the end of a construction method step. Steps reference them by dcterms:identifier."@en ;
+  skos:definition "Arten von Massabweichungen, die am Ende eines Bauverfahrensschritts gemessen werden. Schritte referenzieren sie über dcterms:identifier."@de ;
+  skos:scopeNote "Names what is measured, not the limit value. Limits come from the project specification or the referenced standard (for example SIA 414/2)."@en ;
+  skos:scopeNote "Bezeichnet, was gemessen wird, nicht den Grenzwert. Grenzwerte stammen aus der Projektvorgabe oder der referenzierten Norm (zum Beispiel SIA 414/2)."@de ;
+  skos:hasTopConcept
+    :TOL-ALIGNMENT,
+    :TOL-LEVELNESS,
+    :TOL-VERTICALITY,
+    :TOL-FLATNESS,
+    :TOL-DIMENSION,
+    :TOL-OPENING-POSITION,
+    :TOL-JOINT-WIDTH,
+    :TOL-CONCRETE-COVER,
+    :TOL-SLOPE,
+    :TOL-DEVICE-POSITION .
+
+:TOL-ALIGNMENT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TOL-ALIGNMENT" ;
+  skos:prefLabel "Alignment"@en ;
+  skos:prefLabel "Flucht"@de ;
+  skos:definition "Deviation of an axis or face from its planned position in plan."@en ;
+  skos:definition "Abweichung einer Achse oder Fläche von ihrer geplanten Lage im Grundriss."@de ;
+  dcterms:identifier "alignment" .
+
+:TOL-LEVELNESS a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TOL-LEVELNESS" ;
+  skos:prefLabel "Levelness"@en ;
+  skos:prefLabel "Höhenlage"@de ;
+  skos:definition "Deviation of a bearing, course, or edge from its planned level."@en ;
+  skos:definition "Abweichung eines Auflagers, einer Lage oder einer Kante von der geplanten Höhe."@de ;
+  dcterms:identifier "levelness" .
+
+:TOL-VERTICALITY a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TOL-VERTICALITY" ;
+  skos:prefLabel "Verticality"@en ;
+  skos:prefLabel "Lotrechtheit"@de ;
+  skos:definition "Deviation of a wall, post, or element from plumb over its height."@en ;
+  skos:definition "Abweichung einer Wand, eines Pfostens oder Elements vom Lot über die Höhe."@de ;
+  dcterms:identifier "verticality" .
+
+:TOL-FLATNESS a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TOL-FLATNESS" ;
+  skos:prefLabel "Flatness"@en ;
+  skos:prefLabel "Ebenheit"@de ;
+  skos:definition "Local deviation of a surface from a plane, measured over a straightedge."@en ;
+  skos:definition "Örtliche Abweichung einer Oberfläche von der Ebene, gemessen mit der Richtlatte."@de ;
+  dcterms:identifier "flatness" .
+
+:TOL-DIMENSION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TOL-DIMENSION" ;
+  skos:prefLabel "Dimension"@en ;
+  skos:prefLabel "Mass"@de ;
+  skos:definition "Deviation of length, height, or thickness from the planned dimension."@en ;
+  skos:definition "Abweichung von Länge, Höhe oder Dicke vom geplanten Mass."@de ;
+  dcterms:identifier "dimension" .
+
+:TOL-OPENING-POSITION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TOL-OPENING-POSITION" ;
+  skos:prefLabel "Opening position"@en ;
+  skos:prefLabel "Lage von Öffnungen"@de ;
+  skos:definition "Deviation of openings, recesses, and embeds from their modelled position and size."@en ;
+  skos:definition "Abweichung von Öffnungen, Aussparungen und Einlagen von modellierter Lage und Grösse."@de ;
+  dcterms:identifier "opening-position" .
+
+:TOL-JOINT-WIDTH a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TOL-JOINT-WIDTH" ;
+  skos:prefLabel "Joint width"@en ;
+  skos:prefLabel "Fugenbreite"@de ;
+  skos:definition "Deviation of the gap between adjacent elements or panels from the planned joint width."@en ;
+  skos:definition "Abweichung des Abstands zwischen benachbarten Elementen oder Paneelen von der geplanten Fugenbreite."@de ;
+  dcterms:identifier "joint-width" .
+
+:TOL-CONCRETE-COVER a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TOL-CONCRETE-COVER" ;
+  skos:prefLabel "Concrete cover"@en ;
+  skos:prefLabel "Betonüberdeckung"@de ;
+  skos:definition "Deviation of the concrete cover over reinforcement from the specified nominal cover."@en ;
+  skos:definition "Abweichung der Betonüberdeckung der Bewehrung von der vorgegebenen Nennüberdeckung."@de ;
+  dcterms:identifier "concrete-cover" .
+
+:TOL-SLOPE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TOL-SLOPE" ;
+  skos:prefLabel "Slope"@en ;
+  skos:prefLabel "Gefälle"@de ;
+  skos:definition "Deviation of a drained surface from its planned fall towards outlets."@en ;
+  skos:definition "Abweichung einer entwässerten Fläche vom geplanten Gefälle zu den Abläufen."@de ;
+  dcterms:identifier "slope" .
+
+:TOL-DEVICE-POSITION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TOL-DEVICE-POSITION" ;
+  skos:prefLabel "Device position"@en ;
+  skos:prefLabel "Gerätelage"@de ;
+  skos:definition "Deviation of an installed device, terminal, or connection point from its planned position and height."@en ;
+  skos:definition "Abweichung eines eingebauten Geräts, Endgeräts oder Anschlusspunkts von der geplanten Lage und Höhe."@de ;
+  dcterms:identifier "device-position" .

@@ -1,0 +1,739 @@
+# Construction methods for facade covering products (FaCP-*).
+# Ventilated systems share subframe, insulation, and wind barrier steps; only the cladding step differs.
+
+templates:
+  brackets: &brackets
+    id: brackets
+    label:
+      en: Brackets
+      de: Wandhalter
+      fr: Consoles
+      it: Supporti a parete
+    requires: [exterior-wall-complete]
+    trades: [surveying]
+    produces: [brackets-fixed]
+    checklist:
+      - en: Bracket grid set out from the cladding joint layout
+        de: Halterraster gemäss Fugenbild der Bekleidung abgesteckt
+        fr: Trame des consoles implantée selon le calepinage du bardage
+        it: Griglia dei supporti tracciata secondo lo schema dei giunti del rivestimento
+      - en: Brackets fixed with approved anchors and thermal pads
+        de: Halter mit zugelassenen Dübeln und thermischen Trennelementen befestigt
+        fr: Consoles fixées avec chevilles homologuées et plots thermiques
+        it: Supporti fissati con tasselli omologati e distanziali termici
+    tolerances: [alignment]
+
+  insulation: &insulation
+    id: insulation
+    label:
+      en: Insulation
+      de: Dämmung
+      fr: Isolation
+      it: Isolamento
+    requires: [brackets-fixed]
+    trades: [insulation]
+    produces: [insulation-fixed]
+    checklist:
+      - en: Insulation fitted tight around brackets, fixed with insulation anchors
+        de: Dämmung dicht um die Halter eingepasst, mit Dämmstoffdübeln befestigt
+        fr: Isolation ajustée serrée autour des consoles, fixée avec chevilles d'isolation
+        it: Isolamento adattato a contatto intorno ai supporti, fissato con tasselli per isolamento
+      - en: Fire barriers at storey lines where required
+        de: Brandsperren auf Geschosshöhe wo gefordert
+        fr: Coupe-feu à hauteur d'étage où exigé
+        it: Barriere antincendio a quota di piano dove richiesto
+    meets: [requirement/vkf-15-15]
+
+  wind-barrier: &wind-barrier
+    id: wind-barrier
+    label:
+      en: Wind barrier and rails
+      de: Winddichtung und Tragprofile
+      fr: Pare-vent et profilés porteurs
+      it: Barriera al vento e profili portanti
+    requires: [insulation-fixed]
+    produces: [subframe-complete]
+    checklist:
+      - en: Wind barrier lapped and taped to windows and openings
+        de: Winddichtung überlappt und an Fenster und Öffnungen angeklebt
+        fr: Pare-vent chevauché et collé aux fenêtres et ouvertures
+        it: Barriera al vento sormontata e nastrata a finestre e aperture
+      - en: Rails fixed plumb with fixed and sliding points, ventilation gap kept
+        de: Tragprofile lotrecht mit Fest- und Gleitpunkten, Hinterlüftung freigehalten
+        fr: Profilés porteurs d'aplomb avec points fixes et coulissants, lame d'air maintenue
+        it: Profili portanti a piombo con punti fissi e scorrevoli, intercapedine ventilata libera
+    tolerances: [verticality, flatness]
+    hold_point:
+      en: Subframe and wind barrier inspected before cladding starts
+      de: Unterkonstruktion und Winddichtung vor der Bekleidung abgenommen
+      fr: Sous-construction et pare-vent réceptionnés avant le bardage
+      it: Sottostruttura e barriera al vento collaudate prima del rivestimento
+
+  cladding: &cladding
+    id: cladding
+    label:
+      en: Cladding
+      de: Bekleidung
+      fr: Bardage
+      it: Rivestimento
+    requires: [subframe-complete]
+    produces: [cladding-fixed]
+    tolerances: [flatness, joint-width]
+    meets: [requirement/sia-232-2]
+
+  closures: &closures
+    id: closures
+    label:
+      en: Closures and flashings
+      de: Abschlüsse und Bleche
+      fr: Habillages et tôles
+      it: Chiusure e lamierini
+    requires: [cladding-fixed]
+    trades: [sheet-metal]
+    produces: [facade-complete]
+    checklist:
+      - en: Base, head, and reveal closures with insect mesh at ventilation openings
+        de: Sockel-, Dach- und Leibungsabschlüsse mit Insektenschutz an Lüftungsöffnungen
+        fr: Habillages de socle, couronnement et tableaux avec grille anti-insectes aux ouvertures de ventilation
+        it: Chiusure di zoccolo, coronamento e spalle con rete antinsetti alle aperture di ventilazione
+      - en: Window sills and parapet flashings fitted with fall
+        de: Fensterbänke und Abdeckungen mit Gefälle montiert
+        fr: Appuis de fenêtre et couvertines posés avec pente
+        it: Davanzali e copertine montati con pendenza
+    tolerances: [slope]
+
+  coat-prepare: &coat-prepare
+    id: prepare
+    label:
+      en: Prepare surface
+      de: Untergrund vorbereiten
+      fr: Préparer le support
+      it: Preparare il supporto
+    requires: [exterior-wall-complete]
+    produces: [surface-prepared]
+    checklist:
+      - en: Surface cleaned, loose material removed, cracks repaired
+        de: Untergrund gereinigt, lose Teile entfernt, Risse saniert
+        fr: Support nettoyé, parties lâches enlevées, fissures réparées
+        it: Supporto pulito, parti sciolte rimosse, fessure riparate
+      - en: Primer suited to the substrate applied
+        de: Auf den Untergrund abgestimmte Grundierung aufgetragen
+        fr: Primaire adapté au support appliqué
+        it: Primer adatto al supporto applicato
+
+  module-anchors: &module-anchors
+    id: anchors
+    label:
+      en: Anchors
+      de: Anker
+      fr: Ancrages
+      it: Ancoraggi
+    requires: [exterior-wall-complete]
+    trades: [surveying]
+    produces: [anchors-set]
+    checklist:
+      - en: Anchors set out from the module grid and fixed
+        de: Anker gemäss Modulraster abgesteckt und befestigt
+        fr: Ancrages implantés selon la trame des modules et fixés
+        it: Ancoraggi tracciati secondo la griglia dei moduli e fissati
+    tolerances: [alignment, levelness]
+
+  module-hang: &module-hang
+    id: hang
+    label:
+      en: Hang modules
+      de: Module einhängen
+      fr: Accrochage des modules
+      it: Montaggio dei moduli
+    requires: [modules-accepted]
+    produces: [modules-hung]
+    checklist:
+      - en: Modules hung in sequence, adjusted, and secured
+        de: Module in Reihenfolge eingehängt, justiert und gesichert
+        fr: Modules accrochés dans l'ordre, réglés et sécurisés
+        it: Moduli montati in sequenza, regolati e assicurati
+    tolerances: [alignment, joint-width]
+
+  module-joints: &module-joints
+    id: joints
+    label:
+      en: Joints and closures
+      de: Fugen und Abschlüsse
+      fr: Joints et habillages
+      it: Giunti e chiusure
+    requires: [modules-hung]
+    trades: [joint-sealing, sheet-metal]
+    produces: [facade-complete]
+    checklist:
+      - en: Module joints sealed airtight and weathertight
+        de: Modulfugen luft- und schlagregendicht geschlossen
+        fr: Joints de modules fermés étanches à l'air et à la pluie battante
+        it: Giunti dei moduli chiusi a tenuta d'aria e di pioggia battente
+      - en: Fire barriers at storey lines where required
+        de: Brandsperren auf Geschosshöhe wo gefordert
+        fr: Coupe-feu à hauteur d'étage où exigé
+        it: Barriere antincendio a quota di piano dove richiesto
+    meets: [requirement/vkf-15-15]
+
+methods:
+  - id: method/fibre-cement-ventilated-facade
+    label:
+      en: Ventilated fibre-cement facade
+      de: Hinterlüftete Faserzementfassade
+      fr: Façade ventilée en fibro-ciment
+      it: Facciata ventilata in fibrocemento
+    definition:
+      en: Fibre-cement boards or slates fixed to a ventilated subframe over insulation.
+      de: Faserzementplatten oder -schiefer auf hinterlüfteter Unterkonstruktion über Dämmung.
+      fr: Panneaux ou ardoises en fibro-ciment fixés sur sous-construction ventilée sur isolation.
+      it: Pannelli o lastre in fibrocemento fissati su sottostruttura ventilata sopra isolamento.
+    product: product/facp-fiber-cement-board
+    trade: facade
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *brackets
+      - *insulation
+      - *wind-barrier
+      - <<: *cladding
+        adds: [product/facp-fiber-cement-board]
+        checklist:
+          - en: Boards screwed or riveted with expansion clearance at fixings
+            de: Platten mit Dehnspiel an den Befestigungen geschraubt oder genietet
+            fr: Panneaux vissés ou rivetés avec jeu de dilatation aux fixations
+            it: Pannelli avvitati o rivettati con gioco di dilatazione ai fissaggi
+      - *closures
+
+  - id: method/hpl-ventilated-facade
+    label:
+      en: Ventilated HPL facade
+      de: Hinterlüftete HPL-Fassade
+      fr: Façade ventilée HPL
+      it: Facciata ventilata HPL
+    definition:
+      en: HPL or compact laminate panels fixed to a ventilated subframe over insulation.
+      de: HPL- oder Kompaktplatten auf hinterlüfteter Unterkonstruktion über Dämmung.
+      fr: Panneaux HPL ou compact fixés sur sous-construction ventilée sur isolation.
+      it: Pannelli HPL o compact fissati su sottostruttura ventilata sopra isolamento.
+    product: product/facp-hpl-panel
+    trade: facade
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *brackets
+      - *insulation
+      - *wind-barrier
+      - <<: *cladding
+        adds: [product/facp-hpl-panel]
+        checklist:
+          - en: Panels fixed with fixed and sliding points, open joints even
+            de: Platten mit Fest- und Gleitpunkten befestigt, offene Fugen gleichmässig
+            fr: Panneaux fixés avec points fixes et coulissants, joints ouverts réguliers
+            it: Pannelli fissati con punti fissi e scorrevoli, giunti aperti regolari
+      - *closures
+
+  - id: method/metal-composite-ventilated-facade
+    label:
+      en: Ventilated metal composite facade
+      de: Hinterlüftete Aluminium-Verbundfassade
+      fr: Façade ventilée en composite aluminium
+      it: Facciata ventilata in composito di alluminio
+    definition:
+      en: Metal composite cassettes hung on a ventilated subframe over insulation.
+      de: Aluminium-Verbundkassetten an hinterlüfteter Unterkonstruktion über Dämmung.
+      fr: Cassettes en composite aluminium accrochées sur sous-construction ventilée sur isolation.
+      it: Cassette in composito di alluminio montate su sottostruttura ventilata sopra isolamento.
+    product: product/facp-metal-composite-panel
+    trade: facade
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *brackets
+      - *insulation
+      - *wind-barrier
+      - <<: *cladding
+        adds: [product/facp-metal-composite-panel]
+        checklist:
+          - en: Cassettes hung on pins, core classified for the building height
+            de: Kassetten auf Bolzen eingehängt, Kern für die Gebäudehöhe klassifiziert
+            fr: Cassettes accrochées sur tourillons, âme classée pour la hauteur du bâtiment
+            it: Cassette montate su perni, nucleo classificato per l'altezza dell'edificio
+      - *closures
+
+  - id: method/ceramic-ventilated-facade
+    label:
+      en: Ventilated ceramic facade
+      de: Hinterlüftete Keramikfassade
+      fr: Façade ventilée céramique
+      it: Facciata ventilata ceramica
+    definition:
+      en: Ceramic tiles or baguettes clipped to a ventilated subframe over insulation.
+      de: Keramikplatten oder -baguettes auf hinterlüfteter Unterkonstruktion geklemmt.
+      fr: Carreaux ou baguettes céramiques clipsés sur sous-construction ventilée.
+      it: Piastrelle o baguette ceramiche agganciate su sottostruttura ventilata.
+    product: product/facp-ceramic-ventilated
+    trade: facade
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *brackets
+      - *insulation
+      - *wind-barrier
+      - <<: *cladding
+        adds: [product/facp-ceramic-ventilated]
+        checklist:
+          - en: Tiles clipped with safety clips, damaged pieces replaced
+            de: Platten mit Sicherungsklammern befestigt, beschädigte Stücke ersetzt
+            fr: Carreaux clipsés avec clips de sécurité, pièces endommagées remplacées
+            it: Piastrelle agganciate con clip di sicurezza, pezzi danneggiati sostituiti
+      - *closures
+
+  - id: method/natural-stone-ventilated-facade
+    label:
+      en: Ventilated natural stone facade
+      de: Hinterlüftete Natursteinfassade
+      fr: Façade ventilée en pierre naturelle
+      it: Facciata ventilata in pietra naturale
+    definition:
+      en: Natural stone slabs hung on anchors or rails in front of insulation with a ventilated cavity.
+      de: Natursteinplatten an Ankern oder Schienen vor Dämmung mit Hinterlüftung.
+      fr: Dalles en pierre naturelle accrochées sur ancrages ou rails devant l'isolation avec lame d'air.
+      it: Lastre in pietra naturale montate su ancoraggi o guide davanti all'isolamento con intercapedine ventilata.
+    product: product/facp-natural-stone-ventilated
+    trade: stone
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *brackets
+      - *insulation
+      - *wind-barrier
+      - <<: *cladding
+        adds: [product/facp-natural-stone-ventilated]
+        checklist:
+          - en: Slabs hung on stainless anchors, anchor pull-out tested on samples
+            de: Platten an nichtrostenden Ankern, Ausziehversuche an Mustern
+            fr: Dalles sur ancrages inoxydables, essais d'arrachement sur échantillons
+            it: Lastre su ancoraggi inossidabili, prove di estrazione su campioni
+      - *closures
+
+  - id: method/synthetic-ventilated-facade
+    label:
+      en: Ventilated synthetic facade
+      de: Hinterlüftete Kunststofffassade
+      fr: Façade ventilée synthétique
+      it: Facciata ventilata sintetica
+    definition:
+      en: Synthetic panels fixed to a ventilated subframe over insulation.
+      de: Kunststoffpaneele auf hinterlüfteter Unterkonstruktion über Dämmung.
+      fr: Panneaux synthétiques fixés sur sous-construction ventilée sur isolation.
+      it: Pannelli sintetici fissati su sottostruttura ventilata sopra isolamento.
+    product: product/facp-synthetic-ventilated
+    trade: facade
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *brackets
+      - *insulation
+      - *wind-barrier
+      - <<: *cladding
+        adds: [product/facp-synthetic-ventilated]
+        checklist:
+          - en: Panels fixed with expansion clearance for thermal movement
+            de: Paneele mit Dehnspiel für thermische Bewegungen befestigt
+            fr: Panneaux fixés avec jeu de dilatation pour mouvements thermiques
+            it: Pannelli fissati con gioco di dilatazione per movimenti termici
+      - *closures
+
+  - id: method/timber-ventilated-facade
+    label:
+      en: Ventilated timber facade
+      de: Hinterlüftete Holzfassade
+      fr: Façade ventilée en bois
+      it: Facciata ventilata in legno
+    definition:
+      en: Timber boards or shingles on battens over insulation and a wind barrier.
+      de: Holzschalung oder -schindeln auf Lattung über Dämmung und Winddichtung.
+      fr: Bardage ou bardeaux de bois sur lattage sur isolation et pare-vent.
+      it: Tavole o scandole di legno su listellatura sopra isolamento e barriera al vento.
+    product: product/facp-timber-ventilated
+    trade: timber
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *brackets
+      - *insulation
+      - <<: *wind-barrier
+        checklist:
+          - en: UV-resistant wind barrier where joints are open
+            de: UV-beständige Winddichtung bei offenen Fugen
+            fr: Pare-vent résistant aux UV aux joints ouverts
+            it: Barriera al vento resistente ai raggi UV con giunti aperti
+          - en: Counter-battens fixed, ventilation gap kept
+            de: Konterlattung befestigt, Hinterlüftung freigehalten
+            fr: Contre-lattage fixé, lame d'air maintenue
+            it: Controlistellatura fissata, intercapedine ventilata libera
+      - <<: *cladding
+        adds: [product/facp-timber-ventilated]
+        checklist:
+          - en: Boards fixed with stainless fasteners, end grain protected
+            de: Bretter mit nichtrostenden Befestigern, Hirnholz geschützt
+            fr: Planches fixées avec fixations inoxydables, bouts de bois protégés
+            it: Assi fissate con fissaggi inossidabili, testate protette
+      - *closures
+
+  - id: method/brick-slip-ventilated-facade
+    label:
+      en: Ventilated brick slip facade
+      de: Hinterlüftete Klinkerriemchenfassade
+      fr: Façade ventilée en plaquettes de brique
+      it: Facciata ventilata in listelli di mattone
+    definition:
+      en: Brick slips or brick panels hung on a ventilated rail system over insulation.
+      de: Klinkerriemchen oder -paneele auf hinterlüftetem Schienensystem über Dämmung.
+      fr: Plaquettes ou panneaux de brique accrochés sur système de rails ventilé sur isolation.
+      it: Listelli o pannelli di mattone montati su sistema di guide ventilato sopra isolamento.
+    product: product/facp-brick-slip-ventilated
+    trade: facade
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *brackets
+      - *insulation
+      - *wind-barrier
+      - <<: *cladding
+        adds: [product/facp-brick-slip-ventilated]
+        checklist:
+          - en: Slips hung in the rail system, bond pattern as in the sample
+            de: Riemchen ins Schienensystem eingehängt, Verband gemäss Muster
+            fr: Plaquettes accrochées dans le système de rails, appareil conforme à l'échantillon
+            it: Listelli montati nel sistema di guide, tessitura conforme al campione
+      - *closures
+
+  - id: method/standing-seam-facade
+    label:
+      en: Standing-seam metal facade
+      de: Stehfalz-Metallfassade
+      fr: Façade métallique à joints debout
+      it: Facciata metallica a aggraffatura
+    definition:
+      en: Metal sheet trays joined by standing seams on boarding or a ventilated subframe.
+      de: Metallbahnen mit Stehfalz auf Schalung oder hinterlüfteter Unterkonstruktion.
+      fr: Bandes de tôle jointes par joints debout sur voligeage ou sous-construction ventilée.
+      it: Nastri metallici uniti a aggraffatura su tavolato o sottostruttura ventilata.
+    product: product/facp-metal-sheet-standing-seam
+    trade: sheet-metal
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *brackets
+      - *insulation
+      - <<: *wind-barrier
+        checklist:
+          - en: Boarding or rails fixed with ventilation gap behind
+            de: Schalung bzw. Profile mit Hinterlüftung befestigt
+            fr: Voligeage ou profilés fixés avec lame d'air derrière
+            it: Tavolato o profili fissati con intercapedine ventilata dietro
+          - en: Separation layer on boarding
+            de: Trennlage auf der Schalung
+            fr: Couche de séparation sur le voligeage
+            it: Strato di separazione sul tavolato
+      - <<: *cladding
+        adds: [product/facp-metal-sheet-standing-seam]
+        checklist:
+          - en: Trays fixed with clips allowing thermal movement, seams closed
+            de: Bahnen mit Haften für thermische Bewegung befestigt, Falze geschlossen
+            fr: Bandes fixées avec pattes permettant le mouvement thermique, joints fermés
+            it: Nastri fissati con graffe per movimento termico, aggraffature chiuse
+      - *closures
+
+  - id: method/render-etics
+    label:
+      en: Render on ETICS
+      de: Verputzte Aussenwärmedämmung
+      fr: Enduit sur isolation thermique par l'extérieur
+      it: Intonaco su cappotto termico
+    definition:
+      en: Insulation boards bonded and anchored to the wall, reinforced base coat, and finishing render.
+      de: Dämmplatten auf die Wand geklebt und gedübelt, armierter Grundputz und Deckputz.
+      fr: Panneaux d'isolation collés et chevillés au mur, sous-enduit armé et enduit de finition.
+      it: Pannelli isolanti incollati e tassellati alla parete, rasatura armata e intonaco di finitura.
+    product: product/facp-render-etics
+    trade: plastering
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - id: base-profile
+        label:
+          en: Base profile
+          de: Sockelprofil
+          fr: Profilé de socle
+          it: Profilo di zoccolo
+        requires: [exterior-wall-complete]
+        trades: [surveying]
+        produces: [base-set]
+        checklist:
+          - en: Base profile fixed level above the splash zone
+            de: Sockelprofil waagrecht über der Spritzwasserzone befestigt
+            fr: Profilé de socle fixé de niveau au-dessus de la zone d'éclaboussures
+            it: Profilo di zoccolo fissato a livello sopra la zona di schizzi
+        tolerances: [levelness]
+      - id: insulation
+        label:
+          en: Bond and anchor insulation
+          de: Dämmung kleben und dübeln
+          fr: Coller et cheviller l'isolation
+          it: Incollare e tassellare l'isolamento
+        requires: [base-set]
+        trades: [insulation]
+        adds: [product/facp-render-etics]
+        produces: [insulation-fixed]
+        checklist:
+          - en: Boards bonded with edge-and-dab, joints offset, no adhesive in joints
+            de: Platten im Wulst-Punkt-Verfahren geklebt, Fugen versetzt, kein Kleber in Fugen
+            fr: Panneaux collés en plot-boudin, joints décalés, pas de colle dans les joints
+            it: Pannelli incollati a cordolo e punti, giunti sfalsati, niente colla nei giunti
+          - en: Anchors per the anchoring plan, fire barriers where required
+            de: Dübel gemäss Dübelplan, Brandriegel wo gefordert
+            fr: Chevilles selon le plan de chevillage, coupe-feu où exigé
+            it: Tasselli secondo il piano di tassellatura, barriere antincendio dove richiesto
+        tolerances: [flatness]
+        meets: [requirement/vkf-15-15]
+      - id: base-coat
+        label:
+          en: Reinforced base coat
+          de: Armierungsschicht
+          fr: Sous-enduit armé
+          it: Rasatura armata
+        requires: [insulation-fixed]
+        produces: [base-coat-applied]
+        checklist:
+          - en: Mesh embedded with laps, diagonal mesh at opening corners
+            de: Gewebe mit Überlappung eingebettet, Diagonalarmierung an Öffnungsecken
+            fr: Treillis noyé avec chevauchements, treillis diagonal aux angles d'ouvertures
+            it: Rete annegata con sormonti, rete diagonale agli angoli delle aperture
+        hold_point:
+          en: Base coat inspected before the finishing render
+          de: Armierungsschicht vor dem Deckputz abgenommen
+          fr: Sous-enduit réceptionné avant l'enduit de finition
+          it: Rasatura armata collaudata prima dell'intonaco di finitura
+      - id: render
+        label:
+          en: Finishing render
+          de: Deckputz
+          fr: Enduit de finition
+          it: Intonaco di finitura
+        requires: [base-coat-applied]
+        produces: [facade-complete]
+        checklist:
+          - en: Render applied in one pass per surface, texture as in the sample
+            de: Deckputz je Fläche in einem Zug, Struktur gemäss Muster
+            fr: Enduit appliqué en une passe par surface, texture conforme à l'échantillon
+            it: Intonaco applicato in una passata per superficie, texture conforme al campione
+        tolerances: [flatness]
+        meets: [requirement/sia-243]
+
+  - id: method/brick-slip-etics
+    label:
+      en: Brick slips on ETICS
+      de: Klinkerriemchen auf Aussenwärmedämmung
+      fr: Plaquettes de brique sur isolation thermique par l'extérieur
+      it: Listelli di mattone su cappotto termico
+    definition:
+      en: Brick slips bonded into the reinforced base coat of an ETICS and pointed.
+      de: Klinkerriemchen in die Armierungsschicht einer Aussenwärmedämmung geklebt und verfugt.
+      fr: Plaquettes de brique collées dans le sous-enduit armé d'une isolation par l'extérieur et jointoyées.
+      it: Listelli di mattone incollati nella rasatura armata di un cappotto e stuccati.
+    product: product/facp-brick-slip-bonded
+    trade: plastering
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - id: insulation
+        label:
+          en: Bond and anchor insulation
+          de: Dämmung kleben und dübeln
+          fr: Coller et cheviller l'isolation
+          it: Incollare e tassellare l'isolamento
+        requires: [exterior-wall-complete]
+        trades: [insulation]
+        produces: [insulation-fixed]
+        checklist:
+          - en: Boards bonded and anchored through the mesh for the slip load
+            de: Platten geklebt und für die Riemchenlast durch das Gewebe gedübelt
+            fr: Panneaux collés et chevillés à travers le treillis pour la charge des plaquettes
+            it: Pannelli incollati e tassellati attraverso la rete per il carico dei listelli
+        tolerances: [flatness]
+        meets: [requirement/vkf-15-15]
+      - id: base-coat
+        label:
+          en: Reinforced base coat
+          de: Armierungsschicht
+          fr: Sous-enduit armé
+          it: Rasatura armata
+        requires: [insulation-fixed]
+        produces: [base-coat-applied]
+      - id: slips
+        label:
+          en: Bond slips
+          de: Riemchen kleben
+          fr: Coller les plaquettes
+          it: Incollare i listelli
+        requires: [base-coat-applied]
+        trades: [masonry]
+        adds: [product/facp-brick-slip-bonded]
+        produces: [slips-bonded]
+        checklist:
+          - en: Slips bonded in full adhesive bed, bond as in the sample
+            de: Riemchen im vollen Kleberbett, Verband gemäss Muster
+            fr: Plaquettes collées en lit de colle plein, appareil conforme à l'échantillon
+            it: Listelli incollati a letto pieno di colla, tessitura conforme al campione
+        tolerances: [flatness, joint-width]
+      - id: pointing
+        label:
+          en: Pointing
+          de: Verfugen
+          fr: Jointoiement
+          it: Stuccatura
+        requires: [slips-bonded]
+        produces: [facade-complete]
+        checklist:
+          - en: Joints pointed, movement joints sealed
+            de: Fugen verfugt, Bewegungsfugen abgedichtet
+            fr: Joints jointoyés, joints de dilatation étanchés
+            it: Giunti stuccati, giunti di dilatazione sigillati
+        meets: [requirement/sia-243]
+
+  - id: method/exterior-paint-coating
+    label:
+      en: Exterior paint or coating
+      de: Aussenanstrich
+      fr: Peinture ou revêtement extérieur
+      it: Verniciatura o rivestimento esterno
+    definition:
+      en: Protective paint or coating system applied on render, concrete, or masonry.
+      de: Schützender Anstrich oder Beschichtung auf Putz, Beton oder Mauerwerk.
+      fr: Système de peinture ou de revêtement protecteur appliqué sur enduit, béton ou maçonnerie.
+      it: Sistema di verniciatura o rivestimento protettivo applicato su intonaco, calcestruzzo o muratura.
+    product: product/facp-exterior-paint-coating
+    trade: painting
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *coat-prepare
+      - id: coat
+        label:
+          en: Apply coats
+          de: Beschichten
+          fr: Application des couches
+          it: Applicazione degli strati
+        requires: [surface-prepared]
+        adds: [product/facp-exterior-paint-coating]
+        produces: [facade-complete]
+        checklist:
+          - en: Coats applied within the temperature and humidity limits
+            de: Schichten innerhalb der Temperatur- und Feuchtegrenzen aufgetragen
+            fr: Couches appliquées dans les limites de température et d'humidité
+            it: Strati applicati entro i limiti di temperatura e umidità
+        meets: [requirement/sia-257]
+
+  - id: method/prefab-modular-metal-facade
+    label:
+      en: Prefabricated modular metal facade
+      de: Vorgefertigte Metall-Modulfassade
+      fr: Façade métallique modulaire préfabriquée
+      it: Facciata metallica modulare prefabbricata
+    definition:
+      en: Storey-high metal facade modules with integrated insulation and cladding, hung on anchors.
+      de: Geschosshohe Metall-Fassadenmodule mit integrierter Dämmung und Bekleidung, an Ankern eingehängt.
+      fr: Modules de façade métalliques de hauteur d'étage avec isolation et bardage intégrés, accrochés sur ancrages.
+      it: Moduli di facciata metallici a tutta altezza con isolamento e rivestimento integrati, montati su ancoraggi.
+    product: product/facp-prefab-modular-metal
+    trade: facade
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *module-anchors
+      - id: delivery-check
+        label:
+          en: Delivery check
+          de: Eingangskontrolle
+          fr: Contrôle à la livraison
+          it: Controllo in ingresso
+        requires: [anchors-set]
+        adds: [product/facp-prefab-modular-metal]
+        produces: [modules-accepted]
+        checklist:
+          - en: Module numbers match the installation sequence, no damage
+            de: Modulnummern gemäss Montagereihenfolge, keine Beschädigungen
+            fr: Numéros de modules conformes à la séquence de montage, sans dommages
+            it: Numeri dei moduli conformi alla sequenza di montaggio, senza danni
+      - *module-hang
+      - *module-joints
+
+  - id: method/prefab-modular-timber-facade
+    label:
+      en: Prefabricated modular timber facade
+      de: Vorgefertigte Holz-Modulfassade
+      fr: Façade bois modulaire préfabriquée
+      it: Facciata in legno modulare prefabbricata
+    definition:
+      en: Storey-high timber frame facade modules with insulation and cladding, hung on anchors.
+      de: Geschosshohe Holzrahmen-Fassadenmodule mit Dämmung und Bekleidung, an Ankern eingehängt.
+      fr: Modules de façade à ossature bois de hauteur d'étage avec isolation et bardage, accrochés sur ancrages.
+      it: Moduli di facciata a telaio ligneo a tutta altezza con isolamento e rivestimento, montati su ancoraggi.
+    product: product/facp-prefab-modular-timber
+    trade: timber
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *module-anchors
+      - id: delivery-check
+        label:
+          en: Delivery check
+          de: Eingangskontrolle
+          fr: Contrôle à la livraison
+          it: Controllo in ingresso
+        requires: [anchors-set]
+        adds: [product/facp-prefab-modular-timber]
+        produces: [modules-accepted]
+        checklist:
+          - en: Module numbers match the sequence, timber moisture checked
+            de: Modulnummern gemäss Reihenfolge, Holzfeuchte geprüft
+            fr: Numéros de modules conformes à la séquence, humidité du bois contrôlée
+            it: Numeri dei moduli conformi alla sequenza, umidità del legno controllata
+      - *module-hang
+      - *module-joints
+
+  - id: method/bipv-facade
+    label:
+      en: Building-integrated photovoltaic facade
+      de: Gebäudeintegrierte Photovoltaikfassade
+      fr: Façade photovoltaïque intégrée au bâtiment
+      it: Facciata fotovoltaica integrata nell'edificio
+    definition:
+      en: Photovoltaic modules used as the facade cladding on a ventilated subframe, wired to the inverter.
+      de: Photovoltaikmodule als Fassadenbekleidung auf hinterlüfteter Unterkonstruktion, an den Wechselrichter angeschlossen.
+      fr: Modules photovoltaïques servant de bardage sur sous-construction ventilée, raccordés à l'onduleur.
+      it: Moduli fotovoltaici usati come rivestimento di facciata su sottostruttura ventilata, collegati all'inverter.
+    product: product/facp-bipv-integrated
+    trade: solar
+    result: element/architecture-wall-cladding-exterior
+    steps:
+      - *brackets
+      - *insulation
+      - *wind-barrier
+      - <<: *cladding
+        trades: [facade]
+        adds: [product/facp-bipv-integrated]
+        checklist:
+          - en: Modules fixed with clamps, cables routed in the cavity
+            de: Module mit Klemmen befestigt, Kabel im Hinterlüftungsraum geführt
+            fr: Modules fixés avec pinces, câbles posés dans la lame d'air
+            it: Moduli fissati con morsetti, cavi posati nell'intercapedine
+      - id: connect
+        label:
+          en: Electrical connection
+          de: Elektrischer Anschluss
+          fr: Raccordement électrique
+          it: Collegamento elettrico
+        requires: [cladding-fixed]
+        trades: [electrical]
+        produces: [modules-connected]
+        checklist:
+          - en: Strings connected to the inverter, earthing and surge protection installed
+            de: Strings am Wechselrichter angeschlossen, Erdung und Überspannungsschutz eingebaut
+            fr: Strings raccordés à l'onduleur, mise à la terre et protection contre les surtensions installées
+            it: Stringhe collegate all'inverter, messa a terra e protezione da sovratensioni installate
+        hold_point:
+          en: Electrical inspection and string measurement before commissioning
+          de: Elektrokontrolle und Stringmessung vor der Inbetriebnahme
+          fr: Contrôle électrique et mesure des strings avant la mise en service
+          it: Controllo elettrico e misura delle stringhe prima della messa in servizio
+      - <<: *closures
+        requires: [modules-connected]

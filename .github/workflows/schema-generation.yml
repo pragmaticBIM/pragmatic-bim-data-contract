@@ -17,6 +17,7 @@ on:
       - "scripts/skos_doc_model.py"
       - "scripts/postprocess_schema_docs.py"
       - "scripts/generate_module_pages.py"
+      - "scripts/generate_construction_method_vocabulary.py"
       - "mkdocs.yml"
       - "requirements-docs.txt"
       - "docs-assets/**"
@@ -32,6 +33,7 @@ on:
       - "scripts/skos_doc_model.py"
       - "scripts/postprocess_schema_docs.py"
       - "scripts/generate_module_pages.py"
+      - "scripts/generate_construction_method_vocabulary.py"
       - "mkdocs.yml"
       - "requirements-docs.txt"
       - "docs-assets/**"
@@ -59,6 +61,9 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements-docs.txt
           python scripts/build_site.py check
+
+      - name: Validate construction methods
+        run: python scripts/generate_construction_method_vocabulary.py --check
 
       - name: Install LinkML
         run: |

@@ -1,0 +1,491 @@
+@prefix : <https://pragmaticbim.ch/c/trade/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+:scheme a skos:ConceptScheme ;
+  skos:prefLabel "Abstract construction trades"@en ;
+  skos:prefLabel "Abstrakte Gewerke"@de ;
+  dcterms:title "Abstract construction trades"@en ;
+  dcterms:identifier "AbstractTrade" ;
+  dcterms:creator "abstract" ;
+  dcterms:issued "2026-12-05" ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:source <https://github.com/pragmaticBIM/pragmatic-bim-data-contract> ;
+  skos:definition "Trades that carry out construction method steps. Construction methods name one leading trade and list further trades per step by dcterms:identifier."@en ;
+  skos:definition "Gewerke, die Schritte von Bauverfahren ausführen. Bauverfahren nennen ein führendes Gewerk und je Schritt weitere Gewerke über dcterms:identifier."@de ;
+  skos:scopeNote "Trade is the kind of work, not the company or the BKP cost line; see BKP mappings for cost booking."@en ;
+  skos:scopeNote "Gewerk bezeichnet die Art der Arbeit, nicht die Firma oder die BKP-Position; Kostenzuordnung siehe BKP-Mappings."@de ;
+  skos:hasTopConcept
+    :TRADE-SURVEYING,
+    :TRADE-CONCRETE,
+    :TRADE-FORMWORK,
+    :TRADE-REINFORCEMENT,
+    :TRADE-MASONRY,
+    :TRADE-PRECAST-ERECTION,
+    :TRADE-STEEL,
+    :TRADE-METAL-CONSTRUCTION,
+    :TRADE-FACADE,
+    :TRADE-TIMBER,
+    :TRADE-EARTH-CONSTRUCTION,
+    :TRADE-DRYWALL,
+    :TRADE-SYSTEM-PARTITION,
+    :TRADE-INSULATION,
+    :TRADE-FIRE-PROTECTION,
+    :TRADE-JOINT-SEALING,
+    :TRADE-ELECTRICAL,
+    :TRADE-PLUMBING,
+    :TRADE-HVAC,
+    :TRADE-EARTHWORKS,
+    :TRADE-SPECIALIST-FOUNDATION,
+    :TRADE-WATERPROOFING,
+    :TRADE-ROOFING,
+    :TRADE-SHEET-METAL,
+    :TRADE-LANDSCAPING,
+    :TRADE-SOLAR,
+    :TRADE-PLASTERING,
+    :TRADE-PAINTING,
+    :TRADE-SCREED,
+    :TRADE-FLOORING,
+    :TRADE-TILING,
+    :TRADE-STONE,
+    :TRADE-CEILING,
+    :TRADE-TEXTILE-SYSTEMS,
+    :TRADE-JOINERY,
+    :TRADE-WINDOW,
+    :TRADE-GLAZING,
+    :TRADE-REFRIGERATION,
+    :TRADE-SPRINKLER,
+    :TRADE-BUILDING-AUTOMATION,
+    :TRADE-TELECOMMUNICATIONS,
+    :TRADE-FIRE-ALARM,
+    :TRADE-RIGGING .
+
+:TRADE-SURVEYING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-SURVEYING" ;
+  skos:prefLabel "Surveying"@en ;
+  skos:prefLabel "Vermessung"@de ;
+  skos:definition "Setting out axes, levels, and anchor positions from the model and checking them after installation."@en ;
+  skos:definition "Abstecken von Achsen, Höhen und Ankerpositionen aus dem Modell und Kontrolle nach dem Einbau."@de ;
+  dcterms:identifier "surveying" .
+
+:TRADE-CONCRETE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-CONCRETE" ;
+  skos:prefLabel "Concrete works"@en ;
+  skos:prefLabel "Betonarbeiten"@de ;
+  skos:definition "Placing, compacting, and curing in-situ concrete."@en ;
+  skos:definition "Einbringen, Verdichten und Nachbehandeln von Ortbeton."@de ;
+  dcterms:identifier "concrete" .
+
+:TRADE-FORMWORK a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-FORMWORK" ;
+  skos:prefLabel "Formwork"@en ;
+  skos:prefLabel "Schalungsarbeiten"@de ;
+  skos:definition "Erecting and striking formwork for cast or rammed elements."@en ;
+  skos:definition "Auf- und Abbau von Schalungen für gegossene oder gestampfte Bauteile."@de ;
+  dcterms:identifier "formwork" .
+
+:TRADE-REINFORCEMENT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-REINFORCEMENT" ;
+  skos:prefLabel "Reinforcement works"@en ;
+  skos:prefLabel "Bewehrungsarbeiten"@de ;
+  skos:definition "Cutting, bending, and placing reinforcing steel."@en ;
+  skos:definition "Schneiden, Biegen und Verlegen von Betonstahl."@de ;
+  dcterms:identifier "reinforcement" .
+
+:TRADE-MASONRY a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-MASONRY" ;
+  skos:prefLabel "Masonry"@en ;
+  skos:prefLabel "Maurerarbeiten"@de ;
+  skos:definition "Laying brick, block, or stone units in mortar."@en ;
+  skos:definition "Vermauern von Backstein-, Block- oder Natursteinen in Mörtel."@de ;
+  dcterms:identifier "masonry" .
+
+:TRADE-PRECAST-ERECTION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-PRECAST-ERECTION" ;
+  skos:prefLabel "Precast erection"@en ;
+  skos:prefLabel "Elementmontage"@de ;
+  skos:definition "Setting and connecting factory-made concrete or lightweight concrete elements by crane."@en ;
+  skos:definition "Versetzen und Verbinden von im Werk gefertigten Beton- oder Leichtbetonelementen per Kran."@de ;
+  dcterms:identifier "precast-erection" .
+
+:TRADE-STEEL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-STEEL" ;
+  skos:prefLabel "Structural steelwork"@en ;
+  skos:prefLabel "Stahlbau"@de ;
+  skos:definition "Erecting and connecting primary steel structures."@en ;
+  skos:definition "Montage und Verbinden von Stahltragwerken."@de ;
+  dcterms:identifier "steel" .
+
+:TRADE-METAL-CONSTRUCTION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-METAL-CONSTRUCTION" ;
+  skos:prefLabel "Metal construction"@en ;
+  skos:prefLabel "Metallbau"@de ;
+  skos:definition "Non-structural metal subframes, panels, and framed walls."@en ;
+  skos:definition "Nichttragende Metallunterkonstruktionen, Paneele und Gerippewände."@de ;
+  dcterms:identifier "metal-construction" .
+
+:TRADE-FACADE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-FACADE" ;
+  skos:prefLabel "Facade construction"@en ;
+  skos:prefLabel "Fassadenbau"@de ;
+  skos:definition "Curtain walls and glazed facade systems, including glazing and sealing."@en ;
+  skos:definition "Vorhangfassaden und verglaste Fassadensysteme inklusive Verglasung und Abdichtung."@de ;
+  dcterms:identifier "facade" .
+
+:TRADE-TIMBER a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-TIMBER" ;
+  skos:prefLabel "Timber construction"@en ;
+  skos:prefLabel "Holzbau"@de ;
+  skos:definition "Erecting and connecting timber frame and solid timber elements."@en ;
+  skos:definition "Montage und Verbinden von Holzrahmen- und Holzmassivelementen."@de ;
+  dcterms:identifier "timber" .
+
+:TRADE-EARTH-CONSTRUCTION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-EARTH-CONSTRUCTION" ;
+  skos:prefLabel "Earth construction"@en ;
+  skos:prefLabel "Lehmbau"@de ;
+  skos:definition "Building with rammed, cast, or block earth."@en ;
+  skos:definition "Bauen mit Stampf-, Guss- oder Steinlehm."@de ;
+  dcterms:identifier "earth-construction" .
+
+:TRADE-DRYWALL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-DRYWALL" ;
+  skos:prefLabel "Drywall"@en ;
+  skos:prefLabel "Trockenbau"@de ;
+  skos:definition "Stud framing, boarding, and finishing of drywall partitions and linings."@en ;
+  skos:definition "Unterkonstruktion, Beplankung und Spachtelung von Trockenbauwänden und Vorsatzschalen."@de ;
+  dcterms:identifier "drywall" .
+
+:TRADE-SYSTEM-PARTITION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-SYSTEM-PARTITION" ;
+  skos:prefLabel "System partitions"@en ;
+  skos:prefLabel "Systemtrennwände"@de ;
+  skos:definition "Mounting demountable prefabricated partition systems."@en ;
+  skos:definition "Montage demontierbarer, vorgefertigter Trennwandsysteme."@de ;
+  dcterms:identifier "system-partition" .
+
+:TRADE-INSULATION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-INSULATION" ;
+  skos:prefLabel "Insulation"@en ;
+  skos:prefLabel "Dämmarbeiten"@de ;
+  skos:definition "Installing thermal and acoustic insulation."@en ;
+  skos:definition "Einbau von Wärme- und Schalldämmung."@de ;
+  dcterms:identifier "insulation" .
+
+:TRADE-FIRE-PROTECTION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-FIRE-PROTECTION" ;
+  skos:prefLabel "Passive fire protection"@en ;
+  skos:prefLabel "Baulicher Brandschutz"@de ;
+  skos:definition "Firestopping penetrations and joints, and fire protection of structural members."@en ;
+  skos:definition "Brandschutzabschottungen von Durchdringungen und Fugen sowie Brandschutz von Tragwerksteilen."@de ;
+  dcterms:identifier "fire-protection" .
+
+:TRADE-JOINT-SEALING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-JOINT-SEALING" ;
+  skos:prefLabel "Joint sealing"@en ;
+  skos:prefLabel "Fugenabdichtung"@de ;
+  skos:definition "Sealing movement and element joints against air, water, fire, and sound."@en ;
+  skos:definition "Abdichten von Bewegungs- und Elementfugen gegen Luft, Wasser, Feuer und Schall."@de ;
+  dcterms:identifier "joint-sealing" .
+
+:TRADE-ELECTRICAL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-ELECTRICAL" ;
+  skos:prefLabel "Electrical installation"@en ;
+  skos:prefLabel "Elektroinstallation"@de ;
+  skos:definition "Installing conduits, cables, boxes, and electrical devices."@en ;
+  skos:definition "Einbau von Leerrohren, Kabeln, Dosen und Elektrogeräten."@de ;
+  dcterms:identifier "electrical" .
+
+:TRADE-PLUMBING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-PLUMBING" ;
+  skos:prefLabel "Plumbing"@en ;
+  skos:prefLabel "Sanitärinstallation"@de ;
+  skos:definition "Installing water supply, drainage pipes, and sanitary fixtures."@en ;
+  skos:definition "Einbau von Wasserversorgung, Abwasserleitungen und Sanitärapparaten."@de ;
+  dcterms:identifier "plumbing" .
+
+:TRADE-HVAC a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-HVAC" ;
+  skos:prefLabel "Heating, ventilation, and air conditioning"@en ;
+  skos:prefLabel "Heizung, Lüftung, Klima"@de ;
+  skos:definition "Installing heating, ventilation, and cooling ducts, pipes, and terminals."@en ;
+  skos:definition "Einbau von Heizungs-, Lüftungs- und Kälteleitungen und Endgeräten."@de ;
+  dcterms:identifier "hvac" .
+
+:TRADE-EARTHWORKS a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-EARTHWORKS" ;
+  skos:prefLabel "Earthworks"@en ;
+  skos:prefLabel "Erdarbeiten"@de ;
+  skos:definition "Excavation, backfill, soil replacement, and drainage trenches."@en ;
+  skos:definition "Aushub, Hinterfüllung, Bodenersatz und Sickergräben."@de ;
+  dcterms:identifier "earthworks" .
+
+:TRADE-SPECIALIST-FOUNDATION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-SPECIALIST-FOUNDATION" ;
+  skos:prefLabel "Specialist foundation works"@en ;
+  skos:prefLabel "Spezialtiefbau"@de ;
+  skos:definition "Piles, micropiles, ground injection, and permanent excavation support."@en ;
+  skos:definition "Pfähle, Mikropfähle, Injektionen und dauerhafte Baugrubenabschlüsse."@de ;
+  dcterms:identifier "specialist-foundation" .
+
+:TRADE-WATERPROOFING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-WATERPROOFING" ;
+  skos:prefLabel "Waterproofing"@en ;
+  skos:prefLabel "Abdichtungen"@de ;
+  skos:definition "Membranes and coatings against ground water and on flat roofs."@en ;
+  skos:definition "Bahnen und Beschichtungen gegen Grundwasser und auf Flachdächern."@de ;
+  dcterms:identifier "waterproofing" .
+
+:TRADE-ROOFING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-ROOFING" ;
+  skos:prefLabel "Roofing"@en ;
+  skos:prefLabel "Bedachungen"@de ;
+  skos:definition "Pitched roof coverings of tiles, slate, and shingles, including battens."@en ;
+  skos:definition "Steildachdeckungen aus Ziegeln, Schiefer und Schindeln inklusive Lattung."@de ;
+  dcterms:identifier "roofing" .
+
+:TRADE-SHEET-METAL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-SHEET-METAL" ;
+  skos:prefLabel "Sheet metal works"@en ;
+  skos:prefLabel "Spenglerarbeiten"@de ;
+  skos:definition "Metal sheet roofs and facades, flashings, and gutters."@en ;
+  skos:definition "Metallblechdächer und -fassaden, Anschlussbleche und Rinnen."@de ;
+  dcterms:identifier "sheet-metal" .
+
+:TRADE-LANDSCAPING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-LANDSCAPING" ;
+  skos:prefLabel "Landscaping"@en ;
+  skos:prefLabel "Gärtnerarbeiten"@de ;
+  skos:definition "Substrate and planting, including green roofs."@en ;
+  skos:definition "Substrat und Bepflanzung, auch auf begrünten Dächern."@de ;
+  dcterms:identifier "landscaping" .
+
+:TRADE-SOLAR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-SOLAR" ;
+  skos:prefLabel "Solar installation"@en ;
+  skos:prefLabel "Solarinstallation"@de ;
+  skos:definition "Mounting and connecting photovoltaic modules."@en ;
+  skos:definition "Montage und Anschluss von Photovoltaikmodulen."@de ;
+  dcterms:identifier "solar" .
+
+:TRADE-PLASTERING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-PLASTERING" ;
+  skos:prefLabel "Plastering"@en ;
+  skos:prefLabel "Gipser- und Verputzarbeiten"@de ;
+  skos:definition "Interior plaster, exterior render, and ETICS."@en ;
+  skos:definition "Innenputz, Aussenputz und verputzte Aussenwärmedämmung."@de ;
+  dcterms:identifier "plastering" .
+
+:TRADE-PAINTING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-PAINTING" ;
+  skos:prefLabel "Painting and decorating"@en ;
+  skos:prefLabel "Maler- und Tapezierarbeiten"@de ;
+  skos:definition "Paints, coatings, wallpaper, and bonded wall coverings."@en ;
+  skos:definition "Anstriche, Beschichtungen, Tapeten und geklebte Wandbeläge."@de ;
+  dcterms:identifier "painting" .
+
+:TRADE-SCREED a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-SCREED" ;
+  skos:prefLabel "Screed works"@en ;
+  skos:prefLabel "Unterlagsböden"@de ;
+  skos:definition "Bonded, floating, and heated screeds including impact sound insulation."@en ;
+  skos:definition "Verbundene, schwimmende und beheizte Unterlagsböden inklusive Trittschalldämmung."@de ;
+  dcterms:identifier "screed" .
+
+:TRADE-FLOORING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-FLOORING" ;
+  skos:prefLabel "Floor coverings"@en ;
+  skos:prefLabel "Bodenbeläge"@de ;
+  skos:definition "Resilient, textile, wood, laminate, resin, and system floors."@en ;
+  skos:definition "Elastische, textile, Holz-, Laminat-, Kunstharz- und Systemböden."@de ;
+  dcterms:identifier "flooring" .
+
+:TRADE-TILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-TILING" ;
+  skos:prefLabel "Tiling"@en ;
+  skos:prefLabel "Plattenarbeiten"@de ;
+  skos:definition "Ceramic and artificial stone tiles on floors and walls."@en ;
+  skos:definition "Keramik- und Kunststeinplatten an Boden und Wand."@de ;
+  dcterms:identifier "tiling" .
+
+:TRADE-STONE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-STONE" ;
+  skos:prefLabel "Natural stone works"@en ;
+  skos:prefLabel "Natursteinarbeiten"@de ;
+  skos:definition "Natural stone floors and claddings, bonded or anchored."@en ;
+  skos:definition "Natursteinböden und -bekleidungen, geklebt oder verankert."@de ;
+  dcterms:identifier "stone" .
+
+:TRADE-CEILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-CEILING" ;
+  skos:prefLabel "Ceiling systems"@en ;
+  skos:prefLabel "Deckenbekleidungen"@de ;
+  skos:definition "Suspended and direct-fixed ceilings of metal, mineral fibre, wood, and panels."@en ;
+  skos:definition "Abgehängte und direkt befestigte Decken aus Metall, Mineralfaser, Holz und Paneelen."@de ;
+  dcterms:identifier "ceiling" .
+
+:TRADE-TEXTILE-SYSTEMS a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-TEXTILE-SYSTEMS" ;
+  skos:prefLabel "Stretch systems"@en ;
+  skos:prefLabel "Spannsysteme"@de ;
+  skos:definition "Stretched fabric walls and stretch membrane ceilings."@en ;
+  skos:definition "Gespannte Stoffwände und Spanndecken."@de ;
+  dcterms:identifier "textile-systems" .
+
+:TRADE-JOINERY a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-JOINERY" ;
+  skos:prefLabel "Joinery"@en ;
+  skos:prefLabel "Schreinerarbeiten"@de ;
+  skos:definition "Wood doors, wood panels, and built-in wood components."@en ;
+  skos:definition "Holztüren, Holzpaneele und eingebaute Holzteile."@de ;
+  dcterms:identifier "joinery" .
+
+:TRADE-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-WINDOW" ;
+  skos:prefLabel "Window installation"@en ;
+  skos:prefLabel "Fensterbau"@de ;
+  skos:definition "Manufacturing and installing windows and roof windows."@en ;
+  skos:definition "Herstellung und Einbau von Fenstern und Dachfenstern."@de ;
+  dcterms:identifier "window" .
+
+:TRADE-GLAZING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-GLAZING" ;
+  skos:prefLabel "Glazing"@en ;
+  skos:prefLabel "Glaserarbeiten"@de ;
+  skos:definition "Glass doors, glass railings, and structural glazing."@en ;
+  skos:definition "Glastüren, Glasgeländer und tragende Verglasungen."@de ;
+  dcterms:identifier "glazing" .
+
+:TRADE-REFRIGERATION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-REFRIGERATION" ;
+  skos:prefLabel "Refrigeration"@en ;
+  skos:prefLabel "Kältetechnik"@de ;
+  skos:definition "Refrigerant circuits of chillers, heat pumps, and split units, including leak testing and refrigerant handling."@en ;
+  skos:definition "Kältemittelkreisläufe von Kältemaschinen, Wärmepumpen und Split-Geräten inklusive Dichtheitsprüfung und Kältemittelhandhabung."@de ;
+  dcterms:identifier "refrigeration" .
+
+:TRADE-SPRINKLER a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-SPRINKLER" ;
+  skos:prefLabel "Sprinkler and fire-fighting water systems"@en ;
+  skos:prefLabel "Sprinkler- und Löschwasseranlagen"@de ;
+  skos:definition "Sprinkler networks, fire pumps, hose reels, and wet or dry risers."@en ;
+  skos:definition "Sprinklernetze, Löschwasserpumpen, Wandhydranten sowie nasse und trockene Steigleitungen."@de ;
+  dcterms:identifier "sprinkler" .
+
+:TRADE-BUILDING-AUTOMATION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-BUILDING-AUTOMATION" ;
+  skos:prefLabel "Building automation"@en ;
+  skos:prefLabel "Gebäudeautomation"@de ;
+  skos:definition "Control panels, field devices, bus wiring, programming, and data point testing of building services."@en ;
+  skos:definition "Schaltschränke, Feldgeräte, Busverkabelung, Programmierung und Datenpunkttests der Gebäudetechnik."@de ;
+  dcterms:identifier "building-automation" .
+
+:TRADE-TELECOMMUNICATIONS a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-TELECOMMUNICATIONS" ;
+  skos:prefLabel "Telecommunications and data networks"@en ;
+  skos:prefLabel "Kommunikations- und Datennetze"@de ;
+  skos:definition "Structured cabling, racks, active network components, and link certification."@en ;
+  skos:definition "Universelle Kommunikationsverkabelung, Racks, aktive Netzwerkkomponenten und Messung der Übertragungsstrecken."@de ;
+  dcterms:identifier "telecommunications" .
+
+:TRADE-FIRE-ALARM a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-FIRE-ALARM" ;
+  skos:prefLabel "Fire detection and alarm"@en ;
+  skos:prefLabel "Brandmeldeanlagen"@de ;
+  skos:definition "Fire detectors, alarm devices, detector lines, and fire alarm control panels."@en ;
+  skos:definition "Brandmelder, Alarmgeber, Meldelinien und Brandmeldezentralen."@de ;
+  dcterms:identifier "fire-alarm" .
+
+:TRADE-RIGGING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TRADE-RIGGING" ;
+  skos:prefLabel "Rigging and heavy lifting"@en ;
+  skos:prefLabel "Einbringung und Schwertransport"@de ;
+  skos:definition "Bringing heavy plant into the building and setting it on its base."@en ;
+  skos:definition "Einbringen schwerer Anlagen ins Gebäude und Absetzen auf dem Sockel."@de ;
+  dcterms:identifier "rigging" .

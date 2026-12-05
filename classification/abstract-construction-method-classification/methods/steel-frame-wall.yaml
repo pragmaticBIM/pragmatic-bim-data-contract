@@ -1,0 +1,126 @@
+id: method/steel-frame-wall
+label:
+  en: Steel frame wall
+  de: Stahlskelettwand
+  fr: Mur à ossature acier
+  it: Parete a telaio in acciaio
+definition:
+  en: Wall with a primary steel frame erected on anchors, fire-protected, then infilled, insulated, and sheathed.
+  de: Wand mit primärem Stahltragwerk auf Ankern montiert, brandgeschützt, anschliessend ausgefacht, gedämmt und beplankt.
+  fr: Mur avec ossature primaire en acier montée sur ancrages, protégée au feu, puis remplie, isolée et plaquée.
+  it: Parete con telaio primario in acciaio montato su ancoraggi, protetto al fuoco, poi tamponato, isolato e rivestito.
+product: product/swp-steel
+trade: steel
+result:
+  - element/architecture-wall-exterior
+  - element/architecture-wall-interior-loadbearing
+
+steps:
+  - id: anchors
+    label:
+      en: Anchors and base plates
+      de: Anker und Fussplatten
+      fr: Ancrages et plaques de base
+      it: Ancoraggi e piastre di base
+    requires: [support-ready]
+    trades: [surveying]
+    produces: [anchors-set]
+    checklist:
+      - en: Anchor bolts positioned from the model grid
+        de: Ankerschrauben gemäss Modellraster gesetzt
+        fr: Boulons d'ancrage positionnés selon la grille du modèle
+        it: Bulloni di ancoraggio posizionati secondo la griglia del modello
+      - en: Base plates levelled and grouted
+        de: Fussplatten ausnivelliert und untergossen
+        fr: Plaques de base nivelées et injectées
+        it: Piastre di base livellate e iniettate
+    tolerances: [alignment, levelness]
+
+  - id: frame
+    label:
+      en: Erect frame
+      de: Tragwerk montieren
+      fr: Montage de l'ossature
+      it: Montaggio del telaio
+    requires: [anchors-set]
+    adds: [product/swp-steel]
+    produces: [frame-erected]
+    checklist:
+      - en: Members erected as in the shop drawings, bracing installed
+        de: Bauteile gemäss Werkstattplänen montiert, Verbände eingebaut
+        fr: Éléments montés selon les plans d'atelier, contreventements posés
+        it: Elementi montati secondo i disegni di officina, controventi installati
+      - en: Bolted connections tightened to the specified preload
+        de: Schraubverbindungen mit der vorgegebenen Vorspannung angezogen
+        fr: Assemblages boulonnés serrés à la précontrainte prescrite
+        it: Collegamenti bullonati serrati alla pretensione prescritta
+      - en: Corrosion protection touched up after erection
+        de: Korrosionsschutz nach der Montage ausgebessert
+        fr: Protection anticorrosion reprise après montage
+        it: Protezione anticorrosione ripristinata dopo il montaggio
+    tolerances: [verticality, alignment]
+    hold_point:
+      en: Connections inspected before infill starts
+      de: Verbindungen vor Beginn der Ausfachung abgenommen
+      fr: Assemblages réceptionnés avant début du remplissage
+      it: Collegamenti collaudati prima dell'inizio del tamponamento
+    meets: [requirement/sia-263]
+
+  - id: fire-protection
+    label:
+      en: Fire protection of steel
+      de: Brandschutz Stahl
+      fr: Protection incendie de l'acier
+      it: Protezione antincendio dell'acciaio
+    requires: [frame-erected]
+    trades: [fire-protection]
+    produces: [frame-protected]
+    checklist:
+      - en: Intumescent coating or board encasement to the specified rating
+        de: Dämmschichtbildner oder Plattenbekleidung gemäss geforderter Feuerwiderstandsklasse
+        fr: Peinture intumescente ou habillage en plaques selon la classe de résistance au feu
+        it: Vernice intumescente o rivestimento in lastre secondo la classe di resistenza al fuoco
+      - en: Coating thickness measured and recorded
+        de: Schichtdicke gemessen und protokolliert
+        fr: Épaisseur de couche mesurée et consignée
+        it: Spessore dello strato misurato e verbalizzato
+    meets: [requirement/vkf-15-15]
+
+  - id: infill
+    label:
+      en: Infill and insulation
+      de: Ausfachung und Dämmung
+      fr: Remplissage et isolation
+      it: Tamponamento e isolamento
+    requires: [frame-protected]
+    trades: [insulation]
+    produces: [infill-installed]
+    checklist:
+      - en: Infill and insulation fitted without gaps
+        de: Ausfachung und Dämmung fugenlos eingebaut
+        fr: Remplissage et isolation posés sans joints
+        it: Tamponamento e isolamento posati senza interstizi
+      - en: Thermal breaks at the frame where specified
+        de: Thermische Trennung am Tragwerk wo vorgegeben
+        fr: Coupure thermique à l'ossature où prescrit
+        it: Taglio termico al telaio dove prescritto
+
+  - id: sheathing
+    label:
+      en: Sheathing and membranes
+      de: Beplankung und Bahnen
+      fr: Plaquage et membranes
+      it: Rivestimento e membrane
+    requires: [infill-installed]
+    produces: [wall-closed]
+    checklist:
+      - en: Sheathing boards fixed at the specified spacing
+        de: Beplankung im vorgegebenen Raster befestigt
+        fr: Plaques fixées selon le maillage prescrit
+        it: Lastre fissate secondo la maglia prescritta
+      - en: Vapour control and wind barrier lapped and taped
+        de: Dampfbremse und Winddichtung überlappt und verklebt
+        fr: Pare-vapeur et étanchéité au vent chevauchés et collés
+        it: Frenovapore e barriera al vento sovrapposti e nastrati
+    tolerances: [flatness]
+    meets: [requirement/sia-180]

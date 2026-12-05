@@ -1,0 +1,116 @@
+id: method/rammed-earth-wall
+label:
+  en: Rammed earth wall
+  de: Stampflehmwand
+  fr: Mur en pisé
+  it: Parete in terra battuta
+definition:
+  en: Wall of earth compacted in layers in formwork on site, built on a raised base and protected from rain until dry.
+  de: Wand aus vor Ort lagenweise in Schalung verdichtetem Lehm, auf erhöhtem Sockel erstellt und bis zur Austrocknung vor Regen geschützt.
+  fr: Mur en terre compactée par couches en coffrage sur chantier, construit sur socle surélevé et protégé de la pluie jusqu'au séchage.
+  it: Parete in terra compressa a strati in cassero in cantiere, costruita su zoccolo rialzato e protetta dalla pioggia fino all'asciugatura.
+product: product/swp-rammed-earth
+trade: earth-construction
+result:
+  - element/architecture-wall-exterior
+  - element/architecture-wall-interior-loadbearing
+
+steps:
+  - id: base
+    label:
+      en: Base
+      de: Sockel
+      fr: Socle
+      it: Zoccolo
+    requires: [support-ready]
+    trades: [surveying]
+    produces: [base-ready]
+    checklist:
+      - en: Splash-protection base high enough above finished ground
+        de: Spritzwassersockel ausreichend hoch über fertigem Terrain
+        fr: Socle anti-éclaboussures suffisamment haut au-dessus du terrain fini
+        it: Zoccolo antischizzi abbastanza alto sopra il terreno finito
+      - en: Damp-proof course laid on the base
+        de: Feuchtesperre auf dem Sockel verlegt
+        fr: Couche d'étanchéité posée sur le socle
+        it: Strato impermeabile posato sullo zoccolo
+    tolerances: [levelness, alignment]
+
+  - id: mix-approval
+    label:
+      en: Mix approval
+      de: Mischungsfreigabe
+      fr: Approbation du mélange
+      it: Approvazione della miscela
+    requires: [base-ready]
+    adds: [product/swp-rammed-earth]
+    produces: [mix-approved]
+    checklist:
+      - en: Earth grading and moisture content tested
+        de: Kornverteilung und Wassergehalt des Lehms geprüft
+        fr: Granulométrie et teneur en eau de la terre contrôlées
+        it: Granulometria e contenuto d'acqua della terra verificati
+      - en: Test blocks made from the approved mix
+        de: Probekörper aus der freigegebenen Mischung hergestellt
+        fr: Éprouvettes fabriquées avec le mélange approuvé
+        it: Provini realizzati con la miscela approvata
+    hold_point:
+      en: Mix approved by test before ramming starts
+      de: Mischung vor Beginn des Stampfens durch Prüfung freigegeben
+      fr: Mélange approuvé par essai avant le début du pilonnage
+      it: Miscela approvata mediante prova prima dell'inizio della battitura
+
+  - id: formwork
+    label:
+      en: Formwork
+      de: Schalung
+      fr: Coffrage
+      it: Cassero
+    requires: [mix-approved]
+    trades: [formwork]
+    produces: [formwork-set]
+    checklist:
+      - en: Formwork braced to resist ramming pressure
+        de: Schalung gegen Stampfdruck ausgesteift
+        fr: Coffrage contreventé pour résister à la pression de pilonnage
+        it: Cassero irrigidito per resistere alla pressione di battitura
+    tolerances: [verticality, dimension]
+
+  - id: ramming
+    label:
+      en: Ramming
+      de: Stampfen
+      fr: Pilonnage
+      it: Battitura
+    requires: [formwork-set]
+    adds: [element/architecture-opening-void]
+    produces: [wall-rammed]
+    checklist:
+      - en: Layers placed at the specified loose thickness and compacted
+        de: Lagen in vorgegebener Schütthöhe eingebracht und verdichtet
+        fr: Couches placées à l'épaisseur en vrac prescrite et compactées
+        it: Strati posti allo spessore sfuso prescritto e compattati
+      - en: Lintels and inserts placed at openings as in the model
+        de: Stürze und Einlagen an Öffnungen gemäss Modell gesetzt
+        fr: Linteaux et inserts posés aux ouvertures selon le modèle
+        it: Architravi e inserti posti alle aperture secondo il modello
+    tolerances: [opening-position]
+
+  - id: strike-and-protect
+    label:
+      en: Strike and protect
+      de: Ausschalen und Schützen
+      fr: Décoffrage et protection
+      it: Scasseratura e protezione
+    requires: [wall-rammed]
+    produces: [wall-complete]
+    checklist:
+      - en: Formwork struck without damaging edges
+        de: Ohne Kantenbeschädigung ausgeschalt
+        fr: Décoffrage sans endommager les arêtes
+        it: Scasseratura senza danneggiare gli spigoli
+      - en: Wall protected from rain and frost until dry
+        de: Wand bis zur Austrocknung vor Regen und Frost geschützt
+        fr: Mur protégé de la pluie et du gel jusqu'au séchage
+        it: Parete protetta da pioggia e gelo fino all'asciugatura
+    tolerances: [flatness]

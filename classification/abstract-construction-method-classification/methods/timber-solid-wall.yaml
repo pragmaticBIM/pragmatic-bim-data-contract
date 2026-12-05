@@ -1,0 +1,128 @@
+id: method/timber-solid-wall
+label:
+  en: Solid timber wall
+  de: Holzmassivwand
+  fr: Mur en bois massif
+  it: Parete in legno massiccio
+definition:
+  en: Wall of cross- or dowel-laminated timber panels set by crane, connected with metal fasteners, and sealed airtight at the joints.
+  de: Wand aus Brettsperrholz- oder Brettstapelelementen, per Kran versetzt, mit Stahlverbindern verbunden und an den Stössen luftdicht abgeklebt.
+  fr: Mur en panneaux de bois lamellé-croisé ou empilé, posés à la grue, reliés par connecteurs métalliques et joints collés étanches à l'air.
+  it: Parete in pannelli di legno lamellare a strati incrociati o a listelli, posati a gru, collegati con connettori metallici e giunti nastrati a tenuta d'aria.
+product: product/swp-timber-solid
+trade: timber
+result:
+  - element/architecture-wall-exterior
+  - element/architecture-wall-interior-loadbearing
+
+steps:
+  - id: sill
+    label:
+      en: Sill and levelling strip
+      de: Schwelle und Ausgleich
+      fr: Sole et bande de nivellement
+      it: Travetta di base e livellamento
+    requires: [support-ready]
+    trades: [surveying]
+    produces: [sill-ready]
+    checklist:
+      - en: Levelling strip or sill on a damp-proof layer
+        de: Ausgleichsschwelle auf Feuchtesperre
+        fr: Sole de nivellement sur couche d'étanchéité
+        it: Travetta di livellamento su strato impermeabile
+      - en: Bearing level checked along the full wall length
+        de: Auflagerhöhe über die gesamte Wandlänge geprüft
+        fr: Hauteur d'appui contrôlée sur toute la longueur du mur
+        it: Quota d'appoggio verificata su tutta la lunghezza della parete
+    tolerances: [levelness, alignment]
+
+  - id: erect
+    label:
+      en: Erect panels
+      de: Elemente versetzen
+      fr: Pose des éléments
+      it: Posizionamento elementi
+    requires: [sill-ready]
+    adds: [product/swp-timber-solid]
+    produces: [panels-set]
+    checklist:
+      - en: Panels protected from rain during erection
+        de: Elemente während der Montage vor Regen geschützt
+        fr: Éléments protégés de la pluie pendant le montage
+        it: Elementi protetti dalla pioggia durante il montaggio
+      - en: Timber moisture content checked on delivery
+        de: Holzfeuchte bei Anlieferung geprüft
+        fr: Humidité du bois contrôlée à la livraison
+        it: Umidità del legno verificata alla consegna
+      - en: Panels braced until connected
+        de: Elemente bis zum Verbinden abgestützt
+        fr: Éléments étayés jusqu'au raccordement
+        it: Elementi puntellati fino al collegamento
+    tolerances: [verticality, alignment]
+
+  - id: connect
+    label:
+      en: Connect
+      de: Verbinden
+      fr: Raccordement
+      it: Collegamento
+    requires: [panels-set]
+    produces: [panels-connected]
+    checklist:
+      - en: Angle brackets, screws, and hold-downs placed as in the structural detail
+        de: Winkelverbinder, Schrauben und Zuganker gemäss Tragwerksdetail gesetzt
+        fr: Équerres, vis et ancrages de traction posés selon le détail structurel
+        it: Squadrette, viti e tiranti posti secondo il dettaglio strutturale
+    hold_point:
+      en: Connections inspected before bracing is removed
+      de: Verbindungen vor dem Entfernen der Abstützungen abgenommen
+      fr: Raccordements réceptionnés avant retrait des étais
+      it: Collegamenti collaudati prima della rimozione dei puntelli
+    meets: [requirement/sia-265]
+
+  - id: joints
+    label:
+      en: Airtight joints
+      de: Luftdichte Stösse
+      fr: Joints étanches à l'air
+      it: Giunti a tenuta d'aria
+    requires: [panels-connected]
+    produces: [joints-sealed]
+    checklist:
+      - en: Panel joints and connections to the slab taped or sealed airtight
+        de: Elementstösse und Deckenanschlüsse luftdicht abgeklebt bzw. abgedichtet
+        fr: Joints d'éléments et raccordements à la dalle collés ou étanchés à l'air
+        it: Giunti di elementi e raccordi a soletta nastrati o impermeabilizzati a tenuta d'aria
+    tolerances: [joint-width]
+    meets: [requirement/sia-180]
+
+  - id: services
+    label:
+      en: Services
+      de: Installationen
+      fr: Installations
+      it: Impianti
+    requires: [joints-sealed]
+    trades: [electrical, plumbing]
+    produces: [services-installed]
+    checklist:
+      - en: Cut-outs only at modelled or approved positions
+        de: Ausfräsungen nur an modellierten oder freigegebenen Stellen
+        fr: Évidements uniquement aux positions du modèle ou approuvées
+        it: Fresature solo alle posizioni del modello o approvate
+      - en: No cutting of structural panels without engineer approval
+        de: Keine Schwächung tragender Elemente ohne Freigabe des Tragwerksplaners
+        fr: Pas d'affaiblissement d'éléments porteurs sans accord de l'ingénieur civil
+        it: Nessun indebolimento di elementi portanti senza approvazione dell'ingegnere strutturista
+
+  - id: firestop
+    label:
+      en: Firestop
+      de: Brandschutzabschottung
+      fr: Calfeutrement coupe-feu
+      it: Sigillatura antincendio
+    requires: [services-installed]
+    trades: [fire-protection]
+    adds: [element/architecture-fire-acoustic-seal]
+    produces: [penetrations-sealed]
+    meets: [requirement/vkf-15-15]

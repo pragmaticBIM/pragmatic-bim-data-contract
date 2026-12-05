@@ -1,0 +1,144 @@
+id: method/curtain-wall-stick
+label:
+  en: Stick curtain wall
+  de: Pfosten-Riegel-Fassade
+  fr: Façade poteaux-traverses
+  it: Facciata montanti-traversi
+definition:
+  en: Curtain wall of mullions and transoms assembled on site on brackets at the slab edges, glazed and sealed in place.
+  de: Vorhangfassade aus Pfosten und Riegeln, vor Ort auf Konsolen an den Deckenrändern montiert, verglast und abgedichtet.
+  fr: Mur-rideau en poteaux et traverses monté sur chantier sur consoles aux rives de dalle, vitrage et étanchéité en place.
+  it: Facciata continua in montanti e traversi montata in cantiere su mensole ai bordi di soletta, vetrata e impermeabilizzata in opera.
+product: product/swp-curtain-wall-stick
+trade: facade
+result: element/architecture-wall-exterior
+
+steps:
+  - id: anchors
+    label:
+      en: Brackets
+      de: Konsolen
+      fr: Consoles
+      it: Mensole
+    requires: [primary-structure-complete]
+    trades: [surveying]
+    produces: [anchors-set]
+    checklist:
+      - en: Slab edges surveyed against the facade grid
+        de: Deckenränder gegen das Fassadenraster eingemessen
+        fr: Rives de dalle implantées par rapport à la grille de façade
+        it: Bordi di soletta tracciati rispetto alla griglia di facciata
+      - en: Brackets set with fixed and sliding points as designed
+        de: Konsolen mit Fest- und Gleitpunkten gemäss Planung gesetzt
+        fr: Consoles posées avec points fixes et glissants selon le projet
+        it: Mensole poste con punti fissi e scorrevoli secondo il progetto
+    tolerances: [alignment, levelness]
+
+  - id: frame
+    label:
+      en: Mullions and transoms
+      de: Pfosten und Riegel
+      fr: Poteaux et traverses
+      it: Montanti e traversi
+    requires: [anchors-set]
+    adds: [product/swp-curtain-wall-stick]
+    produces: [frame-erected]
+    checklist:
+      - en: Mullions hung on the brackets, expansion joints open
+        de: Pfosten an den Konsolen eingehängt, Dehnstösse offen
+        fr: Poteaux accrochés aux consoles, joints de dilatation ouverts
+        it: Montanti agganciati alle mensole, giunti di dilatazione aperti
+      - en: Transoms connected and rebate drainage continuous
+        de: Riegel angeschlossen, Falzentwässerung durchgängig
+        fr: Traverses raccordées, drainage de feuillure continu
+        it: Traversi collegati, drenaggio della battuta continuo
+    tolerances: [verticality, alignment]
+
+  - id: membranes
+    label:
+      en: Connection membranes
+      de: Anschlussfolien
+      fr: Membranes de raccordement
+      it: Membrane di raccordo
+    requires: [frame-erected]
+    produces: [frame-sealed]
+    checklist:
+      - en: Membranes to the structure lapped and bonded airtight and watertight
+        de: Anschlussfolien an den Rohbau überlappt, luft- und wasserdicht verklebt
+        fr: Membranes au gros œuvre chevauchées, collées étanches à l'air et à l'eau
+        it: Membrane al grezzo sovrapposte, nastrate a tenuta d'aria e d'acqua
+    meets: [requirement/sia-329]
+
+  - id: infill
+    label:
+      en: Glazing and infill panels
+      de: Verglasung und Füllungen
+      fr: Vitrage et remplissages
+      it: Vetrata e tamponamenti
+    requires: [frame-sealed]
+    adds: [element/architecture-window-exterior]
+    produces: [infill-installed]
+    checklist:
+      - en: Glazing units set on setting blocks
+        de: Isolierglas auf Verglasungsklötzen gesetzt
+        fr: Vitrages isolants posés sur cales de vitrage
+        it: Vetri isolanti posati su blocchetti di posa
+      - en: Gaskets continuous at corners
+        de: Dichtungen an Ecken geschlossen
+        fr: Joints continus aux angles
+        it: Guarnizioni continue agli angoli
+      - en: Opening vents installed and adjusted
+        de: Öffnungsflügel eingebaut und justiert
+        fr: Ouvrants posés et réglés
+        it: Ante apribili montate e regolate
+    tolerances: [joint-width]
+
+  - id: pressure-plates
+    label:
+      en: Pressure plates and caps
+      de: Pressleisten und Deckschalen
+      fr: Profilés de pression et coiffes
+      it: Pressori e coperture
+    requires: [infill-installed]
+    produces: [facade-closed]
+    checklist:
+      - en: Pressure plates tightened to the specified torque
+        de: Pressleisten mit dem vorgegebenen Drehmoment angezogen
+        fr: Profilés de pression serrés au couple prescrit
+        it: Pressori serrati alla coppia prescritta
+      - en: Cover caps fitted
+        de: Deckschalen aufgeclipst
+        fr: Coiffes clipsées
+        it: Coperture agganciate
+
+  - id: slab-edge-firestop
+    label:
+      en: Slab edge firestop
+      de: Brandschutz Deckenrand
+      fr: Calfeutrement coupe-feu en rive de dalle
+      it: Sigillatura antincendio al bordo soletta
+    requires: [facade-closed]
+    trades: [fire-protection]
+    adds: [element/architecture-fire-acoustic-seal]
+    produces: [slab-edge-sealed]
+    checklist:
+      - en: Gap between slab edge and facade closed with rated firestop
+        de: Fuge zwischen Deckenrand und Fassade mit klassifizierter Abschottung geschlossen
+        fr: Joint entre rive de dalle et façade fermé avec cloisonnement classé
+        it: Giunto tra bordo soletta e facciata chiuso con compartimentazione classificata
+    meets: [requirement/vkf-15-15]
+
+  - id: water-test
+    label:
+      en: Water test
+      de: Wasserdichtheitsprüfung
+      fr: Essai d'étanchéité à l'eau
+      it: Prova di impermeabilità all'acqua
+    requires: [slab-edge-sealed]
+    produces: [facade-complete]
+    hold_point:
+      en: Water test on a reference area passed before release
+      de: Wasserdichtheitsprüfung an einer Referenzfläche vor Freigabe bestanden
+      fr: Essai d'étanchéité à l'eau sur une surface de référence réussi avant libération
+      it: Prova di impermeabilità su una superficie di riferimento superata prima del rilascio
+    meets: [requirement/sia-329]

@@ -22,6 +22,8 @@ SCHEME_IRI_PREFIXES = {
     "BMP-": "https://pragmaticbim.ch/c/beam-product/",
     "SRP-": "https://pragmaticbim.ch/c/stair-product/",
     "RAP-": "https://pragmaticbim.ch/c/railing-product/",
+    "MUP-": "https://pragmaticbim.ch/c/mep-unit-product/",
+    "MTP-": "https://pragmaticbim.ch/c/mep-terminal-product/",
 }
 
 

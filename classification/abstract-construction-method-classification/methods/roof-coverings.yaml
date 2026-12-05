@@ -1,0 +1,714 @@
+# Construction methods for roof covering products (RCP-*).
+
+templates:
+  vapour-control: &vapour-control
+    id: vapour-control
+    label:
+      en: Vapour control layer
+      de: Dampfbremse
+      fr: Frein vapeur
+      it: Freno al vapore
+    requires: [roof-structure-complete]
+    trades: [waterproofing]
+    produces: [vapour-control-laid]
+    checklist:
+      - en: Deck clean and dry, primer applied
+        de: Untergrund sauber und trocken, Voranstrich aufgetragen
+        fr: Support propre et sec, primaire appliqué
+        it: Supporto pulito e asciutto, primer applicato
+      - en: Vapour control layer sealed at upstands and penetrations
+        de: Dampfbremse an Aufbordungen und Durchdringungen angeschlossen
+        fr: Frein vapeur raccordé aux relevés et pénétrations
+        it: Freno al vapore collegato a risvolti e penetrazioni
+
+  flat-insulation: &flat-insulation
+    id: insulation
+    label:
+      en: Insulation to falls
+      de: Gefälledämmung
+      fr: Isolation en pente
+      it: Isolamento in pendenza
+    requires: [vapour-control-laid]
+    trades: [insulation]
+    produces: [insulation-laid]
+    checklist:
+      - en: Tapered insulation laid as in the falls plan towards outlets
+        de: Gefälledämmung gemäss Gefälleplan zu den Abläufen verlegt
+        fr: Isolation en pente posée selon le plan de pentes vers les évacuations
+        it: Isolamento in pendenza posato secondo il piano delle pendenze verso gli scarichi
+      - en: Boards laid tight with offset joints
+        de: Platten dicht und mit versetzten Fugen verlegt
+        fr: Panneaux posés jointifs avec joints décalés
+        it: Pannelli posati a contatto con giunti sfalsati
+    tolerances: [slope]
+
+  drainage: &drainage
+    id: drainage
+    label:
+      en: Outlets and overflows
+      de: Abläufe und Notüberläufe
+      fr: Évacuations et trop-pleins
+      it: Scarichi e sfioratori
+    trades: [plumbing, sheet-metal]
+    adds: [element/architecture-roof-drainage, element/architecture-roof-overflow]
+    produces: [outlets-installed]
+    checklist:
+      - en: Outlets at the low points, overflows at the modelled height
+        de: Abläufe an den Tiefpunkten, Notüberläufe auf modellierter Höhe
+        fr: Évacuations aux points bas, trop-pleins à la hauteur du modèle
+        it: Scarichi ai punti bassi, sfioratori all'altezza del modello
+      - en: Outlet flanges sealed into the waterproofing
+        de: Ablaufflansche in die Abdichtung eingebunden
+        fr: Brides d'évacuation intégrées dans l'étanchéité
+        it: Flange di scarico incorporate nell'impermeabilizzazione
+
+  flood-test: &flood-test
+    id: flood-test
+    label:
+      en: Watertightness test
+      de: Dichtheitsprüfung
+      fr: Essai d'étanchéité
+      it: Prova di tenuta
+    requires: [outlets-installed]
+    produces: [waterproofing-accepted]
+    checklist:
+      - en: Upstands at least at the specified height above finished surface
+        de: Aufbordungen mindestens auf vorgegebener Höhe über Fertigbelag
+        fr: Relevés au moins à la hauteur prescrite au-dessus de la surface finie
+        it: Risvolti almeno all'altezza prescritta sopra la superficie finita
+    hold_point:
+      en: Flood or spark test passed before protection layers are placed
+      de: Flutungs- oder Funkenprüfung vor dem Einbau der Schutzschichten bestanden
+      fr: Essai d'inondation ou à l'étincelle réussi avant la pose des couches de protection
+      it: Prova di allagamento o a scintilla superata prima della posa degli strati di protezione
+    meets: [requirement/sia-271]
+
+  protection: &protection
+    id: protection
+    label:
+      en: Protection layer
+      de: Schutzschicht
+      fr: Couche de protection
+      it: Strato di protezione
+    requires: [waterproofing-accepted]
+    produces: [roof-complete]
+    checklist:
+      - en: Protection fleece and gravel or paving placed as specified
+        de: Schutzvlies und Kies bzw. Plattenbelag gemäss Vorgabe eingebracht
+        fr: Voile de protection et graviers ou dallage posés selon prescription
+        it: Vello di protezione e ghiaia o pavimentazione posati secondo progetto
+
+  green-build-up: &green-build-up
+    id: green-layers
+    label:
+      en: Drainage and filter layers
+      de: Drän- und Filterschicht
+      fr: Couches de drainage et de filtration
+      it: Strati di drenaggio e filtrazione
+    requires: [waterproofing-accepted]
+    trades: [landscaping]
+    produces: [green-layers-laid]
+    checklist:
+      - en: Protection mat, drainage layer, and filter fleece laid
+        de: Schutzmatte, Dränschicht und Filtervlies verlegt
+        fr: Natte de protection, couche de drainage et voile filtrant posés
+        it: Materassino di protezione, strato di drenaggio e vello filtrante posati
+      - en: Gravel strips at edges, outlets, and upstands
+        de: Kiesstreifen an Rändern, Abläufen und Aufbordungen
+        fr: Bandes de gravier aux rives, évacuations et relevés
+        it: Fasce di ghiaia ai bordi, scarichi e risvolti
+
+  underlay: &underlay
+    id: underlay
+    label:
+      en: Underlay and counter-battens
+      de: Unterdach und Konterlattung
+      fr: Sous-toiture et contre-lattage
+      it: Sottotetto e controlistellatura
+    requires: [roof-structure-complete]
+    produces: [underlay-laid]
+    checklist:
+      - en: Underlay laid with laps and taped at penetrations
+        de: Unterdach mit Überlappungen verlegt, an Durchdringungen abgeklebt
+        fr: Sous-toiture posée avec chevauchements et collée aux pénétrations
+        it: Sottotetto posato con sormonti e nastrato alle penetrazioni
+      - en: Counter-battens fixed, ventilation openings at eaves and ridge
+        de: Konterlatten befestigt, Lüftungsöffnungen an Traufe und First
+        fr: Contre-lattes fixées, ouvertures de ventilation à l'égout et au faîte
+        it: Controlistelli fissati, aperture di ventilazione a gronda e colmo
+    meets: [requirement/sia-232-1]
+
+  battens: &battens
+    id: battens
+    label:
+      en: Battens
+      de: Lattung
+      fr: Lattage
+      it: Listellatura
+    requires: [underlay-laid]
+    produces: [battens-fixed]
+    checklist:
+      - en: Battens fixed at the gauge of the covering
+        de: Latten im Lattmass der Eindeckung befestigt
+        fr: Lattes fixées au pas de la couverture
+        it: Listelli fissati al passo della copertura
+    tolerances: [alignment]
+
+  flashings: &flashings
+    id: flashings
+    label:
+      en: Flashings and gutters
+      de: Anschlussbleche und Rinnen
+      fr: Solins et gouttières
+      it: Lamierini di raccordo e grondaie
+    requires: [covering-laid]
+    trades: [sheet-metal]
+    adds: [element/architecture-roof-drainage]
+    produces: [roof-complete]
+    checklist:
+      - en: Eaves, verge, ridge, and penetration flashings fitted
+        de: Trauf-, Ort-, First- und Durchdringungsbleche montiert
+        fr: Solins d'égout, de rive, de faîte et de pénétrations montés
+        it: Lamierini di gronda, di riva, di colmo e di penetrazione montati
+      - en: Gutters hung to fall, downpipes connected
+        de: Rinnen im Gefälle, Fallrohre angeschlossen
+        fr: Gouttières posées en pente, descentes raccordées
+        it: Grondaie montate in pendenza, pluviali collegati
+    tolerances: [slope]
+
+  pv-electrical: &pv-electrical
+    id: connect
+    label:
+      en: Electrical connection
+      de: Elektrischer Anschluss
+      fr: Raccordement électrique
+      it: Collegamento elettrico
+    trades: [electrical]
+    produces: [pv-connected]
+    checklist:
+      - en: Strings connected to the inverter, earthing and surge protection installed
+        de: Strings am Wechselrichter angeschlossen, Erdung und Überspannungsschutz eingebaut
+        fr: Strings raccordés à l'onduleur, mise à la terre et protection contre les surtensions installées
+        it: Stringhe collegate all'inverter, messa a terra e protezione da sovratensioni installate
+    hold_point:
+      en: Electrical inspection and string measurement before commissioning
+      de: Elektrokontrolle und Stringmessung vor der Inbetriebnahme
+      fr: Contrôle électrique et mesure des strings avant la mise en service
+      it: Controllo elettrico e misura delle stringhe prima della messa in servizio
+
+methods:
+  - id: method/flat-roof-bitumen
+    label:
+      en: Bitumen flat roof
+      de: Bitumen-Flachdach
+      fr: Toiture plate bitume
+      it: Tetto piano bituminoso
+    definition:
+      en: Warm flat roof with vapour control, tapered insulation, and two layers of torch-applied bitumen membrane.
+      de: Warmdach mit Dampfbremse, Gefälledämmung und zweilagiger geflämmter Bitumenabdichtung.
+      fr: Toiture chaude avec frein vapeur, isolation en pente et étanchéité bitume bicouche soudée à la flamme.
+      it: Tetto caldo con freno al vapore, isolamento in pendenza e impermeabilizzazione bituminosa a due strati saldata a fiamma.
+    product: product/rcp-flat-bitumen
+    trade: waterproofing
+    result: element/architecture-slab-flat-roof
+    steps:
+      - *vapour-control
+      - *flat-insulation
+      - id: membrane
+        label:
+          en: Bitumen membrane
+          de: Bitumenabdichtung
+          fr: Étanchéité bitume
+          it: Impermeabilizzazione bituminosa
+        requires: [insulation-laid]
+        adds: [product/rcp-flat-bitumen]
+        produces: [membrane-laid]
+        checklist:
+          - en: Two layers torched with offset laps, upstands fully bonded
+            de: Zwei Lagen mit versetzten Stössen geflämmt, Aufbordungen vollflächig verklebt
+            fr: Deux couches soudées à joints décalés, relevés entièrement collés
+            it: Due strati saldati a sormonti sfalsati, risvolti interamente incollati
+      - <<: *drainage
+        requires: [membrane-laid]
+      - *flood-test
+      - *protection
+
+  - id: method/flat-roof-single-ply
+    label:
+      en: Single-ply membrane flat roof
+      de: Kunststoffbahnen-Flachdach
+      fr: Toiture plate à membrane monocouche
+      it: Tetto piano a membrana monostrato
+    definition:
+      en: Warm flat roof with a single-ply synthetic membrane, mechanically fixed or ballasted, seams hot-air welded.
+      de: Warmdach mit einlagiger Kunststoffbahn, mechanisch befestigt oder aufliegend, Nähte heissluftverschweisst.
+      fr: Toiture chaude avec membrane synthétique monocouche, fixée mécaniquement ou lestée, joints soudés à l'air chaud.
+      it: Tetto caldo con membrana sintetica monostrato, fissata meccanicamente o zavorrata, giunti saldati ad aria calda.
+    product: product/rcp-flat-single-ply
+    trade: waterproofing
+    result: element/architecture-slab-flat-roof
+    steps:
+      - *vapour-control
+      - *flat-insulation
+      - id: membrane
+        label:
+          en: Synthetic membrane
+          de: Kunststoffbahn
+          fr: Membrane synthétique
+          it: Membrana sintetica
+        requires: [insulation-laid]
+        adds: [product/rcp-flat-single-ply]
+        produces: [membrane-laid]
+        checklist:
+          - en: Fixings per the wind uplift calculation
+            de: Befestigung gemäss Windsogberechnung
+            fr: Fixations selon le calcul de soulèvement au vent
+            it: Fissaggi secondo il calcolo di aspirazione del vento
+          - en: Seams hot-air welded and probed
+            de: Nähte heissluftverschweisst und abgetastet
+            fr: Joints soudés à l'air chaud et contrôlés
+            it: Giunti saldati ad aria calda e sondati
+      - <<: *drainage
+        requires: [membrane-laid]
+      - *flood-test
+      - *protection
+
+  - id: method/flat-roof-liquid
+    label:
+      en: Liquid-applied flat roof
+      de: Flüssigkunststoff-Flachdach
+      fr: Toiture plate à étanchéité liquide
+      it: Tetto piano a impermeabilizzazione liquida
+    definition:
+      en: Flat roof waterproofed with a reinforced liquid-applied membrane, seamless at details.
+      de: Flachdach mit armierter Flüssigabdichtung, nahtlos an Details.
+      fr: Toiture plate étanchée avec membrane liquide armée, sans joints aux détails.
+      it: Tetto piano impermeabilizzato con membrana liquida armata, senza giunti ai dettagli.
+    product: product/rcp-flat-liquid
+    trade: waterproofing
+    result: element/architecture-slab-flat-roof
+    steps:
+      - *vapour-control
+      - *flat-insulation
+      - id: membrane
+        label:
+          en: Liquid membrane
+          de: Flüssigabdichtung
+          fr: Étanchéité liquide
+          it: Impermeabilizzazione liquida
+        requires: [insulation-laid]
+        adds: [product/rcp-flat-liquid]
+        produces: [membrane-laid]
+        checklist:
+          - en: Fleece embedded, total dry film thickness checked
+            de: Vlies eingebettet, Gesamttrockenschichtdicke geprüft
+            fr: Voile noyé, épaisseur totale du film sec contrôlée
+            it: Vello annegato, spessore totale del film secco controllato
+          - en: Applied within the temperature and humidity limits
+            de: Innerhalb der Temperatur- und Feuchtegrenzen aufgetragen
+            fr: Appliqué dans les limites de température et d'humidité
+            it: Applicato entro i limiti di temperatura e umidità
+      - <<: *drainage
+        requires: [membrane-laid]
+      - *flood-test
+      - *protection
+
+  - id: method/green-roof-extensive
+    label:
+      en: Extensive green roof
+      de: Extensive Dachbegrünung
+      fr: Toiture végétalisée extensive
+      it: Tetto verde estensivo
+    definition:
+      en: Flat roof with root-resistant waterproofing, thin substrate layer, and low-maintenance planting.
+      de: Flachdach mit wurzelfester Abdichtung, dünner Substratschicht und pflegearmer Bepflanzung.
+      fr: Toiture plate avec étanchéité antiraçines, couche de substrat mince et plantation peu exigeante.
+      it: Tetto piano con impermeabilizzazione antiradice, strato di substrato sottile e vegetazione a bassa manutenzione.
+    product: product/rcp-green-extensive
+    trade: waterproofing
+    result: element/architecture-slab-flat-roof
+    steps:
+      - *vapour-control
+      - *flat-insulation
+      - id: membrane
+        label:
+          en: Root-resistant membrane
+          de: Wurzelfeste Abdichtung
+          fr: Étanchéité antiraçines
+          it: Impermeabilizzazione antiradice
+        requires: [insulation-laid]
+        produces: [membrane-laid]
+        checklist:
+          - en: Membrane certified root-resistant, seams welded
+            de: Abdichtung als wurzelfest zertifiziert, Nähte verschweisst
+            fr: Étanchéité certifiée antiraçines, joints soudés
+            it: Impermeabilizzazione certificata antiradice, giunti saldati
+      - <<: *drainage
+        requires: [membrane-laid]
+      - *flood-test
+      - *green-build-up
+      - id: planting
+        label:
+          en: Substrate and planting
+          de: Substrat und Bepflanzung
+          fr: Substrat et plantation
+          it: Substrato e vegetazione
+        requires: [green-layers-laid]
+        trades: [landscaping]
+        adds: [product/rcp-green-extensive]
+        produces: [roof-complete]
+        checklist:
+          - en: Substrate at the specified depth, sedum or seed mix applied
+            de: Substrat in vorgegebener Stärke, Sedum bzw. Saatmischung ausgebracht
+            fr: Substrat à l'épaisseur prescrite, sedum ou mélange de semences appliqué
+            it: Substrato allo spessore prescritto, sedum o miscela di semi applicati
+        meets: [requirement/sia-312]
+
+  - id: method/green-roof-intensive
+    label:
+      en: Intensive green roof
+      de: Intensive Dachbegrünung
+      fr: Toiture végétalisée intensive
+      it: Tetto verde intensivo
+    definition:
+      en: Flat roof with root-resistant waterproofing, deep substrate, and garden planting with irrigation.
+      de: Flachdach mit wurzelfester Abdichtung, tiefem Substrat und gärtnerischer Bepflanzung mit Bewässerung.
+      fr: Toiture plate avec étanchéité antiraçines, substrat épais et plantation de jardin avec irrigation.
+      it: Tetto piano con impermeabilizzazione antiradice, substrato profondo e vegetazione da giardino con irrigazione.
+    product: product/rcp-green-intensive
+    trade: waterproofing
+    result: element/architecture-slab-flat-roof
+    steps:
+      - *vapour-control
+      - *flat-insulation
+      - id: membrane
+        label:
+          en: Root-resistant membrane
+          de: Wurzelfeste Abdichtung
+          fr: Étanchéité antiraçines
+          it: Impermeabilizzazione antiradice
+        requires: [insulation-laid]
+        produces: [membrane-laid]
+        checklist:
+          - en: Membrane certified root-resistant, seams welded
+            de: Abdichtung als wurzelfest zertifiziert, Nähte verschweisst
+            fr: Étanchéité certifiée antiraçines, joints soudés
+            it: Impermeabilizzazione certificata antiradice, giunti saldati
+      - <<: *drainage
+        requires: [membrane-laid]
+      - *flood-test
+      - <<: *green-build-up
+        trades: [landscaping, plumbing]
+        checklist:
+          - en: Protection mat, water-retaining drainage layer, and filter fleece laid
+            de: Schutzmatte, wasserspeichernde Dränschicht und Filtervlies verlegt
+            fr: Natte de protection, couche de drainage rétenteur d'eau et voile filtrant posés
+            it: Materassino di protezione, strato di drenaggio trattenitore d'acqua e vello filtrante posati
+          - en: Irrigation lines laid as planned
+            de: Bewässerungsleitungen gemäss Plan verlegt
+            fr: Conduites d'irrigation posées selon le plan
+            it: Tubazioni di irrigazione posate secondo il piano
+      - id: planting
+        label:
+          en: Substrate and planting
+          de: Substrat und Bepflanzung
+          fr: Substrat et plantation
+          it: Substrato e vegetazione
+        requires: [green-layers-laid]
+        trades: [landscaping]
+        adds: [product/rcp-green-intensive]
+        produces: [roof-complete]
+        checklist:
+          - en: Substrate depth within the structural load limit
+            de: Substratstärke innerhalb der statischen Lastgrenze
+            fr: Épaisseur de substrat dans la limite de charge structurelle
+            it: Spessore del substrato entro il limite di carico strutturale
+          - en: Planting and paths as in the landscape plan
+            de: Bepflanzung und Wege gemäss Umgebungsplan
+            fr: Plantation et chemins selon le plan d'aménagement
+            it: Vegetazione e percorsi secondo il piano paesaggistico
+        meets: [requirement/sia-312]
+
+  - id: method/clay-tile-roof
+    label:
+      en: Clay tile roof
+      de: Tonziegeldach
+      fr: Toiture en tuiles de terre cuite
+      it: Tetto in tegole di laterizio
+    definition:
+      en: Pitched roof covered with interlocking or plain clay tiles on battens over a ventilated underlay.
+      de: Steildach mit Falz- oder Biberschwanzziegeln aus Ton auf Lattung über hinterlüftetem Unterdach.
+      fr: Toiture en pente couverte de tuiles à emboîtement ou plates en terre cuite sur lattage sur sous-toiture ventilée.
+      it: Tetto a falda coperto con tegole ad incastro o marsigliesi in laterizio su listellatura sopra sottotetto ventilato.
+    product: product/rcp-tile-clay
+    trade: roofing
+    result: element/architecture-roof-pitched
+    steps:
+      - *underlay
+      - *battens
+      - id: covering
+        label:
+          en: Lay tiles
+          de: Ziegel eindecken
+          fr: Pose des tuiles
+          it: Posa delle tegole
+        requires: [battens-fixed]
+        adds: [product/rcp-tile-clay]
+        produces: [covering-laid]
+        checklist:
+          - en: Tiles fixed per the wind and snow zone, ridge and verge tiles fixed
+            de: Ziegel gemäss Wind- und Schneezone befestigt, First- und Ortgangziegel gesichert
+            fr: Tuiles fixées selon la zone de vent et de neige, tuiles de faîte et de rive fixées
+            it: Tegole fissate secondo la zona di vento e neve, tegole di colmo e di riva fissate
+          - en: Snow guards where specified
+            de: Schneefänge wo vorgegeben
+            fr: Arrêt-neige où prescrit
+            it: Fermaneve dove prescritto
+      - *flashings
+
+  - id: method/concrete-tile-roof
+    label:
+      en: Concrete tile roof
+      de: Betonziegeldach
+      fr: Toiture en tuiles de béton
+      it: Tetto in tegole di cemento
+    definition:
+      en: Pitched roof covered with concrete roof tiles on battens over a ventilated underlay.
+      de: Steildach mit Betondachsteinen auf Lattung über hinterlüftetem Unterdach.
+      fr: Toiture en pente couverte de tuiles de béton sur lattage sur sous-toiture ventilée.
+      it: Tetto a falda coperto con tegole di cemento su listellatura sopra sottotetto ventilato.
+    product: product/rcp-tile-concrete
+    trade: roofing
+    result: element/architecture-roof-pitched
+    steps:
+      - *underlay
+      - *battens
+      - id: covering
+        label:
+          en: Lay tiles
+          de: Dachsteine eindecken
+          fr: Pose des tuiles
+          it: Posa delle tegole
+        requires: [battens-fixed]
+        adds: [product/rcp-tile-concrete]
+        produces: [covering-laid]
+        checklist:
+          - en: Tiles fixed per the wind and snow zone, ridge and verge fixed
+            de: Dachsteine gemäss Wind- und Schneezone befestigt, First und Ortgang gesichert
+            fr: Tuiles fixées selon la zone de vent et de neige, faîte et rive fixés
+            it: Tegole fissate secondo la zona di vento e neve, colmo e riva fissati
+      - *flashings
+
+  - id: method/slate-roof
+    label:
+      en: Natural slate roof
+      de: Naturschieferdach
+      fr: Toiture en ardoise naturelle
+      it: Tetto in ardesia naturale
+    definition:
+      en: Pitched roof of natural slates nailed or hooked on boarding or battens.
+      de: Steildach aus Naturschiefer, auf Schalung oder Lattung genagelt oder gehakt.
+      fr: Toiture en pente en ardoises naturelles clouées ou crochetées sur voligeage ou lattage.
+      it: Tetto a falda in ardesia naturale inchiodata o agganciata su tavolato o listellatura.
+    product: product/rcp-slate
+    trade: roofing
+    result: element/architecture-roof-pitched
+    steps:
+      - *underlay
+      - <<: *battens
+        label:
+          en: Boarding or battens
+          de: Schalung oder Lattung
+          fr: Voligeage ou lattage
+          it: Tavolato o listellatura
+      - id: covering
+        label:
+          en: Lay slates
+          de: Schiefer decken
+          fr: Pose des ardoises
+          it: Posa delle ardesie
+        requires: [battens-fixed]
+        adds: [product/rcp-slate]
+        produces: [covering-laid]
+        checklist:
+          - en: Slates fixed with stainless nails or hooks, head lap as specified
+            de: Schiefer mit nichtrostenden Nägeln bzw. Haken, Höhenüberdeckung gemäss Vorgabe
+            fr: Ardoises fixées avec clous ou crochets inoxydables, recouvrement selon prescription
+            it: Ardesie fissate con chiodi o ganci inossidabili, sormonto secondo progetto
+      - *flashings
+
+  - id: method/wood-shingle-roof
+    label:
+      en: Wood shingle roof
+      de: Holzschindeldach
+      fr: Toiture en bardeaux de bois
+      it: Tetto in scandole di legno
+    definition:
+      en: Pitched roof of split or sawn wood shingles in multiple layers on battens.
+      de: Steildach aus gespaltenen oder gesägten Holzschindeln in mehreren Lagen auf Lattung.
+      fr: Toiture en pente en bardeaux de bois fendus ou sciés en plusieurs couches sur lattage.
+      it: Tetto a falda in scandole di legno spaccate o segate in più strati su listellatura.
+    product: product/rcp-wood-shingle
+    trade: roofing
+    result: element/architecture-roof-pitched
+    steps:
+      - *underlay
+      - *battens
+      - id: covering
+        label:
+          en: Lay shingles
+          de: Schindeln decken
+          fr: Pose des bardeaux
+          it: Posa delle scandole
+        requires: [battens-fixed]
+        trades: [timber]
+        adds: [product/rcp-wood-shingle]
+        produces: [covering-laid]
+        checklist:
+          - en: Shingles laid in the specified number of layers with stainless nails
+            de: Schindeln in vorgegebener Lagenzahl mit nichtrostenden Nägeln
+            fr: Bardeaux posés au nombre de couches prescrit avec clous inoxydables
+            it: Scandole posate nel numero di strati prescritto con chiodi inossidabili
+      - *flashings
+
+  - id: method/metal-sheet-roof
+    label:
+      en: Metal sheet roof
+      de: Metallblechdach
+      fr: Toiture en tôle métallique
+      it: Tetto in lamiera metallica
+    definition:
+      en: Standing-seam or profiled metal sheet roof on boarding with a separation layer.
+      de: Stehfalz- oder Profilblechdach auf Schalung mit Trennlage.
+      fr: Toiture en tôle à joints debout ou profilée sur voligeage avec couche de séparation.
+      it: Tetto in lamiera a aggraffatura o profilata su tavolato con strato di separazione.
+    product: product/rcp-metal-sheet
+    trade: sheet-metal
+    result:
+      - element/architecture-roof-pitched
+      - element/architecture-slab-flat-roof
+    steps:
+      - *underlay
+      - id: boarding
+        label:
+          en: Boarding and separation layer
+          de: Schalung und Trennlage
+          fr: Voligeage et couche de séparation
+          it: Tavolato e strato di separazione
+        requires: [underlay-laid]
+        trades: [timber]
+        produces: [battens-fixed]
+        checklist:
+          - en: Boarding fixed flat, separation layer laid
+            de: Schalung eben befestigt, Trennlage verlegt
+            fr: Voligeage fixé plan, couche de séparation posée
+            it: Tavolato fissato piano, strato di separazione posato
+        tolerances: [flatness]
+      - id: covering
+        label:
+          en: Lay sheets
+          de: Bleche verlegen
+          fr: Pose des tôles
+          it: Posa delle lamiere
+        requires: [battens-fixed]
+        adds: [product/rcp-metal-sheet]
+        produces: [covering-laid]
+        checklist:
+          - en: Sheets fixed with sliding and fixed clips, seams closed
+            de: Bahnen mit Schiebe- und Festhaften befestigt, Falze geschlossen
+            fr: Bandes fixées avec pattes coulissantes et fixes, joints fermés
+            it: Nastri fissati con graffe scorrevoli e fisse, aggraffature chiuse
+      - *flashings
+
+  - id: method/pv-roof-integrated
+    label:
+      en: Roof-integrated photovoltaics
+      de: Indach-Photovoltaik
+      fr: Photovoltaïque intégré en toiture
+      it: Fotovoltaico integrato in copertura
+    definition:
+      en: Photovoltaic modules replacing the roof covering, laid in a watertight mounting system on battens.
+      de: Photovoltaikmodule anstelle der Dacheindeckung, in wasserführendem Montagesystem auf Lattung verlegt.
+      fr: Modules photovoltaïques remplaçant la couverture, posés dans un système de montage étanche sur lattage.
+      it: Moduli fotovoltaici in sostituzione della copertura, posati in un sistema di montaggio impermeabile su listellatura.
+    product: product/rcp-pv-integrated
+    trade: solar
+    result: element/architecture-roof-pitched
+    steps:
+      - *underlay
+      - *battens
+      - id: modules
+        label:
+          en: Mounting system and modules
+          de: Montagesystem und Module
+          fr: Système de montage et modules
+          it: Sistema di montaggio e moduli
+        requires: [battens-fixed]
+        adds: [product/rcp-pv-integrated]
+        produces: [covering-laid]
+        checklist:
+          - en: Mounting trays laid watertight, side flashings to the adjoining covering
+            de: Montagewannen wasserführend verlegt, Seitenbleche zur angrenzenden Eindeckung
+            fr: Bacs de montage posés étanches, solins latéraux vers la couverture adjacente
+            it: Vasche di montaggio posate a tenuta, lamierini laterali verso la copertura adiacente
+          - en: Modules clamped, cables routed under the modules
+            de: Module geklemmt, Kabel unter den Modulen geführt
+            fr: Modules fixés par pinces, câbles posés sous les modules
+            it: Moduli fissati con morsetti, cavi posati sotto i moduli
+      - <<: *pv-electrical
+        requires: [covering-laid]
+      - <<: *flashings
+        requires: [pv-connected]
+
+  - id: method/pv-roof-mounted
+    label:
+      en: Rack-mounted roof photovoltaics
+      de: Aufdach-Photovoltaik
+      fr: Photovoltaïque sur toiture
+      it: Fotovoltaico su tetto
+    definition:
+      en: Photovoltaic modules on a mounting rack over the finished roof covering, ballasted or fixed through it.
+      de: Photovoltaikmodule auf Montagegestell über der fertigen Dacheindeckung, ballastiert oder durch sie befestigt.
+      fr: Modules photovoltaïques sur châssis au-dessus de la couverture finie, lestés ou fixés à travers celle-ci.
+      it: Moduli fotovoltaici su telaio sopra la copertura finita, zavorrati o fissati attraverso di essa.
+    product: product/rcp-pv-mounted
+    trade: solar
+    result:
+      - element/architecture-slab-flat-roof
+      - element/architecture-roof-pitched
+    steps:
+      - id: rack
+        label:
+          en: Mounting rack
+          de: Montagegestell
+          fr: Châssis de montage
+          it: Telaio di montaggio
+        requires: [roof-covering-complete]
+        trades: [surveying]
+        produces: [rack-installed]
+        checklist:
+          - en: Ballast or roof hooks per the wind load calculation
+            de: Ballast bzw. Dachhaken gemäss Windlastberechnung
+            fr: Lestage ou crochets de toiture selon le calcul de charge de vent
+            it: Zavorra o ganci da tetto secondo il calcolo del carico del vento
+          - en: Penetrations of the covering sealed, protection mats under ballast
+            de: Durchdringungen der Eindeckung abgedichtet, Schutzmatten unter Ballast
+            fr: Pénétrations de la couverture étanchées, nattes de protection sous lestage
+            it: Penetrazioni della copertura sigillate, materassini di protezione sotto zavorra
+        tolerances: [alignment]
+      - id: modules
+        label:
+          en: Modules
+          de: Module
+          fr: Modules
+          it: Moduli
+        requires: [rack-installed]
+        adds: [product/rcp-pv-mounted]
+        produces: [modules-mounted]
+        checklist:
+          - en: Modules clamped at the specified clamp zones
+            de: Module in den vorgegebenen Klemmbereichen geklemmt
+            fr: Modules fixés dans les zones de serrage prescrites
+            it: Moduli fissati nelle zone di serraggio prescritte
+      - <<: *pv-electrical
+        requires: [modules-mounted]

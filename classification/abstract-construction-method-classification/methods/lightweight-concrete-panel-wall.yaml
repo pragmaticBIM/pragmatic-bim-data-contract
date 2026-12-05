@@ -1,0 +1,148 @@
+id: method/lightweight-concrete-panel-wall
+label:
+  en: Lightweight concrete panel wall
+  de: Leichtbeton-Elementwand
+  fr: Mur en éléments de béton léger
+  it: Parete in pannelli di calcestruzzo leggero
+definition:
+  en: Wall of storey-height lightweight concrete panels produced in the factory, set by crane on a mortar bed and joined on site.
+  de: Wand aus geschosshohen, im Werk gefertigten Leichtbetonelementen, per Kran ins Mörtelbett versetzt und vor Ort verbunden.
+  fr: Mur en éléments de béton léger de hauteur d'étage fabriqués en usine, posés à la grue sur lit de mortier et joints sur chantier.
+  it: Parete in pannelli di calcestruzzo leggero a tutta altezza prodotti in fabbrica, posati a gru sul letto di malta e collegati in cantiere.
+product: product/swp-lightweight-concrete-panel
+trade: precast-erection
+result:
+  - element/architecture-wall-exterior
+  - element/architecture-wall-interior-loadbearing
+
+steps:
+  - id: setting-out
+    label:
+      en: Setting out
+      de: Einmessen
+      fr: Implantation
+      it: Tracciamento
+    requires: [support-ready]
+    trades: [surveying]
+    produces: [layout-marked]
+    checklist:
+      - en: Wall lines and panel joints marked from the laying plan
+        de: Wandfluchten und Elementfugen gemäss Verlegeplan angezeichnet
+        fr: Alignements de mur et joints d'éléments marqués selon le plan de pose
+        it: Allineamenti di parete e giunti di elementi segnati secondo il piano di posa
+      - en: Mortar bed or levelling pads set to height
+        de: Mörtelbett bzw. Ausgleichsplättchen auf Höhe gesetzt
+        fr: Lit de mortier ou cales de nivellement posés à hauteur
+        it: Letto di malta o piastre di livellamento posti a quota
+    tolerances: [alignment, levelness]
+
+  - id: delivery-check
+    label:
+      en: Delivery check
+      de: Eingangskontrolle
+      fr: Contrôle à réception
+      it: Controllo in ingresso
+    requires: [layout-marked]
+    adds: [product/swp-lightweight-concrete-panel]
+    produces: [panels-accepted]
+    checklist:
+      - en: Panel numbers match the laying plan
+        de: Elementnummern stimmen mit dem Verlegeplan überein
+        fr: Numéros d'éléments conformes au plan de pose
+        it: Numeri degli elementi conformi al piano di posa
+      - en: Openings and recesses as in the model, edges undamaged
+        de: Öffnungen und Aussparungen gemäss Modell, Kanten unbeschädigt
+        fr: Ouvertures et réservations selon le modèle, arêtes intactes
+        it: Aperture e riserve secondo il modello, spigoli integri
+
+  - id: erect
+    label:
+      en: Erect panels
+      de: Elemente versetzen
+      fr: Pose des éléments
+      it: Posizionamento elementi
+    requires: [panels-accepted]
+    produces: [panels-set]
+    checklist:
+      - en: Panels set on the mortar bed in laying-plan order
+        de: Elemente in der Reihenfolge des Verlegeplans ins Mörtelbett versetzt
+        fr: Éléments posés sur lit de mortier dans l'ordre du plan de pose
+        it: Elementi posati sul letto di malta nell'ordine del piano di posa
+      - en: Temporary bracing fixed until the panels are connected
+        de: Montagestützen bis zum Verbinden der Elemente gesetzt
+        fr: Étais de montage posés jusqu'au raccordement des éléments
+        it: Puntoni di montaggio posti fino al collegamento degli elementi
+    tolerances: [verticality, alignment]
+
+  - id: joints
+    label:
+      en: Joints
+      de: Fugen
+      fr: Joints
+      it: Giunti
+    requires: [panels-set]
+    produces: [joints-closed]
+    checklist:
+      - en: Vertical joints glued or grouted as specified by the system
+        de: Vertikalfugen gemäss System verklebt bzw. vergossen
+        fr: Joints verticaux collés ou injectés selon le système
+        it: Giunti verticali incollati o iniettati secondo il sistema
+      - en: Corner and junction connections placed as specified by the system
+        de: Eck- und Anschlussverbindungen gemäss System gesetzt
+        fr: Liaisons d'angle et de raccordement posées selon le système
+        it: Collegamenti d'angolo e di raccordo posti secondo il sistema
+    tolerances: [joint-width, flatness]
+
+  - id: wall-head
+    label:
+      en: Wall head connection
+      de: Wandkopfanschluss
+      fr: Raccordement en tête de mur
+      it: Collegamento in testa di parete
+    requires: [joints-closed]
+    produces: [wall-connected]
+    checklist:
+      - en: Ring beam or slab anchors placed as in the structural detail
+        de: Ringanker bzw. Deckenanker gemäss Tragwerksdetail gesetzt
+        fr: Chaînage ou ancrages de dalle posés selon le détail structurel
+        it: Cordolo o ancoraggi di soletta posti secondo il dettaglio strutturale
+      - en: Bracing removed only after the connection is complete
+        de: Montagestützen erst nach fertigem Anschluss entfernt
+        fr: Étais retirés seulement après raccordement terminé
+        it: Puntoni rimossi solo dopo collegamento completato
+    hold_point:
+      en: Connections inspected by the structural engineer before bracing is removed
+      de: Anschlüsse vor dem Entfernen der Montagestützen durch den Tragwerksplaner abgenommen
+      fr: Raccordements réceptionnés par l'ingénieur civil avant retrait des étais
+      it: Collegamenti collaudati dall'ingegnere strutturista prima della rimozione dei puntoni
+
+  - id: services
+    label:
+      en: Services
+      de: Installationen
+      fr: Installations
+      it: Impianti
+    requires: [wall-connected]
+    trades: [electrical, plumbing]
+    produces: [services-installed]
+    checklist:
+      - en: Chases only where the panel system allows them
+        de: Schlitze nur wo das Elementsystem sie zulässt
+        fr: Saignées uniquement là où le système d'éléments les autorise
+        it: Tracce solo dove il sistema di elementi le consente
+      - en: Outlet and penetration positions as in the model
+        de: Dosen- und Durchdringungspositionen gemäss Modell
+        fr: Positions des boîtes et pénétrations selon le modèle
+        it: Posizioni delle cassette e delle penetrazioni secondo il modello
+
+  - id: firestop
+    label:
+      en: Firestop
+      de: Brandschutzabschottung
+      fr: Calfeutrement coupe-feu
+      it: Sigillatura antincendio
+    requires: [services-installed]
+    trades: [fire-protection]
+    adds: [element/architecture-fire-acoustic-seal]
+    produces: [penetrations-sealed]
+    meets: [requirement/vkf-15-15]

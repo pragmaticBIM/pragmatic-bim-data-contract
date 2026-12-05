@@ -30,6 +30,9 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | [Abstract site facility products](site-facility-product.md) | `abstract-site-setup-classification/site-setup-products.skos.ttl` |
 | [Abstract site conditions](site-condition.md) | `abstract-site-condition-classification/site-conditions.skos.ttl` |
 | [Abstract wall separator products](wall-separator-product.md) | `abstract-separator-product-classification/wall-separator-products.skos.ttl` |
+| [Abstract construction methods](construction-method.md) | `abstract-construction-method-classification/construction-methods.skos.ttl` |
+| [Abstract construction trades](trade.md) | `abstract-trade-classification/trades.skos.ttl` |
+| [Abstract construction tolerances](tolerance.md) | `abstract-tolerance-classification/tolerances.skos.ttl` |
 | [KBOB ecobilans construction materials](kbob-ecobilans-baumat.md) | `mapping/kbob-ecobilans-baumat.skos.ttl` |
 | [Abstract slab separator products](slab-separator-product.md) | `abstract-separator-product-classification/slab-separator-products.skos.ttl` |
 | [Abstract door connector products](door-connector-product.md) | `abstract-connector-product-classification/door-connector-products.skos.ttl` |
@@ -118,3 +121,5 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | [Abstract cost groups to eBKP-T mapping](mapping-cost-groups-to-ebkp-t.md) | `mapping/abstract-cost-groups-to-ebkp-t.mapping.ttl` |
 | [Site conditions to site facility products mapping](mapping-site-conditions-to-site-facility-products.md) | `mapping/abstract-site-conditions-to-site-facility-products.mapping.ttl` |
 | [Site conditions to connection functional type mapping](mapping-site-conditions-to-connection-functional-type.md) | `mapping/abstract-site-conditions-to-connection-functional-type.mapping.ttl` |
+| [Construction methods to products mapping](mapping-construction-methods-to-products.md) | `mapping/construction-methods-to-products.mapping.ttl` |
+| [Construction methods to elements mapping](mapping-construction-methods-to-elements.md) | `mapping/construction-methods-to-elements.mapping.ttl` |

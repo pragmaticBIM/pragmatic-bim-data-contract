@@ -1,0 +1,124 @@
+id: method/curtain-wall-unitised
+label:
+  en: Unitised curtain wall
+  de: Elementfassade
+  fr: Façade en éléments
+  it: Facciata a elementi
+definition:
+  en: Curtain wall of storey-high factory-glazed units hung from slab-edge brackets and joined by interlocking stack and mullion joints.
+  de: Vorhangfassade aus geschosshohen, im Werk verglasten Elementen, an Deckenrandkonsolen eingehängt und über Steck- und Pfostenstösse verbunden.
+  fr: Mur-rideau en éléments de hauteur d'étage vitrés en usine, accrochés à des consoles en rive de dalle et joints par emboîtements horizontaux et verticaux.
+  it: Facciata continua in elementi a tutta altezza vetrati in fabbrica, agganciati a mensole al bordo soletta e collegati con giunti ad incastro orizzontali e verticali.
+product: product/swp-curtain-wall-unitised
+trade: facade
+result: element/architecture-wall-exterior
+
+steps:
+  - id: anchors
+    label:
+      en: Brackets
+      de: Konsolen
+      fr: Consoles
+      it: Mensole
+    requires: [primary-structure-complete]
+    trades: [surveying]
+    produces: [anchors-set]
+    checklist:
+      - en: Slab edges surveyed against the facade grid
+        de: Deckenränder gegen das Fassadenraster eingemessen
+        fr: Rives de dalle implantées par rapport à la grille de façade
+        it: Bordi di soletta tracciati rispetto alla griglia di facciata
+      - en: Brackets set and adjusted to the unit hanging level
+        de: Konsolen auf Einhängehöhe der Elemente gesetzt und justiert
+        fr: Consoles posées et réglées à la hauteur d'accrochage des éléments
+        it: Mensole poste e regolate alla quota di aggancio degli elementi
+    tolerances: [alignment, levelness]
+
+  - id: delivery-check
+    label:
+      en: Delivery check
+      de: Eingangskontrolle
+      fr: Contrôle à réception
+      it: Controllo in ingresso
+    requires: [anchors-set]
+    adds: [product/swp-curtain-wall-unitised]
+    produces: [units-accepted]
+    checklist:
+      - en: Unit numbers match the installation sequence
+        de: Elementnummern stimmen mit der Montagereihenfolge überein
+        fr: Numéros d'éléments conformes à la séquence de montage
+        it: Numeri degli elementi conformi alla sequenza di montaggio
+      - en: Glazing, gaskets, and frame edges undamaged
+        de: Verglasung, Dichtungen und Rahmenkanten unbeschädigt
+        fr: Vitrage, joints et arêtes de cadre intacts
+        it: Vetrata, guarnizioni e spigoli del telaio integri
+
+  - id: hang-units
+    label:
+      en: Hang units
+      de: Elemente einhängen
+      fr: Accrochage des éléments
+      it: Aggancio elementi
+    requires: [units-accepted]
+    produces: [units-hung]
+    checklist:
+      - en: Units hung in sequence, stack and mullion joints engaged
+        de: Elemente in Reihenfolge eingehängt, Steck- und Pfostenstösse eingerastet
+        fr: Éléments accrochés dans l'ordre, joints d'emboîtement engagés
+        it: Elementi agganciati in sequenza, giunti ad incastro innestati
+      - en: Units adjusted in height and plane, then secured
+        de: Elemente in Höhe und Flucht justiert und gesichert
+        fr: Éléments réglés en hauteur et en alignement, puis sécurisés
+        it: Elementi regolati in quota e allineamento, poi fissati
+    tolerances: [alignment, joint-width]
+
+  - id: seal
+    label:
+      en: Seal joints
+      de: Stösse abdichten
+      fr: Étanchéité des joints
+      it: Impermeabilizzazione dei giunti
+    requires: [units-hung]
+    produces: [facade-closed]
+    checklist:
+      - en: Stack joint splices and gaskets continuous
+        de: Stossverbinder und Dichtungen an Horizontalstössen durchgängig
+        fr: Raccords et joints d'étanchéité continus aux joints horizontaux
+        it: Connettori e guarnizioni continui ai giunti orizzontali
+      - en: Perimeter membranes bonded to the structure
+        de: Randanschlussfolien an den Rohbau verklebt
+        fr: Membranes périmétriques collées au gros œuvre
+        it: Membrane perimetrali nastrate al grezzo
+    meets: [requirement/sia-329]
+
+  - id: slab-edge-firestop
+    label:
+      en: Slab edge firestop
+      de: Brandschutz Deckenrand
+      fr: Calfeutrement coupe-feu en rive de dalle
+      it: Sigillatura antincendio al bordo soletta
+    requires: [facade-closed]
+    trades: [fire-protection]
+    adds: [element/architecture-fire-acoustic-seal]
+    produces: [slab-edge-sealed]
+    checklist:
+      - en: Gap between slab edge and facade closed with rated firestop
+        de: Fuge zwischen Deckenrand und Fassade mit klassifizierter Abschottung geschlossen
+        fr: Joint entre rive de dalle et façade fermé avec cloisonnement classé
+        it: Giunto tra bordo soletta e facciata chiuso con compartimentazione classificata
+    meets: [requirement/vkf-15-15]
+
+  - id: water-test
+    label:
+      en: Water test
+      de: Wasserdichtheitsprüfung
+      fr: Essai d'étanchéité à l'eau
+      it: Prova di impermeabilità all'acqua
+    requires: [slab-edge-sealed]
+    produces: [facade-complete]
+    hold_point:
+      en: Water test on a reference area passed before release
+      de: Wasserdichtheitsprüfung an einer Referenzfläche vor Freigabe bestanden
+      fr: Essai d'étanchéité à l'eau sur une surface de référence réussi avant libération
+      it: Prova di impermeabilità su una superficie di riferimento superata prima del rilascio
+    meets: [requirement/sia-329]

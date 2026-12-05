@@ -1,0 +1,1582 @@
+# Construction methods for MEP terminal products (MTP-*).
+# MTP-COOL-CHILLED-CEILING is deprecated and has no method; use CEILING-PANEL or CHILLED-BEAM.
+
+templates:
+  elec-rough-in: &elec-rough-in
+    id: rough-in
+    label:
+      en: Rough-in
+      de: Rohinstallation
+      fr: Préinstallation
+      it: Preinstallazione
+    requires: [primary-structure-complete]
+    produces: [rough-in-complete]
+    checklist:
+      - en: Back boxes and conduits set at the planned position and height
+        de: Dosen und Leerrohre an geplanter Lage und Höhe gesetzt
+        fr: Boîtes et tubes posés à la position et hauteur prévues
+        it: Cassette e tubi posati alla posizione e altezza previste
+      - en: Cables pulled, labelled, and left with sufficient length
+        de: Kabel eingezogen, beschriftet und mit ausreichender Reserve abgelängt
+        fr: Câbles tirés, étiquetés et laissés avec une réserve suffisante
+        it: Cavi tirati, etichettati e lasciati con riserva sufficiente
+    tolerances: [device-position]
+
+  elec-fit: &elec-fit
+    id: fit
+    label:
+      en: Fit device
+      de: Gerät montieren
+      fr: Monter l'appareil
+      it: Montare l'apparecchio
+    requires: [rough-in-complete, wall-substrate-ready]
+    produces: [device-fitted]
+    checklist:
+      - en: Device connected and fixed flush, cover plate level and aligned with neighbouring devices
+        de: Gerät angeschlossen und bündig befestigt, Abdeckung waagrecht und mit benachbarten Geräten fluchtend
+        fr: Appareil raccordé et fixé affleurant, plaque de couverture de niveau et alignée avec les appareils voisins
+        it: Apparecchio collegato e fissato a filo, placca a livello e allineata con gli apparecchi adiacenti
+    tolerances: [levelness, alignment]
+
+  elec-test: &elec-test
+    id: initial-verification
+    label:
+      en: Initial verification
+      de: Erstprüfung
+      fr: Vérification initiale
+      it: Verifica iniziale
+    requires: [device-fitted, power-supply-available]
+    produces: [device-verified]
+    checklist:
+      - en: Polarity, protective conductor, and residual current device tripping tested
+        de: Polarität, Schutzleiter und Auslösung des Fehlerstromschutzes geprüft
+        fr: Polarité, conducteur de protection et déclenchement du différentiel contrôlés
+        it: Polarità, conduttore di protezione e scatto del differenziale controllati
+    hold_point:
+      en: Safety certificate issued before handover
+      de: Sicherheitsnachweis vor der Übergabe ausgestellt
+      fr: Attestation de sécurité établie avant la remise
+      it: Certificato di sicurezza emesso prima della consegna
+    meets: [requirement/sn-411000]
+
+  pipe-rough-in: &pipe-rough-in
+    id: rough-in
+    label:
+      en: Rough-in
+      de: Rohinstallation
+      fr: Préinstallation
+      it: Preinstallazione
+    requires: [distribution-network-ready]
+    produces: [rough-in-complete]
+    checklist:
+      - en: Branch pipes led to the terminal position, connection points fixed at the planned position and height
+        de: Anschlussleitungen zum Endgerät geführt, Anschlusspunkte an geplanter Lage und Höhe befestigt
+        fr: Tuyauteries de dérivation menées jusqu'au terminal, points de raccordement fixés à la position et hauteur prévues
+        it: Tubazioni di derivazione condotte fino al terminale, punti di collegamento fissati alla posizione e altezza previste
+      - en: Open ends capped
+        de: Offene Enden verschlossen
+        fr: Extrémités ouvertes obturées
+        it: Estremità aperte chiuse
+    tolerances: [device-position]
+
+  pipe-test: &pipe-test
+    id: pressure-test
+    label:
+      en: Pressure test
+      de: Druckprobe
+      fr: Essai de pression
+      it: Prova di pressione
+    requires: [rough-in-complete]
+    produces: [rough-in-tested]
+    checklist:
+      - en: Branch pipes held at test pressure for the specified time without pressure drop
+        de: Anschlussleitungen während der vorgegebenen Zeit ohne Druckabfall auf Prüfdruck gehalten
+        fr: Dérivations maintenues à la pression d'essai pendant le temps prescrit sans chute de pression
+        it: Derivazioni mantenute alla pressione di prova per il tempo prescritto senza calo di pressione
+    hold_point:
+      en: Pressure test recorded before walls, floors, or ceilings are closed
+      de: Druckprobe vor dem Schliessen von Wänden, Böden oder Decken protokolliert
+      fr: Essai de pression consigné avant la fermeture des murs, sols ou plafonds
+      it: Prova di pressione registrata prima della chiusura di pareti, pavimenti o soffitti
+
+  hvac-unit-mount: &hvac-unit-mount
+    id: mount
+    label:
+      en: Mount unit
+      de: Gerät montieren
+      fr: Monter l'appareil
+      it: Montare l'apparecchio
+    requires: [primary-structure-complete]
+    produces: [unit-mounted]
+    checklist:
+      - en: Unit suspended or fixed at the planned position, levelled, and accessible for maintenance
+        de: Gerät an geplanter Lage abgehängt bzw. befestigt, ausgerichtet und für Wartung zugänglich
+        fr: Appareil suspendu ou fixé à la position prévue, mis de niveau et accessible pour l'entretien
+        it: Apparecchio sospeso o fissato alla posizione prevista, livellato e accessibile per la manutenzione
+    tolerances: [levelness, device-position]
+
+  hvac-connect: &hvac-connect
+    id: connect
+    label:
+      en: Connect water
+      de: Wasserseitig anschliessen
+      fr: Raccorder côté eau
+      it: Collegare lato acqua
+    requires: [unit-mounted, distribution-network-ready]
+    produces: [rough-in-complete]
+    checklist:
+      - en: Supply and return connected with shut-off and balancing valves
+        de: Vor- und Rücklauf mit Absperr- und Regulierventilen angeschlossen
+        fr: Aller et retour raccordés avec vannes d'arrêt et d'équilibrage
+        it: Mandata e ritorno collegati con valvole di intercettazione e bilanciamento
+
+  hvac-fill: &hvac-fill
+    id: fill
+    label:
+      en: Fill and insulate
+      de: Füllen und dämmen
+      fr: Remplir et isoler
+      it: Riempire e isolare
+    requires: [rough-in-tested]
+    trades: [insulation]
+    produces: [terminal-filled]
+    checklist:
+      - en: Circuit filled and vented
+        de: Kreis gefüllt und entlüftet
+        fr: Circuit rempli et purgé
+        it: Circuito riempito e sfiattato
+      - en: Cold pipes and fittings insulated vapour-tight
+        de: Kalte Leitungen und Armaturen dampfdicht gedämmt
+        fr: Tuyaux et raccords froids isolés étanches à la vapeur
+        it: Tubi e raccordi freddi isolati a tenuta di vapore
+
+  hvac-commission: &hvac-commission
+    id: commissioning
+    label:
+      en: Commissioning
+      de: Inbetriebnahme
+      fr: Mise en service
+      it: Messa in servizio
+    requires: [terminal-filled, power-supply-available]
+    trades: [electrical, building-automation]
+    produces: [terminal-commissioned]
+    checklist:
+      - en: Power and room controls connected, valves and fans respond to the controller
+        de: Strom und Raumregelung angeschlossen, Ventile und Ventilatoren reagieren auf den Regler
+        fr: Alimentation et régulation de pièce raccordées, vannes et ventilateurs réagissent au régulateur
+        it: Alimentazione e regolazione ambiente collegate, valvole e ventilatori rispondono al regolatore
+      - en: Water flow measured and balanced to the design value
+        de: Wassermenge gemessen und auf den Planwert einreguliert
+        fr: Débit d'eau mesuré et équilibré à la valeur de projet
+        it: Portata d'acqua misurata e bilanciata al valore di progetto
+
+  sanitary-fit: &sanitary-fit
+    id: fit
+    label:
+      en: Fit fixture
+      de: Apparat montieren
+      fr: Monter l'appareil sanitaire
+      it: Montare l'apparecchio sanitario
+    requires: [rough-in-tested, wall-substrate-ready]
+    produces: [fixture-fitted]
+    checklist:
+      - en: Fixture fixed level at the planned height, joints to the finish sealed
+        de: Apparat waagrecht auf geplanter Höhe befestigt, Anschlussfugen zur Oberfläche abgedichtet
+        fr: Appareil fixé de niveau à la hauteur prévue, joints avec le revêtement étanchés
+        it: Apparecchio fissato a livello all'altezza prevista, giunti con la finitura sigillati
+    tolerances: [levelness, device-position]
+
+  sanitary-function: &sanitary-function
+    id: function-test
+    label:
+      en: Flush and function test
+      de: Spülen und Funktionsprüfung
+      fr: Rinçage et essai de fonctionnement
+      it: Sciacquatura e prova di funzionamento
+    requires: [fixture-fitted]
+    produces: [fixture-in-service]
+    checklist:
+      - en: Pipes flushed, outlets tested for flow and temperature, no leaks
+        de: Leitungen gespült, Entnahmestellen auf Durchfluss und Temperatur geprüft, keine Undichtheiten
+        fr: Tuyauteries rincées, points de puisage contrôlés en débit et température, aucune fuite
+        it: Tubazioni sciacquate, punti di prelievo controllati per portata e temperatura, nessuna perdita
+    meets: [requirement/svgw-w3]
+
+  drain-rough-in: &drain-rough-in
+    id: rough-in
+    label:
+      en: Drain rough-in
+      de: Rohinstallation Abwasser
+      fr: Préinstallation évacuation
+      it: Preinstallazione scarichi
+    requires: [distribution-network-ready]
+    produces: [rough-in-complete]
+    checklist:
+      - en: Drain branch laid with fall to the stack, connection stub at the planned position and height
+        de: Anschlussleitung mit Gefälle zum Fallstrang verlegt, Anschlussstutzen an geplanter Lage und Höhe
+        fr: Dérivation d'évacuation posée avec pente vers la chute, embout de raccordement à la position et hauteur prévues
+        it: Derivazione di scarico posata con pendenza verso la colonna, boccaglio alla posizione e altezza previste
+      - en: Pipes fixed with sound-insulating clamps, open ends capped
+        de: Leitungen mit schalldämmenden Schellen befestigt, offene Enden verschlossen
+        fr: Tuyaux fixés avec colliers isolants phoniques, extrémités ouvertes obturées
+        it: Tubi fissati con collari fonoisolanti, estremità aperte chiuse
+    tolerances: [slope, device-position]
+
+  drain-test: &drain-test
+    id: leak-test
+    label:
+      en: Leak test
+      de: Dichtheitsprüfung
+      fr: Essai d'étanchéité
+      it: Prova di tenuta
+    requires: [rough-in-complete]
+    produces: [rough-in-tested]
+    checklist:
+      - en: Drain pipes tested for leaks with water or air
+        de: Abwasserleitungen mit Wasser oder Luft auf Dichtheit geprüft
+        fr: Tuyauteries d'évacuation contrôlées à l'eau ou à l'air pour l'étanchéité
+        it: Tubazioni di scarico controllate con acqua o aria per la tenuta
+    hold_point:
+      en: Leak test recorded before walls or floors are closed
+      de: Dichtheitsprüfung vor dem Schliessen von Wänden oder Böden protokolliert
+      fr: Essai d'étanchéité consigné avant la fermeture des murs ou sols
+      it: Prova di tenuta registrata prima della chiusura di pareti o pavimenti
+    meets: [requirement/sn-592000]
+
+  air-rough-in: &air-rough-in
+    id: rough-in
+    label:
+      en: Connect plenum
+      de: Anschlusskasten montieren
+      fr: Monter le caisson de raccordement
+      it: Montare il plenum di collegamento
+    requires: [distribution-network-ready]
+    produces: [rough-in-complete]
+    checklist:
+      - en: Plenum box or spigot fixed at the planned position and connected airtight to the duct
+        de: Anschlusskasten bzw. Stutzen an geplanter Lage befestigt und luftdicht an den Kanal angeschlossen
+        fr: Caisson ou manchon fixé à la position prévue et raccordé étanche à l'air à la gaine
+        it: Plenum o bocchettone fissato alla posizione prevista e collegato a tenuta d'aria al canale
+      - en: Openings covered against dust until the terminal is fitted
+        de: Öffnungen bis zur Montage des Endgeräts staubdicht verschlossen
+        fr: Ouvertures obturées contre la poussière jusqu'à la pose du terminal
+        it: Aperture chiuse antipolvere fino al montaggio del terminale
+    tolerances: [device-position]
+
+  air-adjust: &air-adjust
+    id: adjust
+    label:
+      en: Measure and adjust
+      de: Messen und einregulieren
+      fr: Mesurer et régler
+      it: Misurare e regolare
+    requires: [terminal-fitted]
+    produces: [terminal-commissioned]
+    checklist:
+      - en: Air flow measured and set to the design value, throw pattern set
+        de: Luftmenge gemessen und auf den Planwert eingestellt, Strahlrichtung eingestellt
+        fr: Débit d'air mesuré et réglé à la valeur de projet, direction du jet réglée
+        it: Portata d'aria misurata e impostata al valore di progetto, direzione del getto regolata
+    hold_point:
+      en: Air flow measurement report handed over
+      de: Luftmengenprotokoll übergeben
+      fr: Procès-verbal de mesure des débits d'air remis
+      it: Verbale di misura delle portate d'aria consegnato
+    meets: [requirement/sia-382-1]
+
+methods:
+  # --- Electrical ---
+
+  - id: method/mep-socket-outlet
+    label:
+      en: Socket outlet
+      de: Steckdose
+      fr: Prise de courant
+      it: Presa di corrente
+    definition:
+      en: Flush or surface socket outlet on a final circuit, roughed in before plastering and fitted after the wall finish.
+      de: Unterputz- oder Aufputzsteckdose an einem Endstromkreis, vor dem Verputzen vorinstalliert und nach der Wandoberfläche montiert.
+      fr: Prise encastrée ou en saillie sur un circuit final, préinstallée avant le crépi et montée après le revêtement mural.
+      it: Presa ad incasso o a vista su circuito terminale, preinstallata prima dell'intonaco e montata dopo la finitura murale.
+    product: product/mtp-elec-socket
+    trade: electrical
+    result: element/mep-outlet
+    steps:
+      - *elec-rough-in
+      - <<: *elec-fit
+        adds: [product/mtp-elec-socket]
+      - *elec-test
+
+  - id: method/mep-switch
+    label:
+      en: Switch
+      de: Schalter
+      fr: Interrupteur
+      it: Interruttore
+    definition:
+      en: Light or blind switch on a final circuit, roughed in before plastering and fitted after the wall finish.
+      de: Licht- oder Storenschalter an einem Endstromkreis, vor dem Verputzen vorinstalliert und nach der Wandoberfläche montiert.
+      fr: Interrupteur d'éclairage ou de store sur un circuit final, préinstallé avant le crépi et monté après le revêtement mural.
+      it: Interruttore luce o tende su circuito terminale, preinstallato prima dell'intonaco e montato dopo la finitura murale.
+    product: product/mtp-elec-switch
+    trade: electrical
+    result: element/mep-switching-device
+    steps:
+      - *elec-rough-in
+      - <<: *elec-fit
+        adds: [product/mtp-elec-switch]
+      - <<: *elec-test
+        checklist:
+          - en: Every switch operates the assigned circuit or group
+            de: Jeder Schalter schaltet den zugeordneten Stromkreis bzw. die Gruppe
+            fr: Chaque interrupteur commande le circuit ou le groupe attribué
+            it: Ogni interruttore comanda il circuito o il gruppo assegnato
+          - en: Protective conductor and residual current device tripping tested
+            de: Schutzleiter und Auslösung des Fehlerstromschutzes geprüft
+            fr: Conducteur de protection et déclenchement du différentiel contrôlés
+            it: Conduttore di protezione e scatto del differenziale controllati
+
+  - id: method/mep-light-fixture
+    label:
+      en: Light fixture
+      de: Leuchte
+      fr: Luminaire
+      it: Apparecchio di illuminazione
+    definition:
+      en: Ceiling or wall luminaire connected to a lighting circuit and fitted after the ceiling finish.
+      de: Decken- oder Wandleuchte an einem Lichtstromkreis, nach der Deckenoberfläche montiert.
+      fr: Luminaire de plafond ou de mur raccordé à un circuit d'éclairage et monté après le revêtement de plafond.
+      it: Apparecchio a soffitto o a parete collegato a un circuito di illuminazione e montato dopo la finitura del soffitto.
+    product: product/mtp-elec-light
+    trade: electrical
+    result: element/mep-light-fixture
+    steps:
+      - <<: *elec-rough-in
+        checklist:
+          - en: Ceiling outlet boxes or cable tails set at the luminaire positions
+            de: Deckenauslässe bzw. Kabelenden an den Leuchtenpositionen gesetzt
+            fr: Boîtes de plafond ou extrémités de câble posées aux positions des luminaires
+            it: Cassette a soffitto o estremità di cavo posate alle posizioni dei luminari
+          - en: Fixing points or suspensions for heavy luminaires prepared
+            de: Befestigungspunkte bzw. Abhängungen für schwere Leuchten vorbereitet
+            fr: Points de fixation ou suspensions pour luminaires lourds préparés
+            it: Punti di fissaggio o sospensioni per luminari pesanti preparati
+      - <<: *elec-fit
+        label:
+          en: Fit luminaire
+          de: Leuchte montieren
+          fr: Monter le luminaire
+          it: Montare il luminare
+        requires: [rough-in-complete, ceiling-finish-complete]
+        adds: [product/mtp-elec-light]
+        checklist:
+          - en: Luminaire fixed and connected, aligned with the ceiling grid and neighbouring luminaires
+            de: Leuchte befestigt und angeschlossen, auf Deckenraster und benachbarte Leuchten ausgerichtet
+            fr: Luminaire fixé et raccordé, aligné sur le treillis de plafond et les luminaires voisins
+            it: Luminare fissato e collegato, allineato alla griglia del soffitto e ai luminari adiacenti
+      - <<: *elec-test
+        checklist:
+          - en: Lighting circuits, dimming, and presence control tested
+            de: Lichtstromkreise, Dimmung und Präsenzsteuerung geprüft
+            fr: Circuits d'éclairage, gradation et commande de présence contrôlés
+            it: Circuiti di illuminazione, dimmerazione e comando presenza controllati
+          - en: Emergency luminaires tested for duration on battery
+            de: Notleuchten auf Batterie-Betriebsdauer geprüft
+            fr: Luminaires de secours contrôlés pour l'autonomie sur batterie
+            it: Luminari di emergenza controllati per l'autonomia a batteria
+
+  # --- Data ---
+
+  - id: method/mep-data-outlet
+    label:
+      en: Data outlet
+      de: Datendose
+      fr: Prise de données
+      it: Presa dati
+    definition:
+      en: Data outlet terminating a horizontal cable from the patch panel, certified as a permanent link.
+      de: Datendose als Abschluss eines horizontalen Kabels vom Patchpanel, als Übertragungsstrecke gemessen.
+      fr: Prise de données terminant un câble horizontal depuis le panneau de brassage, certifiée comme liaison permanente.
+      it: Presa dati che termina un cavo orizzontale dal pannello di permutazione, certificata come collegamento permanente.
+    product: product/mtp-data-data-outlet
+    trade: telecommunications
+    result: element/mep-outlet
+    steps:
+      - *elec-rough-in
+      - <<: *elec-fit
+        label:
+          en: Terminate outlet
+          de: Dose auflegen
+          fr: Terminer la prise
+          it: Terminazione della presa
+        adds: [product/mtp-data-data-outlet]
+        checklist:
+          - en: Cable terminated in the outlet module per the labelling scheme, bend radius kept
+            de: Kabel gemäss Beschriftungskonzept im Dosenmodul aufgelegt, Biegeradien eingehalten
+            fr: Câble terminé dans le module de prise selon le schéma d'étiquetage, rayon de courbure respecté
+            it: Cavo terminato nel modulo presa secondo lo schema di etichettatura, raggio di curvatura rispettato
+      - id: certify
+        label:
+          en: Certify link
+          de: Strecke messen
+          fr: Certifier la liaison
+          it: Certificare il collegamento
+        requires: [device-fitted]
+        produces: [link-certified]
+        checklist:
+          - en: Permanent link measured against the specified cabling class
+            de: Übertragungsstrecke gegen die vorgegebene Verkabelungsklasse gemessen
+            fr: Liaison permanente mesurée selon la classe de câblage spécifiée
+            it: Collegamento permanente misurato secondo la classe di cablaggio specificata
+        hold_point:
+          en: Measurement report handed over
+          de: Messprotokoll übergeben
+          fr: Procès-verbal de mesure remis
+          it: Verbale di misura consegnato
+
+  - id: method/mep-wifi-access-point
+    label:
+      en: WiFi access point
+      de: WLAN-Access-Point
+      fr: Point d'accès WiFi
+      it: Access point WiFi
+    definition:
+      en: Ceiling-mounted access point powered over the data cable and configured for the planned coverage.
+      de: Deckenmontierter Access Point, über das Datenkabel gespeist und für die geplante Abdeckung konfiguriert.
+      fr: Point d'accès monté au plafond, alimenté par le câble de données et configuré pour la couverture prévue.
+      it: Access point montato a soffitto, alimentato tramite cavo dati e configurato per la copertura prevista.
+    product: product/mtp-data-wifi-ap
+    trade: telecommunications
+    result: element/mep-communications-appliance
+    steps:
+      - <<: *elec-rough-in
+        checklist:
+          - en: Data cable led to the planned access point position in the ceiling
+            de: Datenkabel zur geplanten Access-Point-Position in der Decke geführt
+            fr: Câble de données mené à la position prévue du point d'accès dans le plafond
+            it: Cavo dati condotto alla posizione prevista dell'access point nel soffitto
+      - <<: *elec-fit
+        label:
+          en: Mount access point
+          de: Access Point montieren
+          fr: Monter le point d'accès
+          it: Montare l'access point
+        requires: [rough-in-complete, ceiling-finish-complete]
+        adds: [product/mtp-data-wifi-ap]
+        checklist:
+          - en: Access point mounted and connected, orientation as planned
+            de: Access Point montiert und angeschlossen, Ausrichtung gemäss Planung
+            fr: Point d'accès monté et raccordé, orientation selon le projet
+            it: Access point montato e collegato, orientamento secondo progetto
+      - id: commissioning
+        label:
+          en: Configure and measure coverage
+          de: Konfigurieren und Abdeckung messen
+          fr: Configurer et mesurer la couverture
+          it: Configurare e misurare la copertura
+        requires: [device-fitted]
+        produces: [access-point-operational]
+        checklist:
+          - en: Access point adopted by the controller and powered over Ethernet
+            de: Access Point vom Controller übernommen und über PoE versorgt
+            fr: Point d'accès adopté par le contrôleur et alimenté via PoE
+            it: Access point adottato dal controller e alimentato via PoE
+          - en: Coverage measured on site against the planned signal levels
+            de: Abdeckung vor Ort gegen die geplanten Signalpegel gemessen
+            fr: Couverture mesurée sur site selon les niveaux de signal prévus
+            it: Copertura misurata in sito rispetto ai livelli di segnale previsti
+
+  - id: method/mep-sensor-actuator
+    label:
+      en: Sensor or actuator
+      de: Sensor oder Aktor
+      fr: Capteur ou actionneur
+      it: Sensore o attuatore
+    definition:
+      en: Room or field sensor or actuator wired to the KNX or BACnet bus, addressed, and tested data point by data point.
+      de: Raum- oder Feldsensor bzw. Aktor am KNX- oder BACnet-Bus, adressiert und Datenpunkt für Datenpunkt geprüft.
+      fr: Capteur ou actionneur de pièce ou de terrain câblé sur le bus KNX ou BACnet, adressé et contrôlé point de données par point de données.
+      it: Sensore o attuatore ambiente o di campo cablato sul bus KNX o BACnet, indirizzato e controllato punto dati per punto dati.
+    product: product/mtp-data-sensor-actuator
+    trade: building-automation
+    result: [element/mep-sensor, element/mep-actuator]
+    steps:
+      - <<: *elec-rough-in
+        checklist:
+          - en: Bus cable and back boxes or mounting points set at the planned positions
+            de: Buskabel und Dosen bzw. Befestigungspunkte an den geplanten Lagen gesetzt
+            fr: Câble de bus et boîtes ou points de fixation posés aux positions prévues
+            it: Cavo bus e cassette o punti di fissaggio posati alle posizioni previste
+      - <<: *elec-fit
+        adds: [product/mtp-data-sensor-actuator]
+        checklist:
+          - en: Device mounted, connected to the bus, and sensor not exposed to heat sources or draughts
+            de: Gerät montiert, an den Bus angeschlossen, Fühler nicht Wärmequellen oder Zugluft ausgesetzt
+            fr: Appareil monté, raccordé au bus, sonde non exposée à des sources de chaleur ou courants d'air
+            it: Apparecchio montato, collegato al bus, sonda non esposta a fonti di calore o correnti d'aria
+      - id: address
+        label:
+          en: Address and parametrise
+          de: Adressieren und parametrieren
+          fr: Adresser et paramétrer
+          it: Indirizzare e parametrizzare
+        requires: [device-fitted, power-supply-available]
+        produces: [device-addressed]
+        checklist:
+          - en: Device addressed and parametrised per the data point list
+            de: Gerät gemäss Datenpunktliste adressiert und parametriert
+            fr: Appareil adressé et paramétré selon la liste des points de données
+            it: Apparecchio indirizzato e parametrizzato secondo l'elenco dei punti dati
+      - id: data-point-test
+        label:
+          en: Data point test
+          de: Datenpunkttest
+          fr: Essai des points de données
+          it: Prova dei punti dati
+        requires: [device-addressed]
+        produces: [data-points-tested]
+        checklist:
+          - en: Every data point checked end to end from field device to management system
+            de: Jeder Datenpunkt durchgängig vom Feldgerät bis zum Leitsystem geprüft
+            fr: Chaque point de données contrôlé de bout en bout du dispositif de terrain au système de gestion
+            it: Ogni punto dati controllato da capo a fine dal dispositivo di campo al sistema di gestione
+        hold_point:
+          en: Data point test report signed before handover
+          de: Datenpunkttestprotokoll vor der Übergabe unterzeichnet
+          fr: Procès-verbal d'essai des points de données signé avant la remise
+          it: Verbale di prova dei punti dati firmato prima della consegna
+
+  # --- Ventilation ---
+
+  - id: method/mep-air-valve
+    label:
+      en: Air valve or diffuser
+      de: Luftventil oder Luftauslass
+      fr: Bouche ou diffuseur d'air
+      it: Bocchetta o diffusore d'aria
+    definition:
+      en: Supply or extract air valve or diffuser fitted in the finished ceiling or wall and adjusted to its design air flow.
+      de: Zu- oder Abluftventil bzw. Luftauslass in der fertigen Decke oder Wand montiert und auf die Planluftmenge eingestellt.
+      fr: Bouche ou diffuseur de soufflage ou d'extraction monté dans le plafond ou le mur fini et réglé au débit d'air de projet.
+      it: Bocchetta o diffusore di mandata o estrazione montato nel soffitto o nella parete finita e regolato alla portata d'aria di progetto.
+    product: product/mtp-vent-air-valve
+    trade: hvac
+    result: element/mep-air-terminal
+    steps:
+      - *air-rough-in
+      - id: fit
+        label:
+          en: Fit valve or diffuser
+          de: Ventil bzw. Auslass montieren
+          fr: Monter la bouche ou le diffuseur
+          it: Montare la bocchetta o il diffusore
+        requires: [rough-in-complete, ceiling-finish-complete]
+        produces: [terminal-fitted]
+        adds: [product/mtp-vent-air-valve]
+        checklist:
+          - en: Terminal fitted flush and aligned with the ceiling grid
+            de: Endgerät bündig und auf das Deckenraster ausgerichtet montiert
+            fr: Terminal monté affleurant et aligné sur le treillis de plafond
+            it: Terminale montato a filo e allineato alla griglia del soffitto
+        tolerances: [alignment]
+      - *air-adjust
+
+  - id: method/mep-air-grille
+    label:
+      en: Air grille
+      de: Luftgitter
+      fr: Grille d'air
+      it: Griglia d'aria
+    definition:
+      en: Supply, extract, or transfer grille fitted in the finished wall or ceiling and adjusted to its design air flow.
+      de: Zu-, Ab- oder Überströmgitter in der fertigen Wand oder Decke montiert und auf die Planluftmenge eingestellt.
+      fr: Grille de soufflage, d'extraction ou de transfert montée dans le mur ou le plafond fini et réglée au débit d'air de projet.
+      it: Griglia di mandata, estrazione o trasferimento montata nella parete o nel soffitto finito e regolata alla portata d'aria di progetto.
+    product: product/mtp-vent-grille
+    trade: hvac
+    result: element/mep-air-terminal
+    steps:
+      - *air-rough-in
+      - id: fit
+        label:
+          en: Fit grille
+          de: Gitter montieren
+          fr: Monter la grille
+          it: Montare la griglia
+        requires: [rough-in-complete, wall-substrate-ready]
+        produces: [terminal-fitted]
+        adds: [product/mtp-vent-grille]
+        checklist:
+          - en: Grille fitted flush, level, and with the damper accessible
+            de: Gitter bündig und waagrecht montiert, Regulierklappe zugänglich
+            fr: Grille montée affleurante et de niveau, registre accessible
+            it: Griglia montata a filo e a livello, serranda accessibile
+        tolerances: [levelness, alignment]
+      - *air-adjust
+
+  # --- Heating and cooling ---
+
+  - id: method/mep-radiator
+    label:
+      en: Radiator
+      de: Heizkörper
+      fr: Radiateur
+      it: Radiatore
+    definition:
+      en: Panel or column radiator hung on the finished wall, connected to the heating circuit, and hydraulically balanced.
+      de: Platten- oder Röhrenradiator an der fertigen Wand montiert, an den Heizkreis angeschlossen und hydraulisch abgeglichen.
+      fr: Radiateur à panneaux ou à colonnes accroché au mur fini, raccordé au circuit de chauffage et équilibré hydrauliquement.
+      it: Radiatore a pannelli o a colonne appeso alla parete finita, collegato al circuito di riscaldamento e bilanciato idraulicamente.
+    product: product/mtp-heat-radiator
+    trade: hvac
+    result: element/mep-space-heater
+    steps:
+      - *pipe-rough-in
+      - *pipe-test
+      - id: hang
+        label:
+          en: Hang radiator
+          de: Heizkörper montieren
+          fr: Accrocher le radiateur
+          it: Appendere il radiatore
+        requires: [rough-in-tested, wall-substrate-ready]
+        produces: [radiator-hung]
+        adds: [product/mtp-heat-radiator]
+        checklist:
+          - en: Radiator hung level on brackets with the specified distance to wall and floor
+            de: Heizkörper waagrecht auf Konsolen mit vorgegebenem Wand- und Bodenabstand montiert
+            fr: Radiateur accroché de niveau sur consoles avec la distance prévue au mur et au sol
+            it: Radiatore appeso a livello su mensole con la distanza prevista dalla parete e dal pavimento
+          - en: Valve and lockshield connected
+            de: Ventil und Rücklaufverschraubung angeschlossen
+            fr: Vanne et raccord de retour connectés
+            it: Valvola e raccordo di ritorno collegati
+        tolerances: [levelness]
+      - id: balance
+        label:
+          en: Fill and balance
+          de: Füllen und abgleichen
+          fr: Remplir et équilibrer
+          it: Riempire e bilanciare
+        requires: [radiator-hung]
+        produces: [radiator-in-service]
+        checklist:
+          - en: Radiator vented, thermostatic valve preset to the balancing value
+            de: Heizkörper entlüftet, Thermostatventil auf den Abgleichwert voreingestellt
+            fr: Radiateur purgé, vanne thermostatique préréglée à la valeur d'équilibrage
+            it: Radiatore sfiattato, valvola termostatica preregolata al valore di bilanciamento
+        meets: [requirement/sia-384-1]
+
+  - id: method/mep-underfloor-heating-manifold
+    label:
+      en: Underfloor heating manifold
+      de: Heizkreisverteiler Fussbodenheizung
+      fr: Collecteur de chauffage par le sol
+      it: Collettore riscaldamento a pavimento
+    definition:
+      en: Manifold in a wall cabinet connected to the riser and to the underfloor heating loops, tested before the screed is laid.
+      de: Verteiler im Wandschrank, an Steigleitung und Fussbodenheizkreise angeschlossen, vor dem Einbringen des Unterlagsbodens geprüft.
+      fr: Collecteur dans une armoire murale raccordé à la colonne et aux boucles de chauffage par le sol, contrôlé avant la pose de la chape.
+      it: Collettore in armadio a parete collegato alla colonna e ai circuiti di riscaldamento a pavimento, controllato prima della posa del massetto.
+    product: product/mtp-heat-ufh-manifold
+    trade: hvac
+    result: element/mep-valve
+    steps:
+      - id: cabinet
+        label:
+          en: Set manifold cabinet
+          de: Verteilerschrank setzen
+          fr: Poser l'armoire de collecteur
+          it: Posizionare l'armadio collettore
+        requires: [primary-structure-complete]
+        produces: [cabinet-set]
+        adds: [product/mtp-heat-ufh-manifold]
+        checklist:
+          - en: Cabinet set plumb in the recess at the planned height, manifold mounted
+            de: Schrank lotrecht in der Nische auf geplanter Höhe gesetzt, Verteiler montiert
+            fr: Armoire posée d'aplomb dans la niche à la hauteur prévue, collecteur monté
+            it: Armadio posizionato a piombo nella nicchia all'altezza prevista, collettore montato
+        tolerances: [verticality, device-position]
+      - id: connect-loops
+        label:
+          en: Connect riser and loops
+          de: Steigleitung und Heizkreise anschliessen
+          fr: Raccorder la colonne et les boucles
+          it: Collegare la colonna e i circuiti
+        requires: [cabinet-set, distribution-network-ready]
+        produces: [loops-connected]
+        checklist:
+          - en: Supply and return from the riser connected with shut-off valves and heat meter
+            de: Vor- und Rücklauf ab Steigleitung mit Absperrungen und Wärmezähler angeschlossen
+            fr: Aller et retour depuis la colonne raccordés avec vannes d'arrêt et compteur de chaleur
+            it: Mandata e ritorno dalla colonna collegati con valvole di intercettazione e contatore di calore
+          - en: Heating loops connected and labelled by room
+            de: Heizkreise angeschlossen und nach Räumen beschriftet
+            fr: Boucles de chauffage raccordées et étiquetées par local
+            it: Circuiti di riscaldamento collegati e etichettati per locale
+      - id: pressure-test
+        label:
+          en: Pressure test
+          de: Druckprobe
+          fr: Essai de pression
+          it: Prova di pressione
+        requires: [loops-connected]
+        produces: [loops-tested]
+        checklist:
+          - en: Loops held at test pressure, pressure kept on while the screed is laid
+            de: Heizkreise auf Prüfdruck gehalten, Druck während des Einbringens des Unterlagsbodens belassen
+            fr: Boucles maintenues à la pression d'essai, pression maintenue pendant la pose de la chape
+            it: Circuiti mantenuti alla pressione di prova, pressione mantenuta durante la posa del massetto
+        hold_point:
+          en: Pressure test recorded before the screed is laid
+          de: Druckprobe vor dem Einbringen des Unterlagsbodens protokolliert
+          fr: Essai de pression consigné avant la pose de la chape
+          it: Prova di pressione registrata prima della posa del massetto
+      - id: balance
+        label:
+          en: Balance and heat up
+          de: Abgleichen und aufheizen
+          fr: Équilibrer et chauffer
+          it: Bilanciare e riscaldare
+        requires: [loops-tested, power-supply-available]
+        trades: [building-automation]
+        produces: [manifold-in-service]
+        checklist:
+          - en: Loop flows set to the balancing values, room actuators connected
+            de: Kreisdurchflüsse auf die Abgleichwerte eingestellt, Stellantriebe angeschlossen
+            fr: Débits des boucles réglés aux valeurs d'équilibrage, actionneurs de pièce raccordés
+            it: Portate dei circuiti impostate ai valori di bilanciamento, attuatori ambiente collegati
+          - en: Screed heating programme run and recorded
+            de: Aufheizprogramm des Unterlagsbodens gefahren und protokolliert
+            fr: Programme de chauffe de la chape exécuté et consigné
+            it: Programma di riscaldamento del massetto eseguito e registrato
+        meets: [requirement/sia-384-1]
+
+  - id: method/mep-fan-coil-heating
+    label:
+      en: Fan coil (heating)
+      de: Gebläsekonvektor (Heizen)
+      fr: Ventilo-convecteur (chauffage)
+      it: Ventilconvettore (riscaldamento)
+    definition:
+      en: Fan coil unit for heating, mounted in the ceiling void or on the floor and connected to the heating circuit.
+      de: Gebläsekonvektor für Heizbetrieb, im Deckenhohlraum oder am Boden montiert und an den Heizkreis angeschlossen.
+      fr: Ventilo-convecteur pour le chauffage, monté dans le vide de plafond ou au sol et raccordé au circuit de chauffage.
+      it: Ventilconvettore per riscaldamento, montato nel vano soffitto o a pavimento e collegato al circuito di riscaldamento.
+    product: product/mtp-heat-fan-coil
+    trade: hvac
+    result: element/mep-unitary-equipment
+    steps:
+      - <<: *hvac-unit-mount
+        adds: [product/mtp-heat-fan-coil]
+      - *hvac-connect
+      - *pipe-test
+      - <<: *hvac-fill
+        checklist:
+          - en: Circuit filled and vented
+            de: Kreis gefüllt und entlüftet
+            fr: Circuit rempli et purgé
+            it: Circuito riempito e sfiattato
+          - en: Pipes and fittings insulated
+            de: Leitungen und Armaturen gedämmt
+            fr: Tuyaux et raccords isolés
+            it: Tubi e raccordi isolati
+      - *hvac-commission
+
+  - id: method/mep-fan-coil-cooling
+    label:
+      en: Fan coil (cooling)
+      de: Gebläsekonvektor (Kühlen)
+      fr: Ventilo-convecteur (refroidissement)
+      it: Ventilconvettore (raffreddamento)
+    definition:
+      en: Fan coil unit for cooling, mounted in the ceiling void or on the floor, connected to the chilled water circuit and condensate drain.
+      de: Gebläsekonvektor für Kühlbetrieb, im Deckenhohlraum oder am Boden montiert, an Kaltwasserkreis und Kondensatablauf angeschlossen.
+      fr: Ventilo-convecteur pour le refroidissement, monté dans le vide de plafond ou au sol, raccordé au circuit d'eau glacée et à l'évacuation des condensats.
+      it: Ventilconvettore per raffreddamento, montato nel vano soffitto o a pavimento, collegato al circuito acqua refrigerata e allo scarico condensa.
+    product: product/mtp-cool-fan-coil
+    trade: hvac
+    result: element/mep-unitary-equipment
+    steps:
+      - <<: *hvac-unit-mount
+        adds: [product/mtp-cool-fan-coil]
+      - <<: *hvac-connect
+        checklist:
+          - en: Supply and return connected with shut-off and balancing valves
+            de: Vor- und Rücklauf mit Absperr- und Regulierventilen angeschlossen
+            fr: Aller et retour raccordés avec vannes d'arrêt et d'équilibrage
+            it: Mandata e ritorno collegati con valvole di intercettazione e bilanciamento
+          - en: Condensate drain connected with fall and siphon, drip tray tested with water
+            de: Kondensatablauf mit Gefälle und Siphon angeschlossen, Kondensatwanne mit Wasser geprüft
+            fr: Évacuation des condensats raccordée avec pente et siphon, bac à condensats contrôlé à l'eau
+            it: Scarico condensa collegato con pendenza e sifone, vaschetta condensa controllata con acqua
+      - *pipe-test
+      - *hvac-fill
+      - *hvac-commission
+
+  - id: method/mep-chilled-ceiling-panel
+    label:
+      en: Chilled ceiling panel
+      de: Kühldeckenelement
+      fr: Panneau de plafond refroidissant
+      it: Pannello soffitto raffreddante
+    definition:
+      en: Metal ceiling panels with water-carrying registers, hung in the ceiling grid and connected to the chilled water circuit with hoses.
+      de: Metalldeckenplatten mit wasserführenden Registern, im Deckenraster eingehängt und mit Schläuchen an den Kaltwasserkreis angeschlossen.
+      fr: Panneaux de plafond métalliques avec registres à eau, accrochés dans le treillis de plafond et raccordés au circuit d'eau glacée par flexibles.
+      it: Pannelli a soffitto metallici con registri ad acqua, agganciati alla griglia del soffitto e collegati al circuito acqua refrigerata con tubi flessibili.
+    product: product/mtp-cool-ceiling-panel
+    trade: hvac
+    result: element/mep-cooled-beam
+    steps:
+      - id: hang-panels
+        label:
+          en: Hang panels
+          de: Platten einhängen
+          fr: Accrocher les panneaux
+          it: Agganciare i pannelli
+        requires: [ceiling-void-services-complete]
+        trades: [ceiling]
+        produces: [unit-mounted]
+        adds: [product/mtp-cool-ceiling-panel]
+        checklist:
+          - en: Panels hung in the grid, joints even and in line
+            de: Platten im Raster eingehängt, Fugen gleichmässig und fluchtend
+            fr: Panneaux accrochés dans le treillis, joints réguliers et alignés
+            it: Pannelli agganciati alla griglia, giunti uniformi e allineati
+        tolerances: [flatness, joint-width]
+      - <<: *hvac-connect
+        checklist:
+          - en: Registers connected to the distribution pipes with hoses, flow direction as planned
+            de: Register mit Schläuchen an die Verteilleitungen angeschlossen, Durchflussrichtung gemäss Planung
+            fr: Registres raccordés aux tuyauteries de distribution avec flexibles, sens d'écoulement selon le projet
+            it: Registri collegati alle tubazioni di distribuzione con flessibili, direzione di flusso secondo progetto
+      - *pipe-test
+      - *hvac-fill
+      - <<: *hvac-commission
+        checklist:
+          - en: Supply temperature control and dew point sensors tested
+            de: Vorlauftemperaturregelung und Taupunktfühler geprüft
+            fr: Régulation de température de départ et sondes de point de rosée contrôlées
+            it: Regolazione temperatura di mandata e sonde punto di rugiada controllate
+          - en: Water flow measured and balanced per zone
+            de: Wassermenge je Zone gemessen und einreguliert
+            fr: Débit d'eau mesuré et équilibré par zone
+            it: Portata d'acqua misurata e bilanciata per zona
+
+  - id: method/mep-chilled-beam
+    label:
+      en: Chilled beam
+      de: Kühlbalken
+      fr: Poutre froide
+      it: Trave fredda
+    definition:
+      en: Active or passive chilled beam suspended from the slab and connected to the chilled water circuit and, if active, to the supply air.
+      de: Aktiver oder passiver Kühlbalken, an der Decke abgehängt und an den Kaltwasserkreis sowie bei aktiver Ausführung an die Zuluft angeschlossen.
+      fr: Poutre froide active ou passive suspendue à la dalle et raccordée au circuit d'eau glacée et, si active, à l'air de soufflage.
+      it: Trave fredda attiva o passiva sospesa alla soletta e collegata al circuito acqua refrigerata e, se attiva, all'aria di mandata.
+    product: product/mtp-cool-chilled-beam
+    trade: hvac
+    result: element/mep-cooled-beam
+    steps:
+      - <<: *hvac-unit-mount
+        adds: [product/mtp-cool-chilled-beam]
+      - <<: *hvac-connect
+        checklist:
+          - en: Supply and return connected with shut-off and balancing valves
+            de: Vor- und Rücklauf mit Absperr- und Regulierventilen angeschlossen
+            fr: Aller et retour raccordés avec vannes d'arrêt et d'équilibrage
+            it: Mandata e ritorno collegati con valvole di intercettazione e bilanciamento
+          - en: Supply air connected airtight for active beams
+            de: Zuluft bei aktiven Balken luftdicht angeschlossen
+            fr: Air de soufflage raccordé étanche à l'air pour les poutres actives
+            it: Aria di mandata collegata a tenuta d'aria per le travi attive
+      - *pipe-test
+      - *hvac-fill
+      - <<: *hvac-commission
+        checklist:
+          - en: Water and air flows measured and balanced
+            de: Wasser- und Luftmengen gemessen und einreguliert
+            fr: Débits d'eau et d'air mesurés et équilibrés
+            it: Portate d'acqua e d'aria misurate e bilanciate
+          - en: Dew point sensors and supply temperature control tested
+            de: Taupunktfühler und Vorlauftemperaturregelung geprüft
+            fr: Sondes de point de rosée et régulation de température de départ contrôlées
+            it: Sonde punto di rugiada e regolazione temperatura di mandata controllate
+        meets: [requirement/sia-382-1]
+
+  # --- Fresh water ---
+
+  - id: method/mep-tap
+    label:
+      en: Tap
+      de: Wasserhahn
+      fr: Robinet
+      it: Rubinetto
+    definition:
+      en: Basin or sink tap connected to cold and hot water branches and fitted after the wall finish.
+      de: Waschtisch- oder Spültischarmatur, an Kalt- und Warmwasser angeschlossen und nach der Wandoberfläche montiert.
+      fr: Robinetterie de lavabo ou d'évier raccordée aux dérivations d'eau froide et chaude et montée après le revêtement mural.
+      it: Rubinetteria di lavabo o lavello collegata alle derivazioni di acqua fredda e calda e montata dopo la finitura murale.
+    product: product/mtp-fw-tap
+    trade: plumbing
+    result: element/mep-sanitary-terminal
+    steps:
+      - *pipe-rough-in
+      - *pipe-test
+      - <<: *sanitary-fit
+        adds: [product/mtp-fw-tap]
+      - *sanitary-function
+
+  - id: method/mep-shower
+    label:
+      en: Shower
+      de: Dusche
+      fr: Douche
+      it: Doccia
+    definition:
+      en: Shower with concealed mixer body set in the wall, sealed into the waterproofing, and fitted after tiling.
+      de: Dusche mit Unterputz-Grundkörper in der Wand, in die Abdichtung eingebunden und nach dem Plattenbelag montiert.
+      fr: Douche avec corps de mitigeur encastré dans le mur, intégré à l'étanchéité et montée après le carrelage.
+      it: Doccia con corpo miscelatore a incasso nella parete, integrato nell'impermeabilizzazione e montata dopo la piastrellatura.
+    product: product/mtp-fw-shower
+    trade: plumbing
+    result: element/mep-sanitary-terminal
+    steps:
+      - <<: *pipe-rough-in
+        checklist:
+          - en: Concealed mixer body set at the planned position, depth, and height
+            de: Unterputz-Grundkörper an geplanter Lage, Tiefe und Höhe gesetzt
+            fr: Corps de mitigeur encastré posé à la position, profondeur et hauteur prévues
+            it: Corpo miscelatore a incasso posizionato alla posizione, profondità e altezza previste
+          - en: Cold and hot water branches connected
+            de: Kalt- und Warmwasseranschluss angeschlossen
+            fr: Dérivations d'eau froide et chaude raccordées
+            it: Derivazioni acqua fredda e calda collegate
+      - *pipe-test
+      - id: seal-collar
+        label:
+          en: Seal into waterproofing
+          de: In Abdichtung einbinden
+          fr: Intégrer à l'étanchéité
+          it: Integrare nell'impermeabilizzazione
+        requires: [rough-in-tested]
+        trades: [tiling]
+        produces: [collar-sealed]
+        checklist:
+          - en: Sealing collar of the mixer body bonded into the wet-area waterproofing
+            de: Dichtmanschette des Grundkörpers in die Verbundabdichtung eingebunden
+            fr: Manchette d'étanchéité du corps de mitigeur collée dans l'étanchéité des zones humides
+            it: Manicotto di tenuta del corpo miscelatore incorporato nell'impermeabilizzazione delle zone umide
+      - <<: *sanitary-fit
+        requires: [collar-sealed, wall-substrate-ready]
+        adds: [product/mtp-fw-shower]
+        checklist:
+          - en: Trim, mixer, and shower head fitted, joints to the tiles sealed
+            de: Rosette, Mischer und Brause montiert, Fugen zu den Platten abgedichtet
+            fr: Rosace, mitigeur et pomme de douche montés, joints avec le carrelage étanchés
+            it: Rosetta, miscelatore e soffione montati, giunti con le piastrelle sigillati
+      - *sanitary-function
+
+  - id: method/mep-wc-flush
+    label:
+      en: WC flush cistern
+      de: WC-Spülkasten
+      fr: Réservoir de chasse WC
+      it: Cassetta di risciacquo WC
+    definition:
+      en: Concealed cistern in a pre-wall installation frame, closed by the wall and finished with the flush plate.
+      de: Unterputz-Spülkasten im Vorwand-Installationselement, durch die Wand geschlossen und mit der Betätigungsplatte abgeschlossen.
+      fr: Réservoir encastré dans un élément d'installation en pré-mur, fermé par le mur et terminé par la plaque de déclenchement.
+      it: Cassetta a incasso in elemento di installazione a predoso, chiusa dalla parete e completata con la placca di azionamento.
+    product: product/mtp-fw-wc-flush
+    trade: plumbing
+    result: element/mep-sanitary-terminal
+    steps:
+      - id: frame
+        label:
+          en: Set installation frame
+          de: Installationselement setzen
+          fr: Poser l'élément d'installation
+          it: Posizionare l'elemento di installazione
+        requires: [primary-structure-complete, distribution-network-ready]
+        produces: [rough-in-complete]
+        adds: [product/mtp-fw-wc-flush]
+        checklist:
+          - en: Frame fixed to floor and wall, plumb, at the planned position and height
+            de: Element an Boden und Wand befestigt, lotrecht, an geplanter Lage und Höhe
+            fr: Élément fixé au sol et au mur, d'aplomb, à la position et hauteur prévues
+            it: Elemento fissato a pavimento e parete, a piombo, alla posizione e altezza previste
+          - en: Water supply connected to the cistern valve
+            de: Wasserzuleitung an das Füllventil angeschlossen
+            fr: Alimentation d'eau raccordée à la soupape de remplissage
+            it: Alimentazione acqua collegata alla valvola di riempimento
+        tolerances: [verticality, device-position]
+      - *pipe-test
+      - <<: *sanitary-fit
+        label:
+          en: Fit flush plate
+          de: Betätigungsplatte montieren
+          fr: Monter la plaque de déclenchement
+          it: Montare la placca di azionamento
+        adds: []
+        checklist:
+          - en: Flush plate fitted flush with the finished wall, aligned with the tiles
+            de: Betätigungsplatte bündig mit der fertigen Wand montiert, auf die Platten ausgerichtet
+            fr: Plaque de déclenchement montée affleurante au mur fini, alignée sur le carrelage
+            it: Placca di azionamento montata a filo con la parete finita, allineata alle piastrelle
+        tolerances: [alignment]
+      - <<: *sanitary-function
+        checklist:
+          - en: Cistern fills and flushes with the set volumes, no running water
+            de: Spülkasten füllt und spült mit den eingestellten Mengen, kein Nachlaufen
+            fr: Réservoir se remplit et chasse avec les volumes réglés, pas de fuite continue
+            it: Cassetta si riempie e scarica con i volumi impostati, nessun stillicidio
+
+  # --- Waste water ---
+
+  - id: method/mep-floor-drain
+    label:
+      en: Floor drain
+      de: Bodenablauf
+      fr: Avaloir de sol
+      it: Scarico a pavimento
+    definition:
+      en: Floor drain set in the slab or screed, connected to the drain, sealed into the waterproofing, and fitted with its grating.
+      de: Bodenablauf in Decke oder Unterlagsboden versetzt, an die Entwässerung angeschlossen, in die Abdichtung eingebunden und mit Rost versehen.
+      fr: Avaloir de sol posé dans la dalle ou la chape, raccordé à l'évacuation, intégré à l'étanchéité et équipé de sa grille.
+      it: Scarico a pavimento posato nella soletta o nel massetto, collegato allo scarico, integrato nell'impermeabilizzazione e fornito di griglia.
+    product: product/mtp-ww-floor-drain
+    trade: plumbing
+    result: element/mep-waste-terminal
+    steps:
+      - <<: *drain-rough-in
+        label:
+          en: Set drain body
+          de: Ablaufkörper versetzen
+          fr: Poser le corps d'avaloir
+          it: Posizionare il corpo scarico
+        adds: [product/mtp-ww-floor-drain]
+        checklist:
+          - en: Drain body set at the planned position and height, connected to the drain pipe
+            de: Ablaufkörper an geplanter Lage und Höhe versetzt, an die Abwasserleitung angeschlossen
+            fr: Corps d'avaloir posé à la position et hauteur prévues, raccordé à la tuyauterie d'évacuation
+            it: Corpo scarico posizionato alla posizione e altezza previste, collegato alla tubazione di scarico
+          - en: Odour trap and fire collar fitted where required
+            de: Geruchsverschluss und Brandschutzmanschette wo gefordert eingebaut
+            fr: Siphon et collier coupe-feu montés où exigé
+            it: Sifone e collare antincendio montati dove richiesto
+      - *drain-test
+      - id: seal-flange
+        label:
+          en: Seal into waterproofing
+          de: In Abdichtung einbinden
+          fr: Intégrer à l'étanchéité
+          it: Integrare nell'impermeabilizzazione
+        requires: [rough-in-tested]
+        trades: [waterproofing]
+        produces: [flange-sealed]
+        checklist:
+          - en: Waterproofing clamped or bonded to the drain flange
+            de: Abdichtung am Ablaufflansch eingeklemmt bzw. eingeklebt
+            fr: Étanchéité serrée ou collée sur la bride de l'avaloir
+            it: Impermeabilizzazione serrata o incollata sulla flangia dello scarico
+        hold_point:
+          en: Waterproofing connection inspected before the floor covering is laid
+          de: Abdichtungsanschluss vor dem Verlegen des Belags abgenommen
+          fr: Raccordement d'étanchéité réceptionné avant la pose du revêtement de sol
+          it: Collegamento impermeabilizzazione collaudato prima della posa del rivestimento
+      - id: grating
+        label:
+          en: Fit grating
+          de: Rost montieren
+          fr: Monter la grille
+          it: Montare la griglia
+        requires: [flange-sealed, floor-finish-complete]
+        produces: [drain-in-service]
+        checklist:
+          - en: Top piece set flush with the floor finish, floor falls towards the drain
+            de: Aufsatz bündig mit dem Belag versetzt, Belag mit Gefälle zum Ablauf
+            fr: Couronne posée affleurante au revêtement, sol en pente vers l'avaloir
+            it: Elemento superiore posato a filo con il rivestimento, pavimento in pendenza verso lo scarico
+          - en: Drain flow tested with water
+            de: Ablaufleistung mit Wasser geprüft
+            fr: Débit de l'avaloir contrôlé à l'eau
+            it: Portata dello scarico controllata con acqua
+        tolerances: [slope]
+
+  - id: method/mep-wc-outlet
+    label:
+      en: WC outlet
+      de: WC-Ablauf
+      fr: Évacuation WC
+      it: Scarico WC
+    definition:
+      en: WC drain connection in the installation frame, with the WC pan fitted after the wall finish.
+      de: WC-Abwasseranschluss im Installationselement, WC-Schale nach der Wandoberfläche montiert.
+      fr: Raccordement d'évacuation WC dans l'élément d'installation, cuvette WC montée après le revêtement mural.
+      it: Collegamento scarico WC nell'elemento di installazione, vaso WC montato dopo la finitura murale.
+    product: product/mtp-ww-wc-outlet
+    trade: plumbing
+    result: element/mep-waste-terminal
+    steps:
+      - *drain-rough-in
+      - *drain-test
+      - <<: *sanitary-fit
+        label:
+          en: Fit WC pan
+          de: WC-Schale montieren
+          fr: Monter la cuvette WC
+          it: Montare il vaso WC
+        adds: [product/mtp-ww-wc-outlet]
+        checklist:
+          - en: WC pan fixed to the frame at the planned height, connector sealed
+            de: WC-Schale auf geplanter Höhe am Element befestigt, Anschlussstutzen abgedichtet
+            fr: Cuvette WC fixée à l'élément à la hauteur prévue, raccord étanché
+            it: Vaso WC fissato all'elemento all'altezza prevista, raccordo sigillato
+          - en: Joint between pan and wall sealed
+            de: Fuge zwischen Schale und Wand abgedichtet
+            fr: Joint entre cuvette et mur étanché
+            it: Giunto tra vaso e parete sigillato
+      - id: function-test
+        label:
+          en: Flush test
+          de: Spülprüfung
+          fr: Essai de chasse
+          it: Prova di scarico
+        requires: [fixture-fitted]
+        produces: [fixture-in-service]
+        checklist:
+          - en: Flush clears the pan, no leaks at the connector
+            de: Spülung reinigt die Schale vollständig, keine Undichtheit am Anschluss
+            fr: La chasse nettoie complètement la cuvette, aucune fuite au raccord
+            it: Lo scarico pulisce completamente il vaso, nessuna perdita al raccordo
+        meets: [requirement/sn-592000]
+
+  - id: method/mep-sink-drain
+    label:
+      en: Sink drain
+      de: Spülbeckenablauf
+      fr: Évacuation d'évier
+      it: Scarico lavello
+    definition:
+      en: Drain connection for a sink or basin, with the trap fitted together with the fixture.
+      de: Abwasseranschluss für Spül- oder Waschbecken, Siphon zusammen mit dem Apparat montiert.
+      fr: Raccordement d'évacuation pour évier ou lavabo, siphon monté avec l'appareil.
+      it: Collegamento scarico per lavello o lavabo, sifone montato insieme all'apparecchio.
+    product: product/mtp-ww-sink-drain
+    trade: plumbing
+    result: element/mep-waste-terminal
+    steps:
+      - *drain-rough-in
+      - *drain-test
+      - <<: *sanitary-fit
+        label:
+          en: Fit trap
+          de: Siphon montieren
+          fr: Monter le siphon
+          it: Montare il sifone
+        adds: [product/mtp-ww-sink-drain]
+        checklist:
+          - en: Trap and waste fitted to the fixture and connected to the stub
+            de: Siphon und Ablaufgarnitur am Apparat montiert und an den Stutzen angeschlossen
+            fr: Siphon et bonde montés sur l'appareil et raccordés à l'embout
+            it: Sifone e scarico montati sull'apparecchio e collegati al boccaglio
+      - id: function-test
+        label:
+          en: Drain test
+          de: Ablaufprüfung
+          fr: Essai d'évacuation
+          it: Prova di scarico
+        requires: [fixture-fitted]
+        produces: [fixture-in-service]
+        checklist:
+          - en: Fixture filled and drained, no leaks, trap seal retained
+            de: Apparat gefüllt und entleert, keine Undichtheit, Sperrwasser bleibt erhalten
+            fr: Appareil rempli et vidé, aucune fuite, garde d'eau du siphon conservée
+            it: Apparecchio riempito e svuotato, nessuna perdita, guarnizione idraulica del sifone mantenuta
+
+  # --- Special media and fire ---
+
+  - id: method/mep-gas-outlet
+    label:
+      en: Gas outlet valve
+      de: Gasentnahmestelle
+      fr: Prise de gaz
+      it: Presa gas
+    definition:
+      en: Gas outlet valve at the end of a gas branch, tightness tested and released for connection of the appliance.
+      de: Gasentnahmeventil am Ende einer Gasleitung, auf Dichtheit geprüft und für den Geräteanschluss freigegeben.
+      fr: Vanne de prise de gaz en extrémité d'une dérivation gaz, contrôlée pour l'étanchéité et libérée pour le raccordement de l'appareil.
+      it: Valvola di presa gas all'estremità di una derivazione gas, controllata per la tenuta e rilasciata per il collegamento dell'apparecchio.
+    product: product/mtp-sm-gas-outlet
+    trade: plumbing
+    result: element/mep-gas-terminal
+    steps:
+      - *pipe-rough-in
+      - <<: *pipe-test
+        label:
+          en: Gas tightness test
+          de: Gasdichtheitsprüfung
+          fr: Essai d'étanchéité gaz
+          it: Prova di tenuta gas
+        checklist:
+          - en: Load test and tightness test of the gas branch carried out
+            de: Belastungs- und Dichtheitsprüfung der Gasleitung durchgeführt
+            fr: Essai de charge et d'étanchéité de la dérivation gaz effectués
+            it: Prova di carico e di tenuta della derivazione gas eseguite
+        hold_point:
+          en: Tightness test recorded before the pipe is concealed
+          de: Dichtheitsprüfung vor dem Verdecken der Leitung protokolliert
+          fr: Essai d'étanchéité consigné avant l'encastrement de la tuyauterie
+          it: Prova di tenuta registrata prima della copertura della tubazione
+        meets: [requirement/svgw-g1]
+      - <<: *sanitary-fit
+        label:
+          en: Fit outlet valve
+          de: Entnahmeventil montieren
+          fr: Monter la vanne de prise
+          it: Montare la valvola di presa
+        adds: [product/mtp-sm-gas-outlet]
+        checklist:
+          - en: Outlet valve with safety coupling fixed at the planned position and labelled
+            de: Entnahmeventil mit Sicherheitskupplung an geplanter Lage befestigt und beschriftet
+            fr: Vanne de prise avec raccord de sécurité fixée à la position prévue et étiquetée
+            it: Valvola di presa con innesto di sicurezza fissata alla posizione prevista e etichettata
+      - id: function-test
+        label:
+          en: Function test
+          de: Funktionsprüfung
+          fr: Essai de fonctionnement
+          it: Prova di funzionamento
+        requires: [fixture-fitted]
+        produces: [fixture-in-service]
+        checklist:
+          - en: Valve operates and closes tight, no leak at the coupling
+            de: Ventil öffnet und schliesst dicht, keine Undichtheit an der Kupplung
+            fr: Vanne s'ouvre et se ferme étanche, aucune fuite au raccord
+            it: Valvola apre e chiude a tenuta, nessuna perdita all'innesto
+
+  - id: method/mep-sprinkler-head
+    label:
+      en: Sprinkler head
+      de: Sprinklerkopf
+      fr: Tête de sprinkler
+      it: Testina sprinkler
+    definition:
+      en: Sprinkler head on a drop from the sprinkler network, positioned in the ceiling grid and fitted after the ceiling finish.
+      de: Sprinklerkopf an einem Abgang des Sprinklernetzes, im Deckenraster positioniert und nach der Deckenoberfläche montiert.
+      fr: Tête de sprinkler sur un départ du réseau sprinkler, positionnée dans le treillis de plafond et montée après le revêtement de plafond.
+      it: Testina sprinkler su un ramo della rete sprinkler, posizionata nella griglia del soffitto e montata dopo la finitura del soffitto.
+    product: product/mtp-sm-sprinkler-head
+    trade: sprinkler
+    result: element/mep-fire-suppression-terminal
+    steps:
+      - <<: *pipe-rough-in
+        checklist:
+          - en: Drops led to the head positions coordinated with the ceiling grid and luminaires
+            de: Abgänge zu den Kopfpositionen geführt, mit Deckenraster und Leuchten koordiniert
+            fr: Départs menés aux positions des têtes, coordonnés avec le treillis de plafond et les luminaires
+            it: Diramazioni condotte alle posizioni delle testine, coordinate con la griglia del soffitto e i luminari
+      - <<: *pipe-test
+        meets: [requirement/vkf-19-15]
+      - id: fit
+        label:
+          en: Fit heads
+          de: Köpfe montieren
+          fr: Monter les têtes
+          it: Montare le testine
+        requires: [rough-in-tested, ceiling-finish-complete]
+        produces: [heads-fitted]
+        adds: [product/mtp-sm-sprinkler-head]
+        checklist:
+          - en: Heads and rosettes fitted with the specified temperature rating and deflector distance
+            de: Köpfe und Rosetten mit vorgegebener Auslösetemperatur und Deflektorabstand montiert
+            fr: Têtes et rosaces montées avec la température de déclenchement et la distance du déflecteur prescrites
+            it: Testine e rosette montate con la temperatura di intervento e la distanza del deflettore prescritte
+          - en: Protective caps removed, heads not painted or covered
+            de: Schutzkappen entfernt, Köpfe nicht überstrichen oder abgedeckt
+            fr: Capuchons de protection retirés, têtes non peintes ni couvertes
+            it: Cappucci di protezione rimossi, testine non verniciate né coperte
+        tolerances: [device-position]
+      - id: acceptance
+        label:
+          en: Acceptance
+          de: Abnahme
+          fr: Réception
+          it: Collaudo
+        requires: [heads-fitted]
+        produces: [heads-in-service]
+        checklist:
+          - en: System filled, alarm valve and flow switches tested
+            de: Anlage gefüllt, Alarmventil und Strömungsmelder geprüft
+            fr: Installation remplie, vanne d'alarme et détecteurs de débit contrôlés
+            it: Impianto riempito, valvola di allarme e rilevatori di flusso controllati
+        hold_point:
+          en: Acceptance by the fire authority or its recognised inspector
+          de: Abnahme durch die Brandschutzbehörde bzw. die anerkannte Prüfstelle
+          fr: Réception par l'autorité de protection incendie ou son organe de contrôle reconnu
+          it: Collaudo dall'autorità antincendio o dal suo organo di controllo riconosciuto
+        meets: [requirement/vkf-19-15]
+
+  - id: method/mep-hose-reel
+    label:
+      en: Hose reel
+      de: Wandhydrant
+      fr: Hydrant mural
+      it: Idrante a muro
+    definition:
+      en: Hose reel cabinet connected to the fire-fighting water supply, tested for flow and pressure, and signed.
+      de: Wandhydrantenschrank, an die Löschwasserversorgung angeschlossen, auf Durchfluss und Druck geprüft und signalisiert.
+      fr: Armoire d'hydrant mural raccordée à l'alimentation en eau d'extinction, contrôlée en débit et pression, et signalisée.
+      it: Armadio idrante a muro collegato all'alimentazione acqua antincendio, controllato per portata e pressione, e segnalato.
+    product: product/mtp-sm-hose-reel
+    trade: sprinkler
+    result: element/mep-fire-suppression-terminal
+    steps:
+      - id: cabinet
+        label:
+          en: Set cabinet
+          de: Schrank setzen
+          fr: Poser l'armoire
+          it: Posizionare l'armadio
+        requires: [primary-structure-complete]
+        produces: [cabinet-set]
+        adds: [product/mtp-sm-hose-reel]
+        checklist:
+          - en: Cabinet set flush or surface-mounted at the planned position and height
+            de: Schrank bündig oder aufgesetzt an geplanter Lage und Höhe montiert
+            fr: Armoire montée affleurante ou en saillie à la position et hauteur prévues
+            it: Armadio montato a filo o a vista alla posizione e altezza previste
+        tolerances: [device-position]
+      - <<: *pipe-rough-in
+        requires: [cabinet-set, distribution-network-ready]
+        checklist:
+          - en: Supply pipe connected to the hose reel valve
+            de: Zuleitung an das Hydrantenventil angeschlossen
+            fr: Tuyauterie d'alimentation raccordée à la vanne de l'hydrant
+            it: Tubazione di alimentazione collegata alla valvola dell'idrante
+        tolerances: []
+      - *pipe-test
+      - id: function-test
+        label:
+          en: Flow test and signage
+          de: Durchflussprüfung und Signalisation
+          fr: Essai de débit et signalisation
+          it: Prova di portata e segnaletica
+        requires: [rough-in-tested]
+        produces: [hose-reel-in-service]
+        checklist:
+          - en: Hose unrolls freely, flow and pressure at the nozzle measured
+            de: Schlauch rollt frei ab, Durchfluss und Druck am Strahlrohr gemessen
+            fr: Tuyau se déroule librement, débit et pression à la lance mesurés
+            it: Tubo si svolge liberamente, portata e pressione alla lancia misurate
+          - en: Cabinet signed
+            de: Schrank signalisiert
+            fr: Armoire signalisée
+            it: Armadio segnalato
+        meets: [requirement/vkf-18-15]
+
+  - id: method/mep-fire-damper
+    label:
+      en: Fire damper
+      de: Brandschutzklappe
+      fr: Clapet coupe-feu
+      it: Serranda tagliafuoco
+    definition:
+      en: Certified fire damper set in a fire-rated wall or slab, firestopped as tested, and connected to the ductwork.
+      de: Zertifizierte Brandschutzklappe in brandabschnittsbildender Wand oder Decke versetzt, gemäss Prüfung abgeschottet und an die Kanäle angeschlossen.
+      fr: Clapet coupe-feu certifié posé dans un mur ou une dalle coupe-feu, calfeutré coupe-feu selon l'essai, et raccordé aux gaines.
+      it: Serranda tagliafuoco certificata posizionata in parete o soletta tagliafuoco, sigillata antincendio secondo la prova, e collegata ai canali.
+    product: product/mtp-fire-fire-damper
+    trade: hvac
+    result: element/mep-damper
+    steps:
+      - id: set
+        label:
+          en: Set damper
+          de: Klappe versetzen
+          fr: Poser le clapet
+          it: Posizionare la serranda
+        requires: [primary-structure-complete]
+        produces: [damper-set]
+        adds: [product/mtp-fire-fire-damper]
+        checklist:
+          - en: Damper set in the fire-rated wall or slab in the tested orientation and position
+            de: Klappe in geprüfter Einbaulage in der brandabschnittsbildenden Wand bzw. Decke versetzt
+            fr: Clapet posé dans le mur ou la dalle coupe-feu dans l'orientation et la position d'essai
+            it: Serranda posizionata nella parete o soletta tagliafuoco nell'orientamento e posizione di prova
+        tolerances: [device-position]
+      - id: firestop
+        label:
+          en: Firestop
+          de: Abschotten
+          fr: Calfeutrement coupe-feu
+          it: Sigillatura antincendio
+        requires: [damper-set]
+        trades: [fire-protection]
+        produces: [damper-firestopped]
+        checklist:
+          - en: Annular gap closed with the system tested for the damper
+            de: Ringspalt mit dem für die Klappe geprüften System verschlossen
+            fr: Jeu annulaire fermé avec le système testé pour le clapet
+            it: Interstizio anulare chiuso con il sistema collaudato per la serranda
+        hold_point:
+          en: Installation checked against the certificate before ducts are connected
+          de: Einbau vor dem Anschliessen der Kanäle gegen das Zertifikat geprüft
+          fr: Pose contrôlée par rapport au certificat avant le raccordement des gaines
+          it: Installazione controllata rispetto al certificato prima del collegamento dei canali
+        meets: [requirement/vkf-25-15]
+      - id: connect
+        label:
+          en: Connect ducts
+          de: Kanäle anschliessen
+          fr: Raccorder les gaines
+          it: Collegare i canali
+        requires: [damper-firestopped, distribution-network-ready]
+        produces: [damper-connected]
+        checklist:
+          - en: Ducts connected with flexible connectors, inspection opening accessible
+            de: Kanäle mit elastischen Stutzen angeschlossen, Revisionsöffnung zugänglich
+            fr: Gaines raccordées avec manchons souples, ouverture de visite accessible
+            it: Canali collegati con manicotti flessibili, apertura di ispezione accessibile
+      - id: function-test
+        label:
+          en: Function test
+          de: Funktionsprüfung
+          fr: Essai de fonctionnement
+          it: Prova di funzionamento
+        requires: [damper-connected]
+        produces: [damper-in-service]
+        checklist:
+          - en: Damper released and reset, closing confirmed at the end switch
+            de: Klappe ausgelöst und zurückgestellt, Schliessung am Endschalter bestätigt
+            fr: Clapet déclenché et réarmé, fermeture confirmée au contact de fin de course
+            it: Serranda rilasciata e ripristinata, chiusura confermata al finecorsa
+        meets: [requirement/vkf-25-15]
+
+  - id: method/mep-fire-damper-actuator
+    label:
+      en: Fire damper actuator
+      de: Brandschutzklappen-Antrieb
+      fr: Actionneur de clapet coupe-feu
+      it: Attuatore serranda tagliafuoco
+    definition:
+      en: Motorised actuator on a fire damper, wired to the building automation or fire alarm control, and tested for closing time.
+      de: Motorischer Antrieb an einer Brandschutzklappe, auf Gebäudeautomation oder Brandmeldezentrale aufgeschaltet und auf Schliesszeit geprüft.
+      fr: Actionneur motorisé sur un clapet coupe-feu, câblé à l'automatisation du bâtiment ou à la centrale d'alarme incendie, et contrôlé pour le temps de fermeture.
+      it: Attuatore motorizzato su serranda tagliafuoco, cablato all'automazione dell'edificio o alla centrale antincendio, e controllato per il tempo di chiusura.
+    product: product/mtp-fire-fire-damper-actuator
+    trade: building-automation
+    result: element/mep-actuator
+    steps:
+      - <<: *elec-rough-in
+        checklist:
+          - en: Cable led to the damper position with functional integrity where required
+            de: Kabel zur Klappenposition geführt, mit Funktionserhalt wo gefordert
+            fr: Câble mené à la position du clapet avec intégrité de fonctionnement où exigé
+            it: Cavo condotto alla posizione della serranda con integrità di funzionamento dove richiesto
+      - id: mount
+        label:
+          en: Mount actuator
+          de: Antrieb montieren
+          fr: Monter l'actionneur
+          it: Montare l'attuatore
+        requires: [rough-in-complete]
+        produces: [device-fitted]
+        adds: [product/mtp-fire-fire-damper-actuator]
+        checklist:
+          - en: Damper installed and accessible, actuator mounted on the damper shaft
+            de: Klappe eingebaut und zugänglich, Antrieb auf die Klappenachse montiert
+            fr: Clapet installé et accessible, actionneur monté sur l'axe du clapet
+            it: Serranda installata e accessibile, attuatore montato sull'asse della serranda
+          - en: Actuator and end switches connected
+            de: Antrieb und Endschalter angeschlossen
+            fr: Actionneur et contacts de fin de course raccordés
+            it: Attuatore e finecorsa collegati
+      - id: function-test
+        label:
+          en: Function test
+          de: Funktionsprüfung
+          fr: Essai de fonctionnement
+          it: Prova di funzionamento
+        requires: [device-fitted, power-supply-available]
+        produces: [actuator-in-service]
+        checklist:
+          - en: Closing on power loss and on fire alarm signal tested, closing time measured
+            de: Schliessen bei Stromausfall und bei Brandalarm geprüft, Schliesszeit gemessen
+            fr: Fermeture sur perte d'alimentation et sur signal d'alarme incendie contrôlée, temps de fermeture mesuré
+            it: Chiusura su mancanza di alimentazione e su segnale di allarme incendio controllata, tempo di chiusura misurato
+          - en: Position signals received by the control system
+            de: Stellungsmeldungen vom Leitsystem empfangen
+            fr: Signaux de position reçus par le système de gestion
+            it: Segnali di posizione ricevuti dal sistema di gestione
+        hold_point:
+          en: Integrated test with the fire alarm system recorded before handover
+          de: Integraler Test mit der Brandmeldeanlage vor der Übergabe protokolliert
+          fr: Essai intégré avec le système d'alarme incendie consigné avant la remise
+          it: Prova integrata con l'impianto di allarme incendio registrata prima della consegna
+        meets: [requirement/vkf-25-15]
+
+  - id: method/mep-smoke-detector
+    label:
+      en: Smoke detector
+      de: Rauchmelder
+      fr: Détecteur de fumée
+      it: Rilevatore di fumo
+    definition:
+      en: Automatic smoke detector on a detector line, mounted after the ceiling finish and tested with the fire alarm control panel.
+      de: Automatischer Rauchmelder an einer Meldelinie, nach der Deckenoberfläche montiert und mit der Brandmeldezentrale geprüft.
+      fr: Détecteur de fumée automatique sur une ligne de détection, monté après le revêtement de plafond et contrôlé avec la centrale d'alarme incendie.
+      it: Rilevatore di fumo automatico su una linea di rivelazione, montato dopo la finitura del soffitto e controllato con la centrale antincendio.
+    product: product/mtp-fire-smoke-detector
+    trade: fire-alarm
+    result: [element/mep-sensor, element/mep-alarm]
+    steps:
+      - <<: *elec-rough-in
+        checklist:
+          - en: Detector line cable and boxes set at the planned detector positions
+            de: Meldelinienkabel und Dosen an den geplanten Melderpositionen gesetzt
+            fr: Câble de ligne de détection et boîtes posés aux positions de détecteurs prévues
+            it: Cavo di linea di rivelazione e cassette posati alle posizioni dei rilevatori previste
+          - en: Detectors in ceiling voids and raised floors provided with remote indicators
+            de: Melder in Hohlräumen und Doppelböden mit Parallelanzeigen vorgesehen
+            fr: Détecteurs dans les vides de plafond et planchers surélevés munis d'indicateurs déportés
+            it: Rilevatori nei vani soffitto e pavimenti sopraelevati muniti di indicatori remoti
+      - <<: *elec-fit
+        label:
+          en: Mount detectors
+          de: Melder montieren
+          fr: Monter les détecteurs
+          it: Montare i rilevatori
+        requires: [rough-in-complete, ceiling-finish-complete]
+        adds: [product/mtp-fire-smoke-detector]
+        checklist:
+          - en: Bases and detectors mounted, dust covers left on until final cleaning
+            de: Sockel und Melder montiert, Staubschutzkappen bis zur Endreinigung belassen
+            fr: Socles et détecteurs montés, capuchons antipoussière laissés jusqu'au nettoyage final
+            it: Basi e rilevatori montati, cappucci antipolvere lasciati fino alla pulizia finale
+        tolerances: [device-position]
+      - id: acceptance
+        label:
+          en: Programme and test
+          de: Programmieren und prüfen
+          fr: Programmer et contrôler
+          it: Programmare e controllare
+        requires: [device-fitted, power-supply-available]
+        produces: [detectors-in-service]
+        checklist:
+          - en: Every detector triggered and the alarm received at the control panel with the correct text
+            de: Jeder Melder ausgelöst und Alarm mit korrektem Text an der Zentrale empfangen
+            fr: Chaque détecteur déclenché et alarme reçue à la centrale avec le texte correct
+            it: Ogni rilevatore attivato e allarme ricevuto in centrale con il testo corretto
+          - en: Dust covers removed
+            de: Staubschutzkappen entfernt
+            fr: Capuchons antipoussière retirés
+            it: Cappucci antipolvere rimossi
+        hold_point:
+          en: Acceptance by the fire authority before handover
+          de: Abnahme durch die Brandschutzbehörde vor der Übergabe
+          fr: Réception par l'autorité de protection incendie avant la remise
+          it: Collaudo dall'autorità antincendio prima della consegna
+        meets: [requirement/vkf-20-15]
