@@ -51,6 +51,14 @@ jobs:
           fetch-depth: 0
           submodules: false
 
+      # Method YAML lives in the Reference; the SKOS check regenerates from that checkout.
+      - name: Checkout pragmaticBIM Reference
+        uses: actions/checkout@v5
+        with:
+          repository: pragmaticBIM/pragmaticBIM-reference
+          path: _reference
+          fetch-depth: 1
+
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
@@ -63,6 +71,8 @@ jobs:
           python scripts/build_site.py check
 
       - name: Validate construction methods
+        env:
+          PBS_REFERENCE_PATH: ${{ github.workspace }}/_reference
         run: python scripts/generate_construction_method_vocabulary.py --check
 
       - name: Install LinkML
