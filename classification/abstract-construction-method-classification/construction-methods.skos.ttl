@@ -234,10 +234,6 @@
   skos:definition "Herausnehmbare Bodenplatten auf höhenverstellbaren Stützen mit Installationshohlraum darunter."@de ;
   skos:definition "Panneaux de plancher amovibles sur plots réglables avec vide technique en dessous."@fr ;
   skos:definition "Pannelli di pavimento amovibili su piedini regolabili con vano impianti sottostante."@it ;
-  skos:scopeNote "Steps: 1. Pedestals; 2. Services in the void; 3. Lay panels; 4. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Stützen; 2. Installationen im Hohlraum; 3. Platten verlegen; 4. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Plots; 2. Installations dans le vide; 3. Pose des panneaux; 4. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Piedini; 2. Impianti nel vano; 3. Posa dei pannelli; 4. Zoccolini e raccordi."@it ;
   dcterms:identifier "access-floor" .
 
 :METHOD-ALUMINIUM-WINDOW a skos:Concept ;
@@ -252,10 +248,6 @@
   skos:definition "Thermisch getrenntes Aluminiumfenster, in der Wandöffnung befestigt."@de ;
   skos:definition "Fenêtre aluminium à rupture de pont thermique, fixée dans l'ouverture murale."@fr ;
   skos:definition "Finestra in alluminio a taglio termico, fissata nell'apertura muraria."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Fix frame; 3. Seal connection; 4. Glazing and sashes; 5. Sill and finishing."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Rahmen befestigen; 3. Anschluss abdichten; 4. Verglasung und Flügel; 5. Fensterbank und Abschluss."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Fixation du cadre; 3. Étanchéité du raccordement; 4. Vitrage et vantaux; 5. Appui et finition."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Fissaggio del telaio; 3. Sigillatura del collegamento; 4. Vetrazione e ante; 5. Davanzale e finitura."@it ;
   dcterms:identifier "aluminium-window" .
 
 :METHOD-ARTIFICIAL-STONE-FLOOR a skos:Concept ;
@@ -270,10 +262,6 @@
   skos:definition "Terrazzo- oder Kunststeinplatten im Kleber- oder Mörtelbett verlegt, verfugt, geschliffen und versiegelt."@de ;
   skos:definition "Carreaux en terrazzo ou pierre artificielle posés au mortier-colle ou au mortier, jointoyés, meulés et scellés."@fr ;
   skos:definition "Piastrelle in terrazzo o pietra artificiale posate in colla o malta, stuccate, levigate e sigillate."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Prime and level; 3. Lay in adhesive; 4. Grout and seal; 5. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Grundieren und Spachteln; 3. Im Kleber verlegen; 4. Verfugen und Versiegeln; 5. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Primaire et ragréage; 3. Pose au mortier-colle; 4. Jointoiement et étanchéité; 5. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Primer e livellamento; 3. Posa in colla; 4. Stuccatura e sigillatura; 5. Zoccolini e raccordi."@it ;
   dcterms:identifier "artificial-stone-floor" .
 
 :METHOD-ARTIFICIAL-STONE-WALL-ANCHORED a skos:Concept ;
@@ -288,10 +276,6 @@
   skos:definition "Kunststeinplatten an Ankern vor der Wand versetzt."@de ;
   skos:definition "Panneaux en pierre artificielle posés sur ancrages devant le mur."@fr ;
   skos:definition "Pannelli in pietra artificiale montati su ancoraggi davanti alla parete."@it ;
-  skos:scopeNote "Steps: 1. Anchors; 2. Hang panels."@en ;
-  skos:scopeNote "Schritte: 1. Anker; 2. Platten versetzen."@de ;
-  skos:scopeNote "Étapes: 1. Ancrages; 2. Pose des panneaux."@fr ;
-  skos:scopeNote "Fasi: 1. Ancoraggi; 2. Montaggio dei pannelli."@it ;
   dcterms:identifier "artificial-stone-wall-anchored" .
 
 :METHOD-ARTIFICIAL-STONE-WALL-BONDED a skos:Concept ;
@@ -306,10 +290,6 @@
   skos:definition "Kunststeinplatten im Kleber auf die Wand verlegt."@de ;
   skos:definition "Carreaux en pierre artificielle collés sur le mur."@fr ;
   skos:definition "Piastrelle in pietra artificiale incollate sulla parete."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Fill and prime; 3. Lay in adhesive; 4. Grout and seal."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Spachteln und Grundieren; 3. Im Kleber verlegen; 4. Verfugen und Versiegeln."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Enduit et primaire; 3. Pose au mortier-colle; 4. Jointoiement et étanchéité."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Stuccatura e primer; 3. Posa in colla; 4. Stuccatura e sigillatura."@it ;
   dcterms:identifier "artificial-stone-wall-bonded" .
 
 :METHOD-BALUSTER-RAILING a skos:Concept ;
@@ -324,10 +304,6 @@
   skos:definition "Metallgeländer mit senkrechten Stäben zwischen Pfosten und Handlauf."@de ;
   skos:definition "Garde-corps métallique à barreaux verticaux entre montants et main courante."@fr ;
   skos:definition "Parapetto metallico con balustri verticali tra montanti e corrimano."@it ;
-  skos:scopeNote "Steps: 1. Posts and fixings; 2. Balusters and handrail; 3. Height and opening check."@en ;
-  skos:scopeNote "Schritte: 1. Pfosten und Befestigung; 2. Stäbe und Handlauf; 3. Höhen- und Öffnungskontrolle."@de ;
-  skos:scopeNote "Étapes: 1. Montants et fixations; 2. Barreaux et main courante; 3. Contrôle de hauteur et d'ouverture."@fr ;
-  skos:scopeNote "Fasi: 1. Montanti e fissaggi; 2. Balustri e corrimano; 3. Controllo di altezza e aperture."@it ;
   dcterms:identifier "baluster-railing" .
 
 :METHOD-BIPV-FACADE a skos:Concept ;
@@ -342,10 +318,6 @@
   skos:definition "Photovoltaikmodule als Fassadenbekleidung auf hinterlüfteter Unterkonstruktion, an den Wechselrichter angeschlossen."@de ;
   skos:definition "Modules photovoltaïques servant de bardage sur sous-construction ventilée, raccordés à l'onduleur."@fr ;
   skos:definition "Moduli fotovoltaici usati come rivestimento di facciata su sottostruttura ventilata, collegati all'inverter."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Insulation; 3. Wind barrier and rails; 4. Cladding; 5. Electrical connection; 6. Closures and flashings."@en ;
-  skos:scopeNote "Schritte: 1. Wandhalter; 2. Dämmung; 3. Winddichtung und Tragprofile; 4. Bekleidung; 5. Elektrischer Anschluss; 6. Abschlüsse und Bleche."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Isolation; 3. Pare-vent et profilés porteurs; 4. Bardage; 5. Raccordement électrique; 6. Habillages et tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a parete; 2. Isolamento; 3. Barriera al vento e profili portanti; 4. Rivestimento; 5. Collegamento elettrico; 6. Chiusure e lamierini."@it ;
   dcterms:identifier "bipv-facade" .
 
 :METHOD-BONDED-SCREED a skos:Concept ;
@@ -360,10 +332,6 @@
   skos:definition "Zementunterlagsboden direkt auf die vorbereitete Rohdecke verbunden."@de ;
   skos:definition "Chape ciment adhérente directement sur la dalle brute préparée."@fr ;
   skos:definition "Massetto cementizio aderente direttamente sulla soletta grezza preparata."@it ;
-  skos:scopeNote "Steps: 1. Prepare slab; 2. Place screed; 3. Dry out."@en ;
-  skos:scopeNote "Schritte: 1. Rohdecke vorbereiten; 2. Unterlagsboden einbringen; 3. Austrocknen."@de ;
-  skos:scopeNote "Étapes: 1. Préparer la dalle; 2. Mise en place de la chape; 3. Séchage."@fr ;
-  skos:scopeNote "Fasi: 1. Preparare la soletta; 2. Getto del massetto; 3. Essiccazione."@it ;
   dcterms:identifier "bonded-screed" .
 
 :METHOD-BORED-PILE a skos:Concept ;
@@ -378,10 +346,6 @@
   skos:definition "Ortbetonpfahl, bis in die tragfähige Schicht gebohrt und mit Bewehrungskorb versehen."@de ;
   skos:definition "Pieu en béton coulé en place foré jusqu'à la couche portante et armé d'une cage."@fr ;
   skos:definition "Palo in calcestruzzo gettato in opera trivellato fino allo strato portante e armato con gabbia."@it ;
-  skos:scopeNote "Steps: 1. Piling platform and setting out; 2. Bore and cast; 3. Testing and cut-off."@en ;
-  skos:scopeNote "Schritte: 1. Arbeitsebene und Absteckung; 2. Bohren und Betonieren; 3. Prüfung und Pfahlkopf."@de ;
-  skos:scopeNote "Étapes: 1. Plateforme de travail et implantation; 2. Forage et bétonnage; 3. Essais et tête de pieu."@fr ;
-  skos:scopeNote "Fasi: 1. Piano di lavoro e tracciamento; 2. Trivellazione e getto; 3. Prove e testa del palo."@it ;
   dcterms:identifier "bored-pile" .
 
 :METHOD-BRICK-SLIP-ETICS a skos:Concept ;
@@ -396,10 +360,6 @@
   skos:definition "Klinkerriemchen in die Armierungsschicht einer Aussenwärmedämmung geklebt und verfugt."@de ;
   skos:definition "Plaquettes de brique collées dans le sous-enduit armé d'une isolation par l'extérieur et jointoyées."@fr ;
   skos:definition "Listelli di mattone incollati nella rasatura armata di un cappotto e stuccati."@it ;
-  skos:scopeNote "Steps: 1. Bond and anchor insulation; 2. Reinforced base coat; 3. Bond slips; 4. Pointing."@en ;
-  skos:scopeNote "Schritte: 1. Dämmung kleben und dübeln; 2. Armierungsschicht; 3. Riemchen kleben; 4. Verfugen."@de ;
-  skos:scopeNote "Étapes: 1. Coller et cheviller l'isolation; 2. Sous-enduit armé; 3. Coller les plaquettes; 4. Jointoiement."@fr ;
-  skos:scopeNote "Fasi: 1. Incollare e tassellare l'isolamento; 2. Rasatura armata; 3. Incollare i listelli; 4. Stuccatura."@it ;
   dcterms:identifier "brick-slip-etics" .
 
 :METHOD-BRICK-SLIP-VENTILATED-FACADE a skos:Concept ;
@@ -414,10 +374,6 @@
   skos:definition "Klinkerriemchen oder -paneele auf hinterlüftetem Schienensystem über Dämmung."@de ;
   skos:definition "Plaquettes ou panneaux de brique accrochés sur système de rails ventilé sur isolation."@fr ;
   skos:definition "Listelli o pannelli di mattone montati su sistema di guide ventilato sopra isolamento."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Insulation; 3. Wind barrier and rails; 4. Cladding; 5. Closures and flashings."@en ;
-  skos:scopeNote "Schritte: 1. Wandhalter; 2. Dämmung; 3. Winddichtung und Tragprofile; 4. Bekleidung; 5. Abschlüsse und Bleche."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Isolation; 3. Pare-vent et profilés porteurs; 4. Bardage; 5. Habillages et tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a parete; 2. Isolamento; 3. Barriera al vento e profili portanti; 4. Rivestimento; 5. Chiusure e lamierini."@it ;
   dcterms:identifier "brick-slip-ventilated-facade" .
 
 :METHOD-CABLE-MESH-RAILING a skos:Concept ;
@@ -432,10 +388,6 @@
   skos:definition "Geländer mit gespannten Seilen oder Edelstahlnetz zwischen Pfosten."@de ;
   skos:definition "Garde-corps à câbles tendus ou filet inox entre montants."@fr ;
   skos:definition "Parapetto con cavi tesi o rete inox tra montanti."@it ;
-  skos:scopeNote "Steps: 1. Posts and fixings; 2. Cables or mesh; 3. Height and opening check."@en ;
-  skos:scopeNote "Schritte: 1. Pfosten und Befestigung; 2. Seile oder Netz; 3. Höhen- und Öffnungskontrolle."@de ;
-  skos:scopeNote "Étapes: 1. Montants et fixations; 2. Câbles ou filet; 3. Contrôle de hauteur et d'ouverture."@fr ;
-  skos:scopeNote "Fasi: 1. Montanti e fissaggi; 2. Cavi o rete; 3. Controllo di altezza e aperture."@it ;
   dcterms:identifier "cable-mesh-railing" .
 
 :METHOD-CARPET-FLOOR a skos:Concept ;
@@ -450,10 +402,6 @@
   skos:definition "Teppichbahnen oder -fliesen auf gespachteltem Unterlagsboden geklebt oder fixiert."@de ;
   skos:definition "Moquette en lés ou en dalles collée ou fixée sur chape ragréée."@fr ;
   skos:definition "Moquette in rotoli o piastrelle incollata o fissata su massetto livellato."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Prime and level; 3. Lay and bond; 4. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Grundieren und Spachteln; 3. Verlegen und Kleben; 4. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Primaire et ragréage; 3. Pose et collage; 4. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Primer e livellamento; 3. Posa e incollaggio; 4. Zoccolini e raccordi."@it ;
   dcterms:identifier "carpet-floor" .
 
 :METHOD-CAVITY-FLOOR a skos:Concept ;
@@ -468,10 +416,6 @@
   skos:definition "Durchgehender Boden aus Platten oder Fliessestrich auf Stützen über einem Installationshohlraum, mit Revisionsöffnungen."@de ;
   skos:definition "Plancher continu en panneaux ou chape fluide sur plots au-dessus d'un vide technique, avec trappes de visite."@fr ;
   skos:definition "Pavimento continuo in pannelli o massetto fluido su piedini sopra un vano impianti, con aperture di ispezione."@it ;
-  skos:scopeNote "Steps: 1. Pedestals; 2. Services in the void; 3. Deck; 4. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Stützen; 2. Installationen im Hohlraum; 3. Tragschicht; 4. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Plots; 2. Installations dans le vide; 3. Couche porteuse; 4. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Piedini; 2. Impianti nel vano; 3. Strato portante; 4. Zoccolini e raccordi."@it ;
   dcterms:identifier "cavity-floor" .
 
 :METHOD-CERAMIC-TILE-FLOOR a skos:Concept ;
@@ -486,10 +430,6 @@
   skos:definition "Keramik- oder Feinsteinzeugplatten im Dünnbett auf Unterlagsboden verlegt, verfugt und versiegelt."@de ;
   skos:definition "Carreaux céramiques ou grès cérame posés en couche mince sur chape, jointoyés et étanchés."@fr ;
   skos:definition "Piastrelle ceramiche o gres porcellanato posate a letto sottile sul massetto, stuccate e sigillate."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Prime and level; 3. Lay in adhesive; 4. Grout and seal; 5. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Grundieren und Spachteln; 3. Im Kleber verlegen; 4. Verfugen und Versiegeln; 5. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Primaire et ragréage; 3. Pose au mortier-colle; 4. Jointoiement et étanchéité; 5. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Primer e livellamento; 3. Posa in colla; 4. Stuccatura e sigillatura; 5. Zoccolini e raccordi."@it ;
   dcterms:identifier "ceramic-tile-floor" .
 
 :METHOD-CERAMIC-VENTILATED-FACADE a skos:Concept ;
@@ -504,10 +444,6 @@
   skos:definition "Keramikplatten oder -baguettes auf hinterlüfteter Unterkonstruktion geklemmt."@de ;
   skos:definition "Carreaux ou baguettes céramiques clipsés sur sous-construction ventilée."@fr ;
   skos:definition "Piastrelle o baguette ceramiche agganciate su sottostruttura ventilata."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Insulation; 3. Wind barrier and rails; 4. Cladding; 5. Closures and flashings."@en ;
-  skos:scopeNote "Schritte: 1. Wandhalter; 2. Dämmung; 3. Winddichtung und Tragprofile; 4. Bekleidung; 5. Abschlüsse und Bleche."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Isolation; 3. Pare-vent et profilés porteurs; 4. Bardage; 5. Habillages et tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a parete; 2. Isolamento; 3. Barriera al vento e profili portanti; 4. Rivestimento; 5. Chiusure e lamierini."@it ;
   dcterms:identifier "ceramic-ventilated-facade" .
 
 :METHOD-CERAMIC-WALL-TILE a skos:Concept ;
@@ -522,10 +458,6 @@
   skos:definition "Keramik- oder Feinsteinzeugplatten im Dünnbett geklebt, verfugt und versiegelt."@de ;
   skos:definition "Carreaux céramiques ou grès cérame collés en couche mince, jointoyés et étanchés."@fr ;
   skos:definition "Piastrelle ceramiche o gres porcellanato incollate a letto sottile, stuccate e sigillate."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Fill and prime; 3. Lay in adhesive; 4. Grout and seal."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Spachteln und Grundieren; 3. Im Kleber verlegen; 4. Verfugen und Versiegeln."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Enduit et primaire; 3. Pose au mortier-colle; 4. Jointoiement et étanchéité."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Stuccatura e primer; 3. Posa in colla; 4. Stuccatura e sigillatura."@it ;
   dcterms:identifier "ceramic-wall-tile" .
 
 :METHOD-CLAY-TILE-ROOF a skos:Concept ;
@@ -540,10 +472,6 @@
   skos:definition "Steildach mit Falz- oder Biberschwanzziegeln aus Ton auf Lattung über hinterlüftetem Unterdach."@de ;
   skos:definition "Toiture en pente couverte de tuiles à emboîtement ou plates en terre cuite sur lattage sur sous-toiture ventilée."@fr ;
   skos:definition "Tetto a falda coperto con tegole ad incastro o marsigliesi in laterizio su listellatura sopra sottotetto ventilato."@it ;
-  skos:scopeNote "Steps: 1. Underlay and counter-battens; 2. Battens; 3. Lay tiles; 4. Flashings and gutters."@en ;
-  skos:scopeNote "Schritte: 1. Unterdach und Konterlattung; 2. Lattung; 3. Ziegel eindecken; 4. Anschlussbleche und Rinnen."@de ;
-  skos:scopeNote "Étapes: 1. Sous-toiture et contre-lattage; 2. Lattage; 3. Pose des tuiles; 4. Solins et gouttières."@fr ;
-  skos:scopeNote "Fasi: 1. Sottotetto e controlistellatura; 2. Listellatura; 3. Posa delle tegole; 4. Lamierini di raccordo e grondaie."@it ;
   dcterms:identifier "clay-tile-roof" .
 
 :METHOD-CLT-SLAB a skos:Concept ;
@@ -558,10 +486,6 @@
   skos:definition "Decke aus Brettsperrholzelementen, per Kran verlegt, zur Scheibe verbunden und luftdicht abgeklebt."@de ;
   skos:definition "Dalle en panneaux de bois lamellé-croisé posés à la grue, assemblés en diaphragme et collés étanches à l'air."@fr ;
   skos:definition "Soletta in pannelli XLAM posati a gru, collegati a diaframma e nastrati a tenuta all'aria."@it ;
-  skos:scopeNote "Steps: 1. Erect elements; 2. Connect; 3. Airtight joints; 4. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Elemente verlegen; 2. Verbinden; 3. Luftdichte Stösse; 4. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Pose des éléments; 2. Assemblage; 3. Joints étanches à l'air; 4. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Posa degli elementi; 2. Collegamento; 3. Giunti a tenuta all'aria; 4. Sigillatura antincendio."@it ;
   dcterms:identifier "clt-slab" .
 
 :METHOD-COMPOSITE-BEAM-SLAB a skos:Concept ;
@@ -576,10 +500,6 @@
   skos:definition "Betondecke auf Stahlträgern betoniert oder verlegt und über Verbundmittel mit ihnen zum Verbund gebracht."@de ;
   skos:definition "Dalle béton coulée ou posée sur poutres acier et rendue mixte par des connecteurs."@fr ;
   skos:definition "Soletta in calcestruzzo gettata o posata su travi in acciaio e resa collaborante tramite connettori."@it ;
-  skos:scopeNote "Steps: 1. Erect beams; 2. Shear connectors; 3. Shoring; 4. Deck formwork; 5. Reinforcement; 6. Embeds and openings; 7. Pour and cure; 8. Fire protection and firestop."@en ;
-  skos:scopeNote "Schritte: 1. Träger montieren; 2. Verbundmittel; 3. Spriessung; 4. Deckenschalung; 5. Bewehrung; 6. Einlagen und Aussparungen; 7. Betonieren und Nachbehandeln; 8. Brandschutz und Abschottung."@de ;
-  skos:scopeNote "Étapes: 1. Montage des poutres; 2. Connecteurs; 3. Étaiement; 4. Coffrage de dalle; 5. Armature; 6. Inserts et réservations; 7. Bétonnage et cure; 8. Protection incendie et cloisonnement."@fr ;
-  skos:scopeNote "Fasi: 1. Montaggio delle travi; 2. Connettori; 3. Puntellatura; 4. Cassero di soletta; 5. Armatura; 6. Inserti e vani; 7. Getto e maturazione; 8. Protezione antincendio e compartimentazione."@it ;
   dcterms:identifier "composite-beam-slab" .
 
 :METHOD-COMPOSITE-DECK-SLAB a skos:Concept ;
@@ -594,10 +514,6 @@
   skos:definition "Profilblech auf Stahlträgern als verlorene Schalung, mit Kopfbolzendübeln und Ortbetonauflage."@de ;
   skos:definition "Bac acier posé sur poutres comme coffrage perdu, avec connecteurs et chape béton coulée en place."@fr ;
   skos:definition "Lamiera grecata posata su travi come cassero a perdere, con pioli e soletta in calcestruzzo gettata in opera."@it ;
-  skos:scopeNote "Steps: 1. Lay decking; 2. Shear studs; 3. Reinforcement; 4. Embeds and openings; 5. Pour and cure; 6. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Profilblech verlegen; 2. Kopfbolzendübel; 3. Bewehrung; 4. Einlagen und Aussparungen; 5. Betonieren und Nachbehandeln; 6. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Pose du bac acier; 2. Connecteurs; 3. Armature; 4. Inserts et réservations; 5. Bétonnage et cure; 6. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Posa della lamiera grecata; 2. Pioli; 3. Armatura; 4. Inserti e vani; 5. Getto e maturazione; 6. Sigillatura antincendio."@it ;
   dcterms:identifier "composite-deck-slab" .
 
 :METHOD-CONCRETE-TILE-ROOF a skos:Concept ;
@@ -612,10 +528,6 @@
   skos:definition "Steildach mit Betondachsteinen auf Lattung über hinterlüftetem Unterdach."@de ;
   skos:definition "Toiture en pente couverte de tuiles de béton sur lattage sur sous-toiture ventilée."@fr ;
   skos:definition "Tetto a falda coperto con tegole di cemento su listellatura sopra sottotetto ventilato."@it ;
-  skos:scopeNote "Steps: 1. Underlay and counter-battens; 2. Battens; 3. Lay tiles; 4. Flashings and gutters."@en ;
-  skos:scopeNote "Schritte: 1. Unterdach und Konterlattung; 2. Lattung; 3. Dachsteine eindecken; 4. Anschlussbleche und Rinnen."@de ;
-  skos:scopeNote "Étapes: 1. Sous-toiture et contre-lattage; 2. Lattage; 3. Pose des tuiles; 4. Solins et gouttières."@fr ;
-  skos:scopeNote "Fasi: 1. Sottotetto e controlistellatura; 2. Listellatura; 3. Posa delle tegole; 4. Lamierini di raccordo e grondaie."@it ;
   dcterms:identifier "concrete-tile-roof" .
 
 :METHOD-CONTINUOUS-ROOFLIGHT a skos:Concept ;
@@ -630,10 +542,6 @@
   skos:definition "Durchgehendes Lichtband aus Glas oder Polycarbonat auf langem Aufsatzkranz über einer Dachöffnung."@de ;
   skos:definition "Lanterneau continu en verre ou polycarbonate sur costière longue au-dessus d'une ouverture de toiture."@fr ;
   skos:definition "Lucernario continuo in vetro o policarbonato su rialzo lungo sopra un'apertura del tetto."@it ;
-  skos:scopeNote "Steps: 1. Upstand; 2. Seal to roof waterproofing; 3. Frame and glazing."@en ;
-  skos:scopeNote "Schritte: 1. Aufsatzkranz; 2. An Dachabdichtung anschliessen; 3. Tragprofile und Verglasung."@de ;
-  skos:scopeNote "Étapes: 1. Costière; 2. Raccordement à l'étanchéité de toiture; 3. Profilés porteurs et vitrage."@fr ;
-  skos:scopeNote "Fasi: 1. Rialzo; 2. Collegamento all'impermeabilizzazione del tetto; 3. Profili portanti e vetrazione."@it ;
   dcterms:identifier "continuous-rooflight" .
 
 :METHOD-CURTAIN-WALL-STICK a skos:Concept ;
@@ -648,10 +556,6 @@
   skos:definition "Vorhangfassade aus Pfosten und Riegeln, vor Ort auf Konsolen an den Deckenrändern montiert, verglast und abgedichtet."@de ;
   skos:definition "Mur-rideau en poteaux et traverses monté sur chantier sur consoles aux rives de dalle, vitrage et étanchéité en place."@fr ;
   skos:definition "Facciata continua in montanti e traversi montata in cantiere su mensole ai bordi di soletta, vetrata e impermeabilizzata in opera."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Mullions and transoms; 3. Connection membranes; 4. Glazing and infill panels; 5. Pressure plates and caps; 6. Slab edge firestop; 7. Water test."@en ;
-  skos:scopeNote "Schritte: 1. Konsolen; 2. Pfosten und Riegel; 3. Anschlussfolien; 4. Verglasung und Füllungen; 5. Pressleisten und Deckschalen; 6. Brandschutz Deckenrand; 7. Wasserdichtheitsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Poteaux et traverses; 3. Membranes de raccordement; 4. Vitrage et remplissages; 5. Profilés de pression et coiffes; 6. Calfeutrement coupe-feu en rive de dalle; 7. Essai d'étanchéité à l'eau."@fr ;
-  skos:scopeNote "Fasi: 1. Mensole; 2. Montanti e traversi; 3. Membrane di raccordo; 4. Vetrata e tamponamenti; 5. Pressori e coperture; 6. Sigillatura antincendio al bordo soletta; 7. Prova di impermeabilità all'acqua."@it ;
   dcterms:identifier "curtain-wall-stick" .
 
 :METHOD-CURTAIN-WALL-UNITISED a skos:Concept ;
@@ -666,10 +570,6 @@
   skos:definition "Vorhangfassade aus geschosshohen, im Werk verglasten Elementen, an Deckenrandkonsolen eingehängt und über Steck- und Pfostenstösse verbunden."@de ;
   skos:definition "Mur-rideau en éléments de hauteur d'étage vitrés en usine, accrochés à des consoles en rive de dalle et joints par emboîtements horizontaux et verticaux."@fr ;
   skos:definition "Facciata continua in elementi a tutta altezza vetrati in fabbrica, agganciati a mensole al bordo soletta e collegati con giunti ad incastro orizzontali e verticali."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Delivery check; 3. Hang units; 4. Seal joints; 5. Slab edge firestop; 6. Water test."@en ;
-  skos:scopeNote "Schritte: 1. Konsolen; 2. Eingangskontrolle; 3. Elemente einhängen; 4. Stösse abdichten; 5. Brandschutz Deckenrand; 6. Wasserdichtheitsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Contrôle à réception; 3. Accrochage des éléments; 4. Étanchéité des joints; 5. Calfeutrement coupe-feu en rive de dalle; 6. Essai d'étanchéité à l'eau."@fr ;
-  skos:scopeNote "Fasi: 1. Mensole; 2. Controllo in ingresso; 3. Aggancio elementi; 4. Impermeabilizzazione dei giunti; 5. Sigillatura antincendio al bordo soletta; 6. Prova di impermeabilità all'acqua."@it ;
   dcterms:identifier "curtain-wall-unitised" .
 
 :METHOD-DRIVEN-PILE a skos:Concept ;
@@ -684,10 +584,6 @@
   skos:definition "Betonfertig- oder Stahlpfahl, bis zum Abbruchkriterium gerammt."@de ;
   skos:definition "Pieu préfabriqué en béton ou acier battu jusqu'au critère d'arrêt."@fr ;
   skos:definition "Palo prefabbricato in calcestruzzo o acciaio battuto fino al criterio di rifiuto."@it ;
-  skos:scopeNote "Steps: 1. Piling platform and setting out; 2. Drive; 3. Testing and cut-off."@en ;
-  skos:scopeNote "Schritte: 1. Arbeitsebene und Absteckung; 2. Rammen; 3. Prüfung und Pfahlkopf."@de ;
-  skos:scopeNote "Étapes: 1. Plateforme de travail et implantation; 2. Battage; 3. Essais et tête de pieu."@fr ;
-  skos:scopeNote "Fasi: 1. Piano di lavoro e tracciamento; 2. Battitura; 3. Prove e testa del palo."@it ;
   dcterms:identifier "driven-pile" .
 
 :METHOD-DRYWALL-PARTITION-SINGLE-STUD a skos:Concept ;
@@ -702,10 +598,6 @@
   skos:definition "Nichttragende Innenwand auf einer Reihe Metallständer, beidseitig beplankt, mit Installationen im Hohlraum."@de ;
   skos:definition "Cloison intérieure non porteuse sur une rangée de montants métalliques, plaques des deux côtés, installations dans le vide."@fr ;
   skos:definition "Parete interna non portante su una fila di montanti metallici, lastre su entrambi i lati, impianti nel vano."@it ;
-  skos:scopeNote "Steps: 1. Frame; 2. Reinforcement; 3. Board side A; 4. Services; 5. Board side B; 6. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Unterkonstruktion; 2. Verstärkungen; 3. Beplankung Seite A; 4. Installationen; 5. Beplankung Seite B; 6. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Ossature; 2. Renforts; 3. Plaquage côté A; 4. Installations; 5. Plaquage côté B; 6. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Sottostruttura; 2. Rinforzi; 3. Lastre lato A; 4. Impianti; 5. Lastre lato B; 6. Sigillatura antincendio."@it ;
   dcterms:identifier "drywall-partition-single-stud" .
 
 :METHOD-EXTERIOR-PAINT-COATING a skos:Concept ;
@@ -720,10 +612,6 @@
   skos:definition "Schützender Anstrich oder Beschichtung auf Putz, Beton oder Mauerwerk."@de ;
   skos:definition "Système de peinture ou de revêtement protecteur appliqué sur enduit, béton ou maçonnerie."@fr ;
   skos:definition "Sistema di verniciatura o rivestimento protettivo applicato su intonaco, calcestruzzo o muratura."@it ;
-  skos:scopeNote "Steps: 1. Prepare surface; 2. Apply coats."@en ;
-  skos:scopeNote "Schritte: 1. Untergrund vorbereiten; 2. Beschichten."@de ;
-  skos:scopeNote "Étapes: 1. Préparer le support; 2. Application des couches."@fr ;
-  skos:scopeNote "Fasi: 1. Preparare il supporto; 2. Applicazione degli strati."@it ;
   dcterms:identifier "exterior-paint-coating" .
 
 :METHOD-FACADE-GLAZING-UNIT a skos:Concept ;
@@ -738,10 +626,6 @@
   skos:definition "Grosses festes oder öffenbares Verglasungselement in einer Fassadenöffnung oder zwischen Tragwerksteilen."@de ;
   skos:definition "Grand élément de vitrage fixe ou ouvrant posé dans une ouverture de façade ou entre éléments porteurs."@fr ;
   skos:definition "Grande elemento di vetrazione fisso o apribile posato in un'apertura di facciata o tra elementi strutturali."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Fix frame; 3. Seal connection; 4. Glazing and sashes; 5. Sill and finishing."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Rahmen befestigen; 3. Anschluss abdichten; 4. Verglasung und Flügel; 5. Fensterbank und Abschluss."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Fixation du cadre; 3. Étanchéité du raccordement; 4. Vitrage et vantaux; 5. Appui et finition."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Fissaggio del telaio; 3. Sigillatura del collegamento; 4. Vetrazione e ante; 5. Davanzale e finitura."@it ;
   dcterms:identifier "facade-glazing-unit" .
 
 :METHOD-FIBRE-CEMENT-VENTILATED-FACADE a skos:Concept ;
@@ -756,10 +640,6 @@
   skos:definition "Faserzementplatten oder -schiefer auf hinterlüfteter Unterkonstruktion über Dämmung."@de ;
   skos:definition "Panneaux ou ardoises en fibro-ciment fixés sur sous-construction ventilée sur isolation."@fr ;
   skos:definition "Pannelli o lastre in fibrocemento fissati su sottostruttura ventilata sopra isolamento."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Insulation; 3. Wind barrier and rails; 4. Cladding; 5. Closures and flashings."@en ;
-  skos:scopeNote "Schritte: 1. Wandhalter; 2. Dämmung; 3. Winddichtung und Tragprofile; 4. Bekleidung; 5. Abschlüsse und Bleche."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Isolation; 3. Pare-vent et profilés porteurs; 4. Bardage; 5. Habillages et tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a parete; 2. Isolamento; 3. Barriera al vento e profili portanti; 4. Rivestimento; 5. Chiusure e lamierini."@it ;
   dcterms:identifier "fibre-cement-ventilated-facade" .
 
 :METHOD-FLAT-ROOF-BITUMEN a skos:Concept ;
@@ -774,10 +654,6 @@
   skos:definition "Warmdach mit Dampfbremse, Gefälledämmung und zweilagiger geflämmter Bitumenabdichtung."@de ;
   skos:definition "Toiture chaude avec frein vapeur, isolation en pente et étanchéité bitume bicouche soudée à la flamme."@fr ;
   skos:definition "Tetto caldo con freno al vapore, isolamento in pendenza e impermeabilizzazione bituminosa a due strati saldata a fiamma."@it ;
-  skos:scopeNote "Steps: 1. Vapour control layer; 2. Insulation to falls; 3. Bitumen membrane; 4. Outlets and overflows; 5. Watertightness test; 6. Protection layer."@en ;
-  skos:scopeNote "Schritte: 1. Dampfbremse; 2. Gefälledämmung; 3. Bitumenabdichtung; 4. Abläufe und Notüberläufe; 5. Dichtheitsprüfung; 6. Schutzschicht."@de ;
-  skos:scopeNote "Étapes: 1. Frein vapeur; 2. Isolation en pente; 3. Étanchéité bitume; 4. Évacuations et trop-pleins; 5. Essai d'étanchéité; 6. Couche de protection."@fr ;
-  skos:scopeNote "Fasi: 1. Freno al vapore; 2. Isolamento in pendenza; 3. Impermeabilizzazione bituminosa; 4. Scarichi e sfioratori; 5. Prova di tenuta; 6. Strato di protezione."@it ;
   dcterms:identifier "flat-roof-bitumen" .
 
 :METHOD-FLAT-ROOF-DOME a skos:Concept ;
@@ -792,10 +668,6 @@
   skos:definition "Acryl- oder Polycarbonatkuppel auf Aufsatzkranz, an die Flachdachabdichtung angeschlossen."@de ;
   skos:definition "Coupole acrylique ou polycarbonate sur costière raccordée à l'étanchéité de toiture plate."@fr ;
   skos:definition "Cupola in acrilico o policarbonato su rialzo collegato all'impermeabilizzazione del tetto piano."@it ;
-  skos:scopeNote "Steps: 1. Upstand; 2. Seal to roof waterproofing; 3. Fit dome."@en ;
-  skos:scopeNote "Schritte: 1. Aufsatzkranz; 2. An Dachabdichtung anschliessen; 3. Kuppel aufsetzen."@de ;
-  skos:scopeNote "Étapes: 1. Costière; 2. Raccordement à l'étanchéité de toiture; 3. Pose de la coupole."@fr ;
-  skos:scopeNote "Fasi: 1. Rialzo; 2. Collegamento all'impermeabilizzazione del tetto; 3. Posa della cupola."@it ;
   dcterms:identifier "flat-roof-dome" .
 
 :METHOD-FLAT-ROOF-LIQUID a skos:Concept ;
@@ -810,10 +682,6 @@
   skos:definition "Flachdach mit armierter Flüssigabdichtung, nahtlos an Details."@de ;
   skos:definition "Toiture plate étanchée avec membrane liquide armée, sans joints aux détails."@fr ;
   skos:definition "Tetto piano impermeabilizzato con membrana liquida armata, senza giunti ai dettagli."@it ;
-  skos:scopeNote "Steps: 1. Vapour control layer; 2. Insulation to falls; 3. Liquid membrane; 4. Outlets and overflows; 5. Watertightness test; 6. Protection layer."@en ;
-  skos:scopeNote "Schritte: 1. Dampfbremse; 2. Gefälledämmung; 3. Flüssigabdichtung; 4. Abläufe und Notüberläufe; 5. Dichtheitsprüfung; 6. Schutzschicht."@de ;
-  skos:scopeNote "Étapes: 1. Frein vapeur; 2. Isolation en pente; 3. Étanchéité liquide; 4. Évacuations et trop-pleins; 5. Essai d'étanchéité; 6. Couche de protection."@fr ;
-  skos:scopeNote "Fasi: 1. Freno al vapore; 2. Isolamento in pendenza; 3. Impermeabilizzazione liquida; 4. Scarichi e sfioratori; 5. Prova di tenuta; 6. Strato di protezione."@it ;
   dcterms:identifier "flat-roof-liquid" .
 
 :METHOD-FLAT-ROOF-SINGLE-PLY a skos:Concept ;
@@ -828,10 +696,6 @@
   skos:definition "Warmdach mit einlagiger Kunststoffbahn, mechanisch befestigt oder aufliegend, Nähte heissluftverschweisst."@de ;
   skos:definition "Toiture chaude avec membrane synthétique monocouche, fixée mécaniquement ou lestée, joints soudés à l'air chaud."@fr ;
   skos:definition "Tetto caldo con membrana sintetica monostrato, fissata meccanicamente o zavorrata, giunti saldati ad aria calda."@it ;
-  skos:scopeNote "Steps: 1. Vapour control layer; 2. Insulation to falls; 3. Synthetic membrane; 4. Outlets and overflows; 5. Watertightness test; 6. Protection layer."@en ;
-  skos:scopeNote "Schritte: 1. Dampfbremse; 2. Gefälledämmung; 3. Kunststoffbahn; 4. Abläufe und Notüberläufe; 5. Dichtheitsprüfung; 6. Schutzschicht."@de ;
-  skos:scopeNote "Étapes: 1. Frein vapeur; 2. Isolation en pente; 3. Membrane synthétique; 4. Évacuations et trop-pleins; 5. Essai d'étanchéité; 6. Couche de protection."@fr ;
-  skos:scopeNote "Fasi: 1. Freno al vapore; 2. Isolamento in pendenza; 3. Membrana sintetica; 4. Scarichi e sfioratori; 5. Prova di tenuta; 6. Strato di protezione."@it ;
   dcterms:identifier "flat-roof-single-ply" .
 
 :METHOD-FLOATING-SCREED a skos:Concept ;
@@ -846,10 +710,6 @@
   skos:definition "Unterlagsboden auf Wärme- und Trittschalldämmung, durch Randstreifen von den Wänden getrennt."@de ;
   skos:definition "Chape sur isolation thermique et phonique, désolidarisée des murs par bandes périphériques."@fr ;
   skos:definition "Massetto su isolamento termico e al calpestio, separato dalle pareti con fasce perimetrali."@it ;
-  skos:scopeNote "Steps: 1. Insulation and edge strips; 2. Place screed; 3. Dry out."@en ;
-  skos:scopeNote "Schritte: 1. Dämmung und Randstreifen; 2. Unterlagsboden einbringen; 3. Austrocknen."@de ;
-  skos:scopeNote "Étapes: 1. Isolation et bandes périphériques; 2. Mise en place de la chape; 3. Séchage."@fr ;
-  skos:scopeNote "Fasi: 1. Isolamento e fasce perimetrali; 2. Getto del massetto; 3. Essiccazione."@it ;
   dcterms:identifier "floating-screed" .
 
 :METHOD-FOLDING-GATE a skos:Concept ;
@@ -864,10 +724,6 @@
   skos:definition "Tor aus gelenkig verbundenen Flügeln, die entlang einer Laufschiene zur Seite falten."@de ;
   skos:definition "Porte à vantaux articulés se pliant latéralement le long d'un rail haut."@fr ;
   skos:definition "Portone a ante articolate che si ripiegano lateralmente lungo una guida superiore."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Guides and drive; 3. Leaves; 4. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Führungen und Antrieb; 3. Torflügel; 4. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Guidages et motorisation; 3. Vantaux; 4. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Guide e motore; 3. Ante; 4. Messa in servizio."@it ;
   dcterms:identifier "folding-gate" .
 
 :METHOD-FOUNDATION-DRAINAGE a skos:Concept ;
@@ -882,10 +738,6 @@
   skos:definition "Sickerleitung, Filterschicht und Schutzplatten, die Wasser von den Untergeschosswänden fernhalten."@de ;
   skos:definition "Drain périphérique, couche filtrante et panneaux de protection éloignant l'eau des murs de sous-sol."@fr ;
   skos:definition "Dreno perimetrale, strato filtrante e pannelli di protezione che tengono l'acqua lontana dalle pareti di cantina."@it ;
-  skos:scopeNote "Steps: 1. Lay drain; 2. Protection and filter; 3. Backfill."@en ;
-  skos:scopeNote "Schritte: 1. Sickerleitung verlegen; 2. Schutz und Filter; 3. Hinterfüllung."@de ;
-  skos:scopeNote "Étapes: 1. Pose du drain; 2. Protection et filtre; 3. Remblayage."@fr ;
-  skos:scopeNote "Fasi: 1. Posa del dreno; 2. Protezione e filtro; 3. Rinterro."@it ;
   dcterms:identifier "foundation-drainage" .
 
 :METHOD-GLASS-DOOR-AUTOMATIC a skos:Concept ;
@@ -900,10 +752,6 @@
   skos:definition "Schiebe-, Dreh- oder Karusselltür aus Glas mit Antrieb und Sicherheitssensorik."@de ;
   skos:definition "Porte vitrée coulissante, battante ou tournante avec motorisation et capteurs de sécurité."@fr ;
   skos:definition "Porta vetrata scorrevole, a battente o girevole con motore e sensori di sicurezza."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Set frame and drive; 3. Seal connection; 4. Hang leaves; 5. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Rahmen und Antrieb setzen; 3. Anschluss abdichten; 4. Flügel einhängen; 5. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Pose du cadre et de la motorisation; 3. Étanchéité du raccordement; 4. Pose des vantaux; 5. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Posa del telaio e del motore; 3. Sigillatura del collegamento; 4. Montaggio delle ante; 5. Messa in servizio."@it ;
   dcterms:identifier "glass-door-automatic" .
 
 :METHOD-GLASS-DOOR-FRAMED a skos:Concept ;
@@ -918,10 +766,6 @@
   skos:definition "Tür mit verglastem Flügel in Metall- oder Holzrahmen."@de ;
   skos:definition "Porte à vantail vitré dans un cadre métal ou bois."@fr ;
   skos:definition "Porta con anta vetrata in telaio metallo o legno."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Set frame; 3. Seal connection; 4. Hang leaf and fit hardware; 5. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Zarge setzen; 3. Anschluss abdichten; 4. Türblatt einhängen und beschlagen; 5. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Pose de l'huisserie; 3. Étanchéité du raccordement; 4. Pose du vantail et de la quincaillerie; 5. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Posa del telaio; 3. Sigillatura del collegamento; 4. Montaggio dell'anta e della ferramenta; 5. Prova di funzionamento."@it ;
   dcterms:identifier "glass-door-framed" .
 
 :METHOD-GLASS-DOOR-FRAMELESS a skos:Concept ;
@@ -936,10 +780,6 @@
   skos:definition "Einscheibensicherheitsglas-Flügel mit Eckbeschlägen, Drehlagern oder Laufschiene, ohne Rahmen."@de ;
   skos:definition "Vantail en verre trempé sur ferrures d'angle, pivots ou rail haut, sans cadre."@fr ;
   skos:definition "Anta in vetro temperato su ferramenta d'angolo, perni o guida superiore, senza telaio."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Floor spring and top fittings; 3. Hang leaf and fit hardware; 4. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Bodentürschliesser und Oberlager; 3. Türblatt einhängen und beschlagen; 4. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Ferme-porte encastré et ferrures hautes; 3. Pose du vantail et de la quincaillerie; 4. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Chiudiporta a pavimento e supporti superiori; 3. Montaggio dell'anta e della ferramenta; 4. Prova di funzionamento."@it ;
   dcterms:identifier "glass-door-frameless" .
 
 :METHOD-GLASS-RAILING-FRAMED a skos:Concept ;
@@ -954,10 +794,6 @@
   skos:definition "Verbundsicherheitsglas in Rahmen oder Klemmprofil, mit Handlauf."@de ;
   skos:definition "Verre de sécurité feuilleté tenu dans un cadre ou un profilé de serrage, avec main courante."@fr ;
   skos:definition "Vetro di sicurezza stratificato trattenuto in telaio o profilo a morsetto, con corrimano."@it ;
-  skos:scopeNote "Steps: 1. Posts and fixings; 2. Glazing and handrail; 3. Height and opening check."@en ;
-  skos:scopeNote "Schritte: 1. Pfosten und Befestigung; 2. Verglasung und Handlauf; 3. Höhen- und Öffnungskontrolle."@de ;
-  skos:scopeNote "Étapes: 1. Montants et fixations; 2. Vitrage et main courante; 3. Contrôle de hauteur et d'ouverture."@fr ;
-  skos:scopeNote "Fasi: 1. Montanti e fissaggi; 2. Vetratura e corrimano; 3. Controllo di altezza e aperture."@it ;
   dcterms:identifier "glass-railing-framed" .
 
 :METHOD-GLASS-RAILING-POINT-FIXED a skos:Concept ;
@@ -972,10 +808,6 @@
   skos:definition "Tragendes Verbundsicherheitsglas, mit Punkthaltern am Deckenrand befestigt, ohne Pfosten."@de ;
   skos:definition "Verre de sécurité feuilleté porteur fixé par points au bord de dalle, sans montants."@fr ;
   skos:definition "Vetro di sicurezza stratificato portante fissato a punti sul bordo di soletta, senza montanti."@it ;
-  skos:scopeNote "Steps: 1. Point fittings; 2. Hang glass; 3. Height and opening check."@en ;
-  skos:scopeNote "Schritte: 1. Punkthalter; 2. Glas montieren; 3. Höhen- und Öffnungskontrolle."@de ;
-  skos:scopeNote "Étapes: 1. Fixations ponctuelles; 2. Monter le verre; 3. Contrôle de hauteur et d'ouverture."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a punto; 2. Montare il vetro; 3. Controllo di altezza e aperture."@it ;
   dcterms:identifier "glass-railing-point-fixed" .
 
 :METHOD-GREEN-ROOF-EXTENSIVE a skos:Concept ;
@@ -990,10 +822,6 @@
   skos:definition "Flachdach mit wurzelfester Abdichtung, dünner Substratschicht und pflegearmer Bepflanzung."@de ;
   skos:definition "Toiture plate avec étanchéité antiraçines, couche de substrat mince et plantation peu exigeante."@fr ;
   skos:definition "Tetto piano con impermeabilizzazione antiradice, strato di substrato sottile e vegetazione a bassa manutenzione."@it ;
-  skos:scopeNote "Steps: 1. Vapour control layer; 2. Insulation to falls; 3. Root-resistant membrane; 4. Outlets and overflows; 5. Watertightness test; 6. Drainage and filter layers; 7. Substrate and planting."@en ;
-  skos:scopeNote "Schritte: 1. Dampfbremse; 2. Gefälledämmung; 3. Wurzelfeste Abdichtung; 4. Abläufe und Notüberläufe; 5. Dichtheitsprüfung; 6. Drän- und Filterschicht; 7. Substrat und Bepflanzung."@de ;
-  skos:scopeNote "Étapes: 1. Frein vapeur; 2. Isolation en pente; 3. Étanchéité antiraçines; 4. Évacuations et trop-pleins; 5. Essai d'étanchéité; 6. Couches de drainage et de filtration; 7. Substrat et plantation."@fr ;
-  skos:scopeNote "Fasi: 1. Freno al vapore; 2. Isolamento in pendenza; 3. Impermeabilizzazione antiradice; 4. Scarichi e sfioratori; 5. Prova di tenuta; 6. Strati di drenaggio e filtrazione; 7. Substrato e vegetazione."@it ;
   dcterms:identifier "green-roof-extensive" .
 
 :METHOD-GREEN-ROOF-INTENSIVE a skos:Concept ;
@@ -1008,10 +836,6 @@
   skos:definition "Flachdach mit wurzelfester Abdichtung, tiefem Substrat und gärtnerischer Bepflanzung mit Bewässerung."@de ;
   skos:definition "Toiture plate avec étanchéité antiraçines, substrat épais et plantation de jardin avec irrigation."@fr ;
   skos:definition "Tetto piano con impermeabilizzazione antiradice, substrato profondo e vegetazione da giardino con irrigazione."@it ;
-  skos:scopeNote "Steps: 1. Vapour control layer; 2. Insulation to falls; 3. Root-resistant membrane; 4. Outlets and overflows; 5. Watertightness test; 6. Drainage and filter layers; 7. Substrate and planting."@en ;
-  skos:scopeNote "Schritte: 1. Dampfbremse; 2. Gefälledämmung; 3. Wurzelfeste Abdichtung; 4. Abläufe und Notüberläufe; 5. Dichtheitsprüfung; 6. Drän- und Filterschicht; 7. Substrat und Bepflanzung."@de ;
-  skos:scopeNote "Étapes: 1. Frein vapeur; 2. Isolation en pente; 3. Étanchéité antiraçines; 4. Évacuations et trop-pleins; 5. Essai d'étanchéité; 6. Couches de drainage et de filtration; 7. Substrat et plantation."@fr ;
-  skos:scopeNote "Fasi: 1. Freno al vapore; 2. Isolamento in pendenza; 3. Impermeabilizzazione antiradice; 4. Scarichi e sfioratori; 5. Prova di tenuta; 6. Strati di drenaggio e filtrazione; 7. Substrato e vegetazione."@it ;
   dcterms:identifier "green-roof-intensive" .
 
 :METHOD-GROUND-INJECTION a skos:Concept ;
@@ -1026,10 +850,6 @@
   skos:definition "Injektionsgut in den Boden verpresst, um ihn unter oder neben dem Fundament zu verfestigen oder abzudichten."@de ;
   skos:definition "Coulis injecté dans le sol pour le consolider ou l'étancher sous ou à côté de la fondation."@fr ;
   skos:definition "Miscela iniettata nel terreno per consolidarlo o impermeabilizzarlo sotto o accanto alla fondazione."@it ;
-  skos:scopeNote "Steps: 1. Drill injection holes; 2. Inject."@en ;
-  skos:scopeNote "Schritte: 1. Injektionsbohrungen; 2. Verpressen."@de ;
-  skos:scopeNote "Étapes: 1. Forages d'injection; 2. Injecter."@fr ;
-  skos:scopeNote "Fasi: 1. Fori di iniezione; 2. Iniettare."@it ;
   dcterms:identifier "ground-injection" .
 
 :METHOD-GYPSUM-CEILING-DIRECT a skos:Concept ;
@@ -1044,10 +864,6 @@
   skos:definition "Gipskartonplatten auf Lattung oder Direktabhängern nahe der Rohdecke, ohne Installationshohlraum."@de ;
   skos:definition "Plaques de plâtre fixées sur lattage ou suspentes directes près de la dalle brute, sans plénum."@fr ;
   skos:definition "Lastre di cartongesso fissate su listellatura o pendini diretti vicino alla soletta grezza, senza vano impianti."@it ;
-  skos:scopeNote "Steps: 1. Battens; 2. Board and fill."@en ;
-  skos:scopeNote "Schritte: 1. Lattung; 2. Beplanken und Spachteln."@de ;
-  skos:scopeNote "Étapes: 1. Lattage; 2. Pose et enduit."@fr ;
-  skos:scopeNote "Fasi: 1. Listellatura; 2. Rivestimento e stuccatura."@it ;
   dcterms:identifier "gypsum-ceiling-direct" .
 
 :METHOD-GYPSUM-CEILING-SUSPENDED a skos:Concept ;
@@ -1062,10 +878,6 @@
   skos:definition "Gipskartonplatten auf abgehängte Metallunterkonstruktion geschraubt, Fugen bewehrt und gespachtelt."@de ;
   skos:definition "Plaques de plâtre vissées sur ossature métallique suspendue, joints armés et enduits pour une finition sans joints."@fr ;
   skos:definition "Lastre di cartongesso avvitate su sottostruttura metallica sospesa, giunti armati e stuccati per una finitura continua."@it ;
-  skos:scopeNote "Steps: 1. Hangers and grid; 2. Release of void; 3. Board and fill."@en ;
-  skos:scopeNote "Schritte: 1. Abhänger und Unterkonstruktion; 2. Freigabe Hohlraum; 3. Beplanken und Spachteln."@de ;
-  skos:scopeNote "Étapes: 1. Suspentes et ossature; 2. Libération du plénum; 3. Pose et enduit."@fr ;
-  skos:scopeNote "Fasi: 1. Pendini e sottostruttura; 2. Liberazione del vano; 3. Rivestimento e stuccatura."@it ;
   dcterms:identifier "gypsum-ceiling-suspended" .
 
 :METHOD-HANDRAIL a skos:Concept ;
@@ -1080,10 +892,6 @@
   skos:definition "Wand- oder pfostenmontierter Handlauf an Treppe oder Rampe, ohne absturzsichernde Füllung."@de ;
   skos:definition "Main courante murale ou sur montants le long d'un escalier ou d'une rampe, sans remplissage antichute."@fr ;
   skos:definition "Corrimano a parete o su montanti lungo una scala o rampa, senza riempimento anticaduta."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Rail."@en ;
-  skos:scopeNote "Schritte: 1. Halter; 2. Handlauf."@de ;
-  skos:scopeNote "Étapes: 1. Supports; 2. Main courante."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti; 2. Corrimano."@it ;
   dcterms:identifier "handrail" .
 
 :METHOD-HEATED-SCREED a skos:Concept ;
@@ -1098,10 +906,6 @@
   skos:definition "Schwimmender Unterlagsboden mit eingebetteten Fussbodenheizungsrohren, mit kontrolliertem Aufheizprogramm getrocknet."@de ;
   skos:definition "Chape flottante avec tubes de chauffage par le sol noyés, séchée par un protocole de mise en chauffe contrôlé."@fr ;
   skos:definition "Massetto galleggiante con tubi di riscaldamento a pavimento annegati, essiccato con protocollo di riscaldamento controllato."@it ;
-  skos:scopeNote "Steps: 1. Insulation and edge strips; 2. Heating pipes; 3. Place screed; 4. Heating-up programme."@en ;
-  skos:scopeNote "Schritte: 1. Dämmung und Randstreifen; 2. Heizrohre; 3. Unterlagsboden einbringen; 4. Aufheizprotokoll."@de ;
-  skos:scopeNote "Étapes: 1. Isolation et bandes périphériques; 2. Tubes de chauffage; 3. Mise en place de la chape; 4. Protocole de mise en chauffe."@fr ;
-  skos:scopeNote "Fasi: 1. Isolamento e fasce perimetrali; 2. Tubi di riscaldamento; 3. Getto del massetto; 4. Protocollo di riscaldamento."@it ;
   dcterms:identifier "heated-screed" .
 
 :METHOD-HPL-VENTILATED-FACADE a skos:Concept ;
@@ -1116,10 +920,6 @@
   skos:definition "HPL- oder Kompaktplatten auf hinterlüfteter Unterkonstruktion über Dämmung."@de ;
   skos:definition "Panneaux HPL ou compact fixés sur sous-construction ventilée sur isolation."@fr ;
   skos:definition "Pannelli HPL o compact fissati su sottostruttura ventilata sopra isolamento."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Insulation; 3. Wind barrier and rails; 4. Cladding; 5. Closures and flashings."@en ;
-  skos:scopeNote "Schritte: 1. Wandhalter; 2. Dämmung; 3. Winddichtung und Tragprofile; 4. Bekleidung; 5. Abschlüsse und Bleche."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Isolation; 3. Pare-vent et profilés porteurs; 4. Bardage; 5. Habillages et tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a parete; 2. Isolamento; 3. Barriera al vento e profili portanti; 4. Rivestimento; 5. Chiusure e lamierini."@it ;
   dcterms:identifier "hpl-ventilated-facade" .
 
 :METHOD-INSITU-BASEMENT-WALL a skos:Concept ;
@@ -1134,10 +934,6 @@
   skos:definition "Erdberührte Stahlbetonwand, in zweiseitiger Schalung auf der Bodenplatte betoniert."@de ;
   skos:definition "Mur en béton armé en contact avec le sol, coulé en coffrage bilatéral sur la dalle de base."@fr ;
   skos:definition "Parete in calcestruzzo armato a contatto col terreno, gettata in cassero bilaterale sulla soletta di base."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Reinforcement; 3. Formwork; 4. Pour and cure."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Bewehrung; 3. Schalung; 4. Betonieren und Nachbehandeln."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Armature; 3. Coffrage; 4. Bétonnage et cure."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Armatura; 3. Cassero; 4. Getto e maturazione."@it ;
   dcterms:identifier "insitu-basement-wall" .
 
 :METHOD-INSITU-CONCRETE-BEAM a skos:Concept ;
@@ -1152,10 +948,6 @@
   skos:definition "Stahlbetonunterzug auf gespriesster Schalung betoniert, meist mit der Decke."@de ;
   skos:definition "Poutre en béton armé coulée sur coffrage étayé, généralement avec la dalle."@fr ;
   skos:definition "Trave in cemento armato gettata su cassero puntellato, di regola con la soletta."@it ;
-  skos:scopeNote "Steps: 1. Shoring and setting out; 2. Reinforcement; 3. Formwork; 4. Pour, strike, and cure."@en ;
-  skos:scopeNote "Schritte: 1. Spriessung und Einmessen; 2. Bewehrung; 3. Schalung; 4. Betonieren, Ausschalen, Nachbehandeln."@de ;
-  skos:scopeNote "Étapes: 1. Étaiement et implantation; 2. Armature; 3. Coffrage; 4. Bétonnage, décoffrage et cure."@fr ;
-  skos:scopeNote "Fasi: 1. Puntellamento e tracciamento; 2. Armatura; 3. Cassero; 4. Getto, scasseratura e stagionatura."@it ;
   dcterms:identifier "insitu-concrete-beam" .
 
 :METHOD-INSITU-CONCRETE-COLUMN a skos:Concept ;
@@ -1170,10 +962,6 @@
   skos:definition "Stahlbetonstütze vor Ort in Schalung betoniert."@de ;
   skos:definition "Poteau en béton armé coulé en coffrage sur le chantier."@fr ;
   skos:definition "Pilastro in cemento armato gettato in cassero in cantiere."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Reinforcement; 3. Formwork; 4. Pour, strike, and cure."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Bewehrung; 3. Schalung; 4. Betonieren, Ausschalen, Nachbehandeln."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Armature; 3. Coffrage; 4. Bétonnage, décoffrage et cure."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Armatura; 3. Cassero; 4. Getto, scasseratura e stagionatura."@it ;
   dcterms:identifier "insitu-concrete-column" .
 
 :METHOD-INSITU-CONCRETE-PARAPET a skos:Concept ;
@@ -1188,10 +976,6 @@
   skos:definition "Stahlbetonaufbordung am Deckenrand als Absturzsicherung betoniert."@de ;
   skos:definition "Relevé en béton armé coulé au bord de dalle comme protection antichute."@fr ;
   skos:definition "Rialzo in cemento armato gettato sul bordo di soletta come protezione anticaduta."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Reinforcement; 3. Formwork; 4. Pour, strike, and cure; 5. Height and opening check."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Bewehrung; 3. Schalung; 4. Betonieren, Ausschalen, Nachbehandeln; 5. Höhen- und Öffnungskontrolle."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Armature; 3. Coffrage; 4. Bétonnage, décoffrage et cure; 5. Contrôle de hauteur et d'ouverture."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Armatura; 3. Cassero; 4. Getto, scasseratura e stagionatura; 5. Controllo di altezza e aperture."@it ;
   dcterms:identifier "insitu-concrete-parapet" .
 
 :METHOD-INSITU-CONCRETE-SLAB a skos:Concept ;
@@ -1206,10 +990,6 @@
   skos:definition "Stahlbetondecke vor Ort auf gespriesster Schalung betoniert."@de ;
   skos:definition "Dalle en béton armé coulée sur site sur coffrage étayé."@fr ;
   skos:definition "Soletta in calcestruzzo armato gettata in cantiere su cassero puntellato."@it ;
-  skos:scopeNote "Steps: 1. Shoring; 2. Deck formwork; 3. Reinforcement; 4. Embeds and openings; 5. Pour and cure; 6. Strike; 7. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Spriessung; 2. Deckenschalung; 3. Bewehrung; 4. Einlagen und Aussparungen; 5. Betonieren und Nachbehandeln; 6. Ausschalen; 7. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Étaiement; 2. Coffrage de dalle; 3. Armature; 4. Inserts et réservations; 5. Bétonnage et cure; 6. Décoffrage; 7. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Puntellatura; 2. Cassero di soletta; 3. Armatura; 4. Inserti e vani; 5. Getto e maturazione; 6. Scasseratura; 7. Sigillatura antincendio."@it ;
   dcterms:identifier "insitu-concrete-slab" .
 
 :METHOD-INSITU-CONCRETE-STAIR a skos:Concept ;
@@ -1224,10 +1004,6 @@
   skos:definition "Stahlbetonlauf vor Ort in Stufenschalung betoniert, oft akustisch getrennt."@de ;
   skos:definition "Volée en béton armé coulée sur place en coffrage à marches, souvent désolidarisée acoustiquement."@fr ;
   skos:definition "Rampa in cemento armato gettata in opera in cassero a gradini, spesso disgiunta acusticamente."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Reinforcement; 3. Formwork; 4. Pour, strike, and cure."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Bewehrung; 3. Schalung; 4. Betonieren, Ausschalen, Nachbehandeln."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Armature; 3. Coffrage; 4. Bétonnage, décoffrage et cure."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Armatura; 3. Cassero; 4. Getto, scasseratura e stagionatura."@it ;
   dcterms:identifier "insitu-concrete-stair" .
 
 :METHOD-INSITU-CONCRETE-WALL a skos:Concept ;
@@ -1242,10 +1018,6 @@
   skos:definition "Stahlbetonwand vor Ort in Schalung betoniert, Einlagen und Aussparungen vor dem Betonieren gesetzt."@de ;
   skos:definition "Mur en béton armé coulé en coffrage sur chantier, réservations et inserts placés avant le bétonnage."@fr ;
   skos:definition "Parete in cemento armato gettata in cassero in cantiere, inserti e aperture posizionati prima del getto."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Reinforcement; 3. Embeds and openings; 4. Formwork; 5. Pour; 6. Strike and cure."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Bewehrung; 3. Einlagen und Aussparungen; 4. Schalung; 5. Betonieren; 6. Ausschalen und Nachbehandeln."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Armature; 3. Inserts et réservations; 4. Coffrage; 5. Bétonnage; 6. Décoffrage et cure."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Armatura; 3. Inserti e aperture; 4. Cassero; 5. Getto; 6. Scasseratura e stagionatura."@it ;
   dcterms:identifier "insitu-concrete-wall" .
 
 :METHOD-INTERIOR-PAINT a skos:Concept ;
@@ -1260,10 +1032,6 @@
   skos:definition "Anstrichsystem in mehreren Schichten auf gespachteltem und grundiertem Putz oder Platten."@de ;
   skos:definition "Système de peinture appliqué en couches sur enduit ou plaques enduits et primairisés."@fr ;
   skos:definition "Sistema di verniciatura applicato a strati su intonaco o lastre stuccati e primati."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Fill and prime; 3. Paint."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Spachteln und Grundieren; 3. Streichen."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Enduit et primaire; 3. Peindre."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Stuccatura e primer; 3. Verniciare."@it ;
   dcterms:identifier "interior-paint" .
 
 :METHOD-LAMINATE-FLOOR a skos:Concept ;
@@ -1278,10 +1046,6 @@
   skos:definition "Laminatdielen mit Klickverbindung schwimmend auf Unterlage verlegt."@de ;
   skos:definition "Lames stratifiées à emboîtement posées flottantes sur sous-couche."@fr ;
   skos:definition "Doghe laminate a click posate flottanti su sottofondo."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Underlay; 3. Lay and bond; 4. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Unterlage; 3. Verlegen und Kleben; 4. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Sous-couche; 3. Pose et collage; 4. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Sottofondo; 3. Posa e incollaggio; 4. Zoccolini e raccordi."@it ;
   dcterms:identifier "laminate-floor" .
 
 :METHOD-LIGHTWEIGHT-CONCRETE-PANEL-WALL a skos:Concept ;
@@ -1296,10 +1060,6 @@
   skos:definition "Wand aus geschosshohen, im Werk gefertigten Leichtbetonelementen, per Kran ins Mörtelbett versetzt und vor Ort verbunden."@de ;
   skos:definition "Mur en éléments de béton léger de hauteur d'étage fabriqués en usine, posés à la grue sur lit de mortier et joints sur chantier."@fr ;
   skos:definition "Parete in pannelli di calcestruzzo leggero a tutta altezza prodotti in fabbrica, posati a gru sul letto di malta e collegati in cantiere."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Delivery check; 3. Erect panels; 4. Joints; 5. Wall head connection; 6. Services; 7. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Eingangskontrolle; 3. Elemente versetzen; 4. Fugen; 5. Wandkopfanschluss; 6. Installationen; 7. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Contrôle à réception; 3. Pose des éléments; 4. Joints; 5. Raccordement en tête de mur; 6. Installations; 7. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Controllo in ingresso; 3. Posizionamento elementi; 4. Giunti; 5. Collegamento in testa di parete; 6. Impianti; 7. Sigillatura antincendio."@it ;
   dcterms:identifier "lightweight-concrete-panel-wall" .
 
 :METHOD-LIGHTWEIGHT-SLAB a skos:Concept ;
@@ -1314,10 +1074,6 @@
   skos:definition "Decke aus Leichtstahl- oder Holzrahmen mit tragender Beplankung und Schallschutzaufbau."@de ;
   skos:definition "Plancher en ossature acier léger ou bois avec panneautage porteur et complexe acoustique."@fr ;
   skos:definition "Solaio in telaio di acciaio leggero o legno con tavolato portante e pacchetto acustico."@it ;
-  skos:scopeNote "Steps: 1. Framing; 2. Boarding and acoustic layers; 3. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Tragrahmen; 2. Beplankung und Schallschutzlagen; 3. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Ossature; 2. Panneautage et couches acoustiques; 3. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Telaio portante; 2. Tavolato e strati acustici; 3. Sigillatura antincendio."@it ;
   dcterms:identifier "lightweight-slab" .
 
 :METHOD-LIGHTWEIGHT-WALL a skos:Concept ;
@@ -1332,10 +1088,6 @@
   skos:definition "Gerippe- oder Paneelwand ohne monolithischen Kern auf Metallunterkonstruktion, geschlossen mit Paneelen bzw. Beplankung, Dämmung und Bahnen."@de ;
   skos:definition "Mur non monolithique à ossature ou panneaux sur sous-construction métallique, fermé avec panneaux ou plaquage, isolation et membranes."@fr ;
   skos:definition "Parete non monolitica a telaio o a pannelli su sottostruttura metallica, chiusa con pannelli o lastre, isolamento e membrane."@it ;
-  skos:scopeNote "Steps: 1. Subframe; 2. Reinforcement; 3. Insulation; 4. Membranes; 5. Services; 6. Panels and sheathing; 7. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Unterkonstruktion; 2. Verstärkungen; 3. Dämmung; 4. Bahnen; 5. Installationen; 6. Paneele und Beplankung; 7. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Sous-construction; 2. Renforts; 3. Isolation; 4. Membranes; 5. Installations; 6. Panneaux et plaquage; 7. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Sottostruttura; 2. Rinforzi; 3. Isolamento; 4. Membrane; 5. Impianti; 6. Pannelli e rivestimento; 7. Sigillatura antincendio."@it ;
   dcterms:identifier "lightweight-wall" .
 
 :METHOD-LINOLEUM-FLOOR a skos:Concept ;
@@ -1350,10 +1102,6 @@
   skos:definition "Linoleumbahnen oder -platten auf gespachteltem Unterlagsboden geklebt, Nähte verschweisst."@de ;
   skos:definition "Linoléum en lés ou en dalles collé sur chape ragréée, joints soudés."@fr ;
   skos:definition "Linoleum in rotoli o piastrelle incollato su massetto livellato, giunti saldati."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Prime and level; 3. Lay and bond; 4. Weld seams; 5. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Grundieren und Spachteln; 3. Verlegen und Kleben; 4. Nähte verschweissen; 5. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Primaire et ragréage; 3. Pose et collage; 4. Soudure des joints; 5. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Primer e livellamento; 3. Posa e incollaggio; 4. Saldatura dei giunti; 5. Zoccolini e raccordi."@it ;
   dcterms:identifier "linoleum-floor" .
 
 :METHOD-LVT-FLOOR a skos:Concept ;
@@ -1368,10 +1116,6 @@
   skos:definition "Vinylbahnen oder Designbeläge auf gespachteltem Unterlagsboden geklebt oder als Klickdielen verlegt."@de ;
   skos:definition "Vinyle en lés ou dalles design collé sur chape ragréée ou posé en lames à emboîtement."@fr ;
   skos:definition "Vinile in rotoli o piastrelle design incollato su massetto livellato o posato a doghe click."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Prime and level; 3. Lay and bond; 4. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Grundieren und Spachteln; 3. Verlegen und Kleben; 4. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Primaire et ragréage; 3. Pose et collage; 4. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Primer e livellamento; 3. Posa e incollaggio; 4. Zoccolini e raccordi."@it ;
   dcterms:identifier "lvt-floor" .
 
 :METHOD-MASONRY-PARAPET a skos:Concept ;
@@ -1386,10 +1130,6 @@
   skos:definition "Gemauerte Aufbordung am Deckenrand mit Abdeckung, als Absturzsicherung."@de ;
   skos:definition "Relevé maçonné au bord de dalle avec couronnement, comme protection antichute."@fr ;
   skos:definition "Rialzo in muratura sul bordo di soletta con copertina, come protezione anticaduta."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Walling and coping; 3. Height and opening check."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Aufmauern und Abdeckung; 3. Höhen- und Öffnungskontrolle."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Maçonnerie et couronnement; 3. Contrôle de hauteur et d'ouverture."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Muratura e copertina; 3. Controllo di altezza e aperture."@it ;
   dcterms:identifier "masonry-parapet" .
 
 :METHOD-MASONRY-WALL a skos:Concept ;
@@ -1404,10 +1144,6 @@
   skos:definition "Wand vor Ort aus Backstein-, Block- oder Natursteinen in Mörtel gemauert, Schlitze für Installationen nach dem Abbinden."@de ;
   skos:definition "Mur maçonné sur chantier en briques, blocs ou pierres naturelles au mortier, saignées pour installations après prise."@fr ;
   skos:definition "Parete murata in cantiere in laterizi, blocchi o pietra naturale a malta, tracce per impianti dopo la presa."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. First course; 3. Walling; 4. Wall head; 5. Services; 6. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Erste Steinlage; 3. Aufmauern; 4. Wandkopf; 5. Installationen; 6. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Première assise; 3. Maçonnerie; 4. Couronnement de mur; 5. Installations; 6. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Prima fila di blocchi; 3. Muratura; 4. Testata di parete; 5. Impianti; 6. Sigillatura antincendio."@it ;
   dcterms:identifier "masonry-wall" .
 
 :METHOD-MEMBRANE-TANKING a skos:Concept ;
@@ -1422,10 +1158,6 @@
   skos:definition "Durchgehende Abdichtungsbahn um Untergeschoss-Platte und -Wände, vor dem Hinterfüllen geschützt."@de ;
   skos:definition "Membrane d'étanchéité continue autour de la dalle et des murs de sous-sol, protégée avant remblayage."@fr ;
   skos:definition "Membrana impermeabile continua intorno a soletta e pareti di cantina, protetta prima del rinterro."@it ;
-  skos:scopeNote "Steps: 1. Blinding; 2. Base membrane; 3. Wall membrane; 4. Protection layer."@en ;
-  skos:scopeNote "Schritte: 1. Magerbeton; 2. Sohlenabdichtung; 3. Wandabdichtung; 4. Schutzschicht."@de ;
-  skos:scopeNote "Étapes: 1. Béton de propreté; 2. Étanchéité de radier; 3. Étanchéité murale; 4. Couche de protection."@fr ;
-  skos:scopeNote "Fasi: 1. Magrone; 2. Impermeabilizzazione del fondo; 3. Impermeabilizzazione a parete; 4. Strato di protezione."@it ;
   dcterms:identifier "membrane-tanking" .
 
 :METHOD-MEP-AIR-GRILLE a skos:Concept ;
@@ -1440,10 +1172,6 @@
   skos:definition "Zu-, Ab- oder Überströmgitter in der fertigen Wand oder Decke montiert und auf die Planluftmenge eingestellt."@de ;
   skos:definition "Grille de soufflage, d'extraction ou de transfert montée dans le mur ou le plafond fini et réglée au débit d'air de projet."@fr ;
   skos:definition "Griglia di mandata, estrazione o trasferimento montata nella parete o nel soffitto finito e regolata alla portata d'aria di progetto."@it ;
-  skos:scopeNote "Steps: 1. Connect plenum; 2. Fit grille; 3. Measure and adjust."@en ;
-  skos:scopeNote "Schritte: 1. Anschlusskasten montieren; 2. Gitter montieren; 3. Messen und einregulieren."@de ;
-  skos:scopeNote "Étapes: 1. Monter le caisson de raccordement; 2. Monter la grille; 3. Mesurer et régler."@fr ;
-  skos:scopeNote "Fasi: 1. Montare il plenum di collegamento; 2. Montare la griglia; 3. Misurare e regolare."@it ;
   dcterms:identifier "mep-air-grille" .
 
 :METHOD-MEP-AIR-HANDLING-UNIT a skos:Concept ;
@@ -1458,10 +1186,6 @@
   skos:definition "Lüftungsgerät aus Sektionen in der Technikzentrale montiert, an Kanäle, Register, Strom und Steuerung angeschlossen."@de ;
   skos:definition "Centrale de traitement d'air assemblée par sections dans la centrale technique, raccordée aux gaines, batteries, alimentation et commande."@fr ;
   skos:definition "Unità di trattamento aria assemblata a sezioni nella centrale tecnica, collegata a canali, batterie, alimentazione e comando."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect ductwork; 3. Connect pipework; 4. Pressure test; 5. Flush, fill, and insulate; 6. Power and controls; 7. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Luftkanäle anschliessen; 3. Rohrleitungen anschliessen; 4. Druckprobe; 5. Spülen, füllen und dämmen; 6. Stromversorgung und Steuerung; 7. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les gaines; 3. Raccorder les tuyauteries; 4. Essai de pression; 5. Rincer, remplir et isoler; 6. Alimentation et commande; 7. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare i canali; 3. Collegare le tubazioni; 4. Prova di pressione; 5. Sciacquare, riempire e isolare; 6. Alimentazione e comando; 7. Messa in servizio."@it ;
   dcterms:identifier "mep-air-handling-unit" .
 
 :METHOD-MEP-AIR-VALVE a skos:Concept ;
@@ -1476,10 +1200,6 @@
   skos:definition "Zu- oder Abluftventil bzw. Luftauslass in der fertigen Decke oder Wand montiert und auf die Planluftmenge eingestellt."@de ;
   skos:definition "Bouche ou diffuseur de soufflage ou d'extraction monté dans le plafond ou le mur fini et réglé au débit d'air de projet."@fr ;
   skos:definition "Bocchetta o diffusore di mandata o estrazione montato nel soffitto o nella parete finita e regolato alla portata d'aria di progetto."@it ;
-  skos:scopeNote "Steps: 1. Connect plenum; 2. Fit valve or diffuser; 3. Measure and adjust."@en ;
-  skos:scopeNote "Schritte: 1. Anschlusskasten montieren; 2. Ventil bzw. Auslass montieren; 3. Messen und einregulieren."@de ;
-  skos:scopeNote "Étapes: 1. Monter le caisson de raccordement; 2. Monter la bouche ou le diffuseur; 3. Mesurer et régler."@fr ;
-  skos:scopeNote "Fasi: 1. Montare il plenum di collegamento; 2. Montare la bocchetta o il diffusore; 3. Misurare e regolare."@it ;
   dcterms:identifier "mep-air-valve" .
 
 :METHOD-MEP-BACKUP-GENERATOR a skos:Concept ;
@@ -1494,10 +1214,6 @@
   skos:definition "Diesel- oder Gasaggregat mit Abgas-, Brennstoff- und Kühlluftanschlüssen, auf die Notstromversorgung geschaltet."@de ;
   skos:definition "Groupe diesel ou gaz avec raccordements échappement, combustible et air de refroidissement, couplé à l'alimentation de secours."@fr ;
   skos:definition "Gruppo diesel o a gas con collegamenti scarico, combustibile e aria di raffreddamento, collegato all'alimentazione di emergenza."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Exhaust, fuel, and cooling air; 3. Terminate cables; 4. Initial verification; 5. Energise and hand over."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Abgas, Brennstoff und Kühlluft; 3. Kabel anschliessen; 4. Erstprüfung; 5. Einschalten und übergeben."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Échappement, combustible et air de refroidissement; 3. Raccorder les câbles; 4. Vérification initiale; 5. Mettre sous tension et remettre."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Scarico, combustibile e aria di raffreddamento; 3. Collegare i cavi; 4. Verifica iniziale; 5. Mettere in tensione e consegnare."@it ;
   dcterms:identifier "mep-backup-generator" .
 
 :METHOD-MEP-BOILER a skos:Concept ;
@@ -1512,10 +1228,6 @@
   skos:definition "Gas-, Öl- oder Holzkessel im Heizraum aufgestellt und an Heizkreise, Brennstoffversorgung und Abgasanlage angeschlossen."@de ;
   skos:definition "Chaudière à gaz, mazout ou biomasse placée dans la chaufferie et raccordée aux circuits de chauffage, à l'alimentation en combustible et au conduit de fumée."@fr ;
   skos:definition "Caldaia a gas, olio o biomassa posizionata nella centrale termica e collegata ai circuiti di riscaldamento, all'alimentazione di combustibile e al camino."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Pressure test; 4. Flush, fill, and insulate; 5. Flue and fuel connection; 6. Power and controls; 7. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Druckprobe; 4. Spülen, füllen und dämmen; 5. Abgas- und Brennstoffanschluss; 6. Stromversorgung und Steuerung; 7. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai de pression; 4. Rincer, remplir et isoler; 5. Raccordement fumée et combustible; 6. Alimentation et commande; 7. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di pressione; 4. Sciacquare, riempire e isolare; 5. Collegamento fumi e combustibile; 6. Alimentazione e comando; 7. Messa in servizio."@it ;
   dcterms:identifier "mep-boiler" .
 
 :METHOD-MEP-CHILLED-BEAM a skos:Concept ;
@@ -1530,10 +1242,6 @@
   skos:definition "Aktiver oder passiver Kühlbalken, an der Decke abgehängt und an den Kaltwasserkreis sowie bei aktiver Ausführung an die Zuluft angeschlossen."@de ;
   skos:definition "Poutre froide active ou passive suspendue à la dalle et raccordée au circuit d'eau glacée et, si active, à l'air de soufflage."@fr ;
   skos:definition "Trave fredda attiva o passiva sospesa alla soletta e collegata al circuito acqua refrigerata e, se attiva, all'aria di mandata."@it ;
-  skos:scopeNote "Steps: 1. Mount unit; 2. Connect water; 3. Pressure test; 4. Fill and insulate; 5. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Gerät montieren; 2. Wasserseitig anschliessen; 3. Druckprobe; 4. Füllen und dämmen; 5. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Monter l'appareil; 2. Raccorder côté eau; 3. Essai de pression; 4. Remplir et isoler; 5. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Montare l'apparecchio; 2. Collegare lato acqua; 3. Prova di pressione; 4. Riempire e isolare; 5. Messa in servizio."@it ;
   dcterms:identifier "mep-chilled-beam" .
 
 :METHOD-MEP-CHILLED-CEILING-PANEL a skos:Concept ;
@@ -1548,10 +1256,6 @@
   skos:definition "Metalldeckenplatten mit wasserführenden Registern, im Deckenraster eingehängt und mit Schläuchen an den Kaltwasserkreis angeschlossen."@de ;
   skos:definition "Panneaux de plafond métalliques avec registres à eau, accrochés dans le treillis de plafond et raccordés au circuit d'eau glacée par flexibles."@fr ;
   skos:definition "Pannelli a soffitto metallici con registri ad acqua, agganciati alla griglia del soffitto e collegati al circuito acqua refrigerata con tubi flessibili."@it ;
-  skos:scopeNote "Steps: 1. Hang panels; 2. Connect water; 3. Pressure test; 4. Fill and insulate; 5. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Platten einhängen; 2. Wasserseitig anschliessen; 3. Druckprobe; 4. Füllen und dämmen; 5. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Accrocher les panneaux; 2. Raccorder côté eau; 3. Essai de pression; 4. Remplir et isoler; 5. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Agganciare i pannelli; 2. Collegare lato acqua; 3. Prova di pressione; 4. Riempire e isolare; 5. Messa in servizio."@it ;
   dcterms:identifier "mep-chilled-ceiling-panel" .
 
 :METHOD-MEP-CHILLER a skos:Concept ;
@@ -1566,10 +1270,6 @@
   skos:definition "Kältemaschine in der Technikzentrale oder auf dem Dach aufgestellt und an Kaltwasser- und Rückkühlkreis angeschlossen."@de ;
   skos:definition "Groupe frigorifique placé en centrale technique ou en toiture et raccordé aux circuits d'eau glacée et de refroidissement."@fr ;
   skos:definition "Gruppo frigorifero posizionato in centrale tecnica o sul tetto e collegato ai circuiti di acqua refrigerata e di raffreddamento."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Pressure test; 4. Flush, fill, and insulate; 5. Check refrigerant circuit; 6. Power and controls; 7. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Druckprobe; 4. Spülen, füllen und dämmen; 5. Kältekreis prüfen; 6. Stromversorgung und Steuerung; 7. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai de pression; 4. Rincer, remplir et isoler; 5. Contrôler le circuit frigorifique; 6. Alimentation et commande; 7. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di pressione; 4. Sciacquare, riempire e isolare; 5. Controllare il circuito frigorifero; 6. Alimentazione e comando; 7. Messa in servizio."@it ;
   dcterms:identifier "mep-chiller" .
 
 :METHOD-MEP-COMPRESSOR a skos:Concept ;
@@ -1584,10 +1284,6 @@
   skos:definition "Kompressor mit Druckbehälter und Aufbereitung in der Technikzentrale aufgestellt und ans Druckluftnetz angeschlossen."@de ;
   skos:definition "Compresseur avec réservoir et traitement d'air placé en centrale technique et raccordé au réseau d'air comprimé."@fr ;
   skos:definition "Compressore con serbatoio e trattamento aria posizionato in centrale tecnica e collegato alla rete di aria compressa."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Pressure test; 4. Power and controls; 5. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Druckprobe; 4. Stromversorgung und Steuerung; 5. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai de pression; 4. Alimentation et commande; 5. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di pressione; 4. Alimentazione e comando; 5. Messa in servizio."@it ;
   dcterms:identifier "mep-compressor" .
 
 :METHOD-MEP-DATA-OUTLET a skos:Concept ;
@@ -1602,10 +1298,6 @@
   skos:definition "Datendose als Abschluss eines horizontalen Kabels vom Patchpanel, als Übertragungsstrecke gemessen."@de ;
   skos:definition "Prise de données terminant un câble horizontal depuis le panneau de brassage, certifiée comme liaison permanente."@fr ;
   skos:definition "Presa dati che termina un cavo orizzontale dal pannello di permutazione, certificata come collegamento permanente."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Terminate outlet; 3. Certify link."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Dose auflegen; 3. Strecke messen."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Terminer la prise; 3. Certifier la liaison."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Terminazione della presa; 3. Certificare il collegamento."@it ;
   dcterms:identifier "mep-data-outlet" .
 
 :METHOD-MEP-DISTRICT-HEAT-SUBSTATION a skos:Concept ;
@@ -1620,10 +1312,6 @@
   skos:definition "Übergabestation mit Wärmetauscher, primärseitig am Fernwärmenetz und sekundärseitig an der Gebäudeheizung angeschlossen."@de ;
   skos:definition "Sous-station à échangeur raccordée au réseau de chaleur à distance côté primaire et au chauffage du bâtiment côté secondaire."@fr ;
   skos:definition "Sottostazione con scambiatore collegata alla rete di teleriscaldamento sul lato primario e al riscaldamento dell'edificio sul lato secondario."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Pressure test; 4. Flush, fill, and insulate; 5. Power and controls; 6. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Druckprobe; 4. Spülen, füllen und dämmen; 5. Stromversorgung und Steuerung; 6. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai de pression; 4. Rincer, remplir et isoler; 5. Alimentation et commande; 6. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di pressione; 4. Sciacquare, riempire e isolare; 5. Alimentazione e comando; 6. Messa in servizio."@it ;
   dcterms:identifier "mep-district-heat-substation" .
 
 :METHOD-MEP-FAN a skos:Concept ;
@@ -1638,10 +1326,6 @@
   skos:definition "Rohr-, Dach- oder Boxventilator im Kanalsystem eingebaut und an Strom und Steuerung angeschlossen."@de ;
   skos:definition "Ventilateur en ligne, de toiture ou en caisson installé dans le réseau de gaines et raccordé à l'alimentation et à la commande."@fr ;
   skos:definition "Ventilatore in linea, da tetto o a cassa installato nel sistema di canali e collegato ad alimentazione e comando."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect ductwork; 3. Power and controls; 4. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Luftkanäle anschliessen; 3. Stromversorgung und Steuerung; 4. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les gaines; 3. Alimentation et commande; 4. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare i canali; 3. Alimentazione e comando; 4. Messa in servizio."@it ;
   dcterms:identifier "mep-fan" .
 
 :METHOD-MEP-FAN-COIL-COOLING a skos:Concept ;
@@ -1656,10 +1340,6 @@
   skos:definition "Gebläsekonvektor für Kühlbetrieb, im Deckenhohlraum oder am Boden montiert, an Kaltwasserkreis und Kondensatablauf angeschlossen."@de ;
   skos:definition "Ventilo-convecteur pour le refroidissement, monté dans le vide de plafond ou au sol, raccordé au circuit d'eau glacée et à l'évacuation des condensats."@fr ;
   skos:definition "Ventilconvettore per raffreddamento, montato nel vano soffitto o a pavimento, collegato al circuito acqua refrigerata e allo scarico condensa."@it ;
-  skos:scopeNote "Steps: 1. Mount unit; 2. Connect water; 3. Pressure test; 4. Fill and insulate; 5. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Gerät montieren; 2. Wasserseitig anschliessen; 3. Druckprobe; 4. Füllen und dämmen; 5. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Monter l'appareil; 2. Raccorder côté eau; 3. Essai de pression; 4. Remplir et isoler; 5. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Montare l'apparecchio; 2. Collegare lato acqua; 3. Prova di pressione; 4. Riempire e isolare; 5. Messa in servizio."@it ;
   dcterms:identifier "mep-fan-coil-cooling" .
 
 :METHOD-MEP-FAN-COIL-HEATING a skos:Concept ;
@@ -1674,10 +1354,6 @@
   skos:definition "Gebläsekonvektor für Heizbetrieb, im Deckenhohlraum oder am Boden montiert und an den Heizkreis angeschlossen."@de ;
   skos:definition "Ventilo-convecteur pour le chauffage, monté dans le vide de plafond ou au sol et raccordé au circuit de chauffage."@fr ;
   skos:definition "Ventilconvettore per riscaldamento, montato nel vano soffitto o a pavimento e collegato al circuito di riscaldamento."@it ;
-  skos:scopeNote "Steps: 1. Mount unit; 2. Connect water; 3. Pressure test; 4. Fill and insulate; 5. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Gerät montieren; 2. Wasserseitig anschliessen; 3. Druckprobe; 4. Füllen und dämmen; 5. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Monter l'appareil; 2. Raccorder côté eau; 3. Essai de pression; 4. Remplir et isoler; 5. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Montare l'apparecchio; 2. Collegare lato acqua; 3. Prova di pressione; 4. Riempire e isolare; 5. Messa in servizio."@it ;
   dcterms:identifier "mep-fan-coil-heating" .
 
 :METHOD-MEP-FIRE-DAMPER a skos:Concept ;
@@ -1692,10 +1368,6 @@
   skos:definition "Zertifizierte Brandschutzklappe in brandabschnittsbildender Wand oder Decke versetzt, gemäss Prüfung abgeschottet und an die Kanäle angeschlossen."@de ;
   skos:definition "Clapet coupe-feu certifié posé dans un mur ou une dalle coupe-feu, calfeutré coupe-feu selon l'essai, et raccordé aux gaines."@fr ;
   skos:definition "Serranda tagliafuoco certificata posizionata in parete o soletta tagliafuoco, sigillata antincendio secondo la prova, e collegata ai canali."@it ;
-  skos:scopeNote "Steps: 1. Set damper; 2. Firestop; 3. Connect ducts; 4. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Klappe versetzen; 2. Abschotten; 3. Kanäle anschliessen; 4. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Poser le clapet; 2. Calfeutrement coupe-feu; 3. Raccorder les gaines; 4. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Posizionare la serranda; 2. Sigillatura antincendio; 3. Collegare i canali; 4. Prova di funzionamento."@it ;
   dcterms:identifier "mep-fire-damper" .
 
 :METHOD-MEP-FIRE-DAMPER-ACTUATOR a skos:Concept ;
@@ -1710,10 +1382,6 @@
   skos:definition "Motorischer Antrieb an einer Brandschutzklappe, auf Gebäudeautomation oder Brandmeldezentrale aufgeschaltet und auf Schliesszeit geprüft."@de ;
   skos:definition "Actionneur motorisé sur un clapet coupe-feu, câblé à l'automatisation du bâtiment ou à la centrale d'alarme incendie, et contrôlé pour le temps de fermeture."@fr ;
   skos:definition "Attuatore motorizzato su serranda tagliafuoco, cablato all'automazione dell'edificio o alla centrale antincendio, e controllato per il tempo di chiusura."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Mount actuator; 3. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Antrieb montieren; 3. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Monter l'actionneur; 3. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Montare l'attuatore; 3. Prova di funzionamento."@it ;
   dcterms:identifier "mep-fire-damper-actuator" .
 
 :METHOD-MEP-FIRE-PUMP a skos:Concept ;
@@ -1728,10 +1396,6 @@
   skos:definition "Löschwasserpumpe für Sprinkler- oder Wandhydrantenanlage mit eigener gesicherter Stromversorgung und Prüfleitung."@de ;
   skos:definition "Pompe incendie pour installation sprinkler ou hydrants muraux, avec alimentation électrique protégée propre et ligne d'essai."@fr ;
   skos:definition "Pompa antincendio per impianto sprinkler o idranti a muro, con propria alimentazione elettrica protetta e linea di prova."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Pressure test; 4. Power and controls; 5. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Druckprobe; 4. Stromversorgung und Steuerung; 5. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai de pression; 4. Alimentation et commande; 5. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di pressione; 4. Alimentazione e comando; 5. Messa in servizio."@it ;
   dcterms:identifier "mep-fire-pump" .
 
 :METHOD-MEP-FLOOR-DRAIN a skos:Concept ;
@@ -1746,10 +1410,6 @@
   skos:definition "Bodenablauf in Decke oder Unterlagsboden versetzt, an die Entwässerung angeschlossen, in die Abdichtung eingebunden und mit Rost versehen."@de ;
   skos:definition "Avaloir de sol posé dans la dalle ou la chape, raccordé à l'évacuation, intégré à l'étanchéité et équipé de sa grille."@fr ;
   skos:definition "Scarico a pavimento posato nella soletta o nel massetto, collegato allo scarico, integrato nell'impermeabilizzazione e fornito di griglia."@it ;
-  skos:scopeNote "Steps: 1. Set drain body; 2. Leak test; 3. Seal into waterproofing; 4. Fit grating."@en ;
-  skos:scopeNote "Schritte: 1. Ablaufkörper versetzen; 2. Dichtheitsprüfung; 3. In Abdichtung einbinden; 4. Rost montieren."@de ;
-  skos:scopeNote "Étapes: 1. Poser le corps d'avaloir; 2. Essai d'étanchéité; 3. Intégrer à l'étanchéité; 4. Monter la grille."@fr ;
-  skos:scopeNote "Fasi: 1. Posizionare il corpo scarico; 2. Prova di tenuta; 3. Integrare nell'impermeabilizzazione; 4. Montare la griglia."@it ;
   dcterms:identifier "mep-floor-drain" .
 
 :METHOD-MEP-FREE-COOLER a skos:Concept ;
@@ -1764,10 +1424,6 @@
   skos:definition "Rückkühler auf dem Dach aufgestellt und mit Glykolgemisch an den Kühlkreis angeschlossen."@de ;
   skos:definition "Aéroréfrigérant placé en toiture et raccordé au circuit de refroidissement avec mélange glycolé."@fr ;
   skos:definition "Refrigeratore a secco posizionato sul tetto e collegato al circuito di raffreddamento con miscela glicole."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Pressure test; 4. Flush, fill, and insulate; 5. Power and controls; 6. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Druckprobe; 4. Spülen, füllen und dämmen; 5. Stromversorgung und Steuerung; 6. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai de pression; 4. Rincer, remplir et isoler; 5. Alimentation et commande; 6. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di pressione; 4. Sciacquare, riempire e isolare; 5. Alimentazione e comando; 6. Messa in servizio."@it ;
   dcterms:identifier "mep-free-cooler" .
 
 :METHOD-MEP-GAS-OUTLET a skos:Concept ;
@@ -1782,10 +1438,6 @@
   skos:definition "Gasentnahmeventil am Ende einer Gasleitung, auf Dichtheit geprüft und für den Geräteanschluss freigegeben."@de ;
   skos:definition "Vanne de prise de gaz en extrémité d'une dérivation gaz, contrôlée pour l'étanchéité et libérée pour le raccordement de l'appareil."@fr ;
   skos:definition "Valvola di presa gas all'estremità di una derivazione gas, controllata per la tenuta e rilasciata per il collegamento dell'apparecchio."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Gas tightness test; 3. Fit outlet valve; 4. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Gasdichtheitsprüfung; 3. Entnahmeventil montieren; 4. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Essai d'étanchéité gaz; 3. Monter la vanne de prise; 4. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Prova di tenuta gas; 3. Montare la valvola di presa; 4. Prova di funzionamento."@it ;
   dcterms:identifier "mep-gas-outlet" .
 
 :METHOD-MEP-GAS-REGULATOR a skos:Concept ;
@@ -1800,10 +1452,6 @@
   skos:definition "Gasdruckregler beim Gashausanschluss mit Hauptabsperrarmatur und Zähler montiert."@de ;
   skos:definition "Détendeur de gaz monté au branchement gaz avec vanne d'arrêt principale et compteur."@fr ;
   skos:definition "Riduttore di pressione gas montato all'allaccio gas con valvola di intercettazione principale e contatore."@it ;
-  skos:scopeNote "Steps: 1. Mount regulator; 2. Connect pipework; 3. Gas tightness test; 4. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Regler montieren; 2. Rohrleitungen anschliessen; 3. Gasdichtheitsprüfung; 4. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Monter le détendeur; 2. Raccorder les tuyauteries; 3. Essai d'étanchéité gaz; 4. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Montare il riduttore; 2. Collegare le tubazioni; 3. Prova di tenuta gas; 4. Messa in servizio."@it ;
   dcterms:identifier "mep-gas-regulator" .
 
 :METHOD-MEP-GREASE-SEPARATOR a skos:Concept ;
@@ -1818,10 +1466,6 @@
   skos:definition "Fettabscheider im Erdreich oder im Untergeschoss eingebaut und zwischen Küchenentwässerung und Kanalisation geschaltet."@de ;
   skos:definition "Séparateur à graisses placé en terre ou en sous-sol et intercalé entre l'évacuation de cuisine et l'égout."@fr ;
   skos:definition "Separatore di grassi posizionato nel terreno o nel piano interrato e intercalato tra lo scarico cucina e la fognatura."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Leak test; 4. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Dichtheitsprüfung; 4. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai d'étanchéité; 4. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di tenuta; 4. Messa in servizio."@it ;
   dcterms:identifier "mep-grease-separator" .
 
 :METHOD-MEP-HEAT-PUMP-AIR a skos:Concept ;
@@ -1836,10 +1480,6 @@
   skos:definition "Luft-Wasser-Wärmepumpe innen oder aussen aufgestellt und an Heizung, Kondensatablauf, Strom und Steuerung angeschlossen."@de ;
   skos:definition "Pompe à chaleur air-eau placée à l'intérieur ou à l'extérieur et raccordée au chauffage, à l'évacuation des condensats, à l'alimentation et à la commande."@fr ;
   skos:definition "Pompa di calore aria-acqua posizionata all'interno o all'esterno e collegata al riscaldamento, allo scarico condensa, all'alimentazione e al comando."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Pressure test; 4. Flush, fill, and insulate; 5. Power and controls; 6. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Druckprobe; 4. Spülen, füllen und dämmen; 5. Stromversorgung und Steuerung; 6. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai de pression; 4. Rincer, remplir et isoler; 5. Alimentation et commande; 6. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di pressione; 4. Sciacquare, riempire e isolare; 5. Alimentazione e comando; 6. Messa in servizio."@it ;
   dcterms:identifier "mep-heat-pump-air" .
 
 :METHOD-MEP-HEAT-PUMP-GROUND a skos:Concept ;
@@ -1854,10 +1494,6 @@
   skos:definition "Sole-Wasser-Wärmepumpe, angeschlossen an Erdwärmesonden und Heizung."@de ;
   skos:definition "Pompe à chaleur saumure-eau raccordée aux sondes géothermiques et au chauffage."@fr ;
   skos:definition "Pompa di calore salamoia-acqua collegata alle sonde geotermiche e al riscaldamento."@it ;
-  skos:scopeNote "Steps: 1. Drill borehole heat exchangers; 2. Bring in and set; 3. Connect pipework; 4. Pressure test; 5. Flush, fill, and insulate; 6. Power and controls; 7. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Erdwärmesonden bohren; 2. Einbringen und aufstellen; 3. Rohrleitungen anschliessen; 4. Druckprobe; 5. Spülen, füllen und dämmen; 6. Stromversorgung und Steuerung; 7. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Forer les sondes géothermiques; 2. Amener et poser; 3. Raccorder les tuyauteries; 4. Essai de pression; 5. Rincer, remplir et isoler; 6. Alimentation et commande; 7. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Perforare le sonde geotermiche; 2. Introdurre e posizionare; 3. Collegare le tubazioni; 4. Prova di pressione; 5. Sciacquare, riempire e isolare; 6. Alimentazione e comando; 7. Messa in servizio."@it ;
   dcterms:identifier "mep-heat-pump-ground" .
 
 :METHOD-MEP-HEAT-PUMP-WATER a skos:Concept ;
@@ -1872,10 +1508,6 @@
   skos:definition "Wasser-Wasser-Wärmepumpe, die Grund- oder Oberflächenwasser über Förder- und Rückgabebrunnen nutzt."@de ;
   skos:definition "Pompe à chaleur eau-eau utilisant l'eau souterraine ou de surface via un puits de captage et de restitution."@fr ;
   skos:definition "Pompa di calore acqua-acqua che utilizza acqua di falda o superficiale tramite pozzo di prelievo e di restituzione."@it ;
-  skos:scopeNote "Steps: 1. Build wells; 2. Bring in and set; 3. Connect pipework; 4. Pressure test; 5. Flush, fill, and insulate; 6. Power and controls; 7. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Brunnen erstellen; 2. Einbringen und aufstellen; 3. Rohrleitungen anschliessen; 4. Druckprobe; 5. Spülen, füllen und dämmen; 6. Stromversorgung und Steuerung; 7. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Réaliser les puits; 2. Amener et poser; 3. Raccorder les tuyauteries; 4. Essai de pression; 5. Rincer, remplir et isoler; 6. Alimentation et commande; 7. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Realizzare i pozzi; 2. Introdurre e posizionare; 3. Collegare le tubazioni; 4. Prova di pressione; 5. Sciacquare, riempire e isolare; 6. Alimentazione e comando; 7. Messa in servizio."@it ;
   dcterms:identifier "mep-heat-pump-water" .
 
 :METHOD-MEP-HOSE-REEL a skos:Concept ;
@@ -1890,10 +1522,6 @@
   skos:definition "Wandhydrantenschrank, an die Löschwasserversorgung angeschlossen, auf Durchfluss und Druck geprüft und signalisiert."@de ;
   skos:definition "Armoire d'hydrant mural raccordée à l'alimentation en eau d'extinction, contrôlée en débit et pression, et signalisée."@fr ;
   skos:definition "Armadio idrante a muro collegato all'alimentazione acqua antincendio, controllato per portata e pressione, e segnalato."@it ;
-  skos:scopeNote "Steps: 1. Set cabinet; 2. Rough-in; 3. Pressure test; 4. Flow test and signage."@en ;
-  skos:scopeNote "Schritte: 1. Schrank setzen; 2. Rohinstallation; 3. Druckprobe; 4. Durchflussprüfung und Signalisation."@de ;
-  skos:scopeNote "Étapes: 1. Poser l'armoire; 2. Préinstallation; 3. Essai de pression; 4. Essai de débit et signalisation."@fr ;
-  skos:scopeNote "Fasi: 1. Posizionare l'armadio; 2. Preinstallazione; 3. Prova di pressione; 4. Prova di portata e segnaletica."@it ;
   dcterms:identifier "mep-hose-reel" .
 
 :METHOD-MEP-LIFTING-STATION a skos:Concept ;
@@ -1908,10 +1536,6 @@
   skos:definition "Abwasserhebeanlage unterhalb der Rückstauebene, die über eine Rückstauschleife in die Kanalisation fördert."@de ;
   skos:definition "Poste de relevage des eaux usées situé sous le niveau de refoulement, refoulant via une boucle anti-retour vers l'égout."@fr ;
   skos:definition "Stazione di sollevamento acque reflue sotto il livello di riflusso, che scarica tramite anello antireflusso nella fognatura."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Leak test; 4. Power and controls; 5. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Dichtheitsprüfung; 4. Stromversorgung und Steuerung; 5. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai d'étanchéité; 4. Alimentation et commande; 5. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di tenuta; 4. Alimentazione e comando; 5. Messa in servizio."@it ;
   dcterms:identifier "mep-lifting-station" .
 
 :METHOD-MEP-LIGHT-FIXTURE a skos:Concept ;
@@ -1926,10 +1550,6 @@
   skos:definition "Decken- oder Wandleuchte an einem Lichtstromkreis, nach der Deckenoberfläche montiert."@de ;
   skos:definition "Luminaire de plafond ou de mur raccordé à un circuit d'éclairage et monté après le revêtement de plafond."@fr ;
   skos:definition "Apparecchio a soffitto o a parete collegato a un circuito di illuminazione e montato dopo la finitura del soffitto."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Fit luminaire; 3. Initial verification."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Leuchte montieren; 3. Erstprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Monter le luminaire; 3. Vérification initiale."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Montare il luminare; 3. Verifica iniziale."@it ;
   dcterms:identifier "mep-light-fixture" .
 
 :METHOD-MEP-MAIN-DISTRIBUTION-BOARD a skos:Concept ;
@@ -1944,10 +1564,6 @@
   skos:definition "Niederspannungs-Hauptverteilung im Elektroraum aufgestellt und an Hausanschluss und Abgänge angeschlossen."@de ;
   skos:definition "Tableau principal basse tension placé dans le local électrique et raccordé au branchement et aux départs."@fr ;
   skos:definition "Quadro principale di bassa tensione posizionato nel locale elettrico e collegato all'allaccio e alle uscite."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Terminate cables; 3. Initial verification; 4. Energise and hand over."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Kabel anschliessen; 3. Erstprüfung; 4. Einschalten und übergeben."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les câbles; 3. Vérification initiale; 4. Mettre sous tension et remettre."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare i cavi; 3. Verifica iniziale; 4. Mettere in tensione e consegnare."@it ;
   dcterms:identifier "mep-main-distribution-board" .
 
 :METHOD-MEP-NETWORK-RACK a skos:Concept ;
@@ -1962,10 +1578,6 @@
   skos:definition "Netzwerkrack im Technikraum aufgestellt, aktive Switches montiert, versorgt und konfiguriert."@de ;
   skos:definition "Baie réseau placée dans le local technique, switches actifs montés, alimentés et configurés."@fr ;
   skos:definition "Rack di rete posizionato nel locale tecnico, switch attivi montati, alimentati e configurati."@it ;
-  skos:scopeNote "Steps: 1. Set rack; 2. Mount switches; 3. Patch and configure."@en ;
-  skos:scopeNote "Schritte: 1. Rack aufstellen; 2. Switches montieren; 3. Patchen und konfigurieren."@de ;
-  skos:scopeNote "Étapes: 1. Poser la baie; 2. Monter les switches; 3. Brasser et configurer."@fr ;
-  skos:scopeNote "Fasi: 1. Posizionare il rack; 2. Montare gli switch; 3. Patchare e configurare."@it ;
   dcterms:identifier "mep-network-rack" .
 
 :METHOD-MEP-PATCH-PANEL a skos:Concept ;
@@ -1980,10 +1592,6 @@
   skos:definition "Patchpanel im Rack montiert, horizontale Kabel aufgelegt und Übertragungsstrecken gemessen."@de ;
   skos:definition "Panneau de brassage monté dans le rack, câbles horizontaux raccordés et liaisons permanentes certifiées."@fr ;
   skos:definition "Pannello di permutazione montato nel rack, cavi orizzontali terminati e collegamenti permanenti certificati."@it ;
-  skos:scopeNote "Steps: 1. Mount panel; 2. Terminate cables; 3. Certify links."@en ;
-  skos:scopeNote "Schritte: 1. Panel montieren; 2. Kabel auflegen; 3. Strecken messen."@de ;
-  skos:scopeNote "Étapes: 1. Monter le panneau; 2. Poser les câbles; 3. Certifier les liaisons."@fr ;
-  skos:scopeNote "Fasi: 1. Montare il pannello; 2. Posare i cavi; 3. Certificare i collegamenti."@it ;
   dcterms:identifier "mep-patch-panel" .
 
 :METHOD-MEP-PRESSURE-BOOSTER a skos:Concept ;
@@ -1998,10 +1606,6 @@
   skos:definition "Druckerhöhungsanlage für Trinkwasser beim Hausanschluss aufgestellt und ans Verteilnetz angeschlossen."@de ;
   skos:definition "Surpresseur d'eau potable placé au branchement et raccordé au réseau de distribution."@fr ;
   skos:definition "Gruppo di aumento di pressione per acqua potabile posizionato all'allaccio e collegato alla rete di distribuzione."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Pressure test; 4. Flush, fill, and insulate; 5. Power and controls; 6. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Druckprobe; 4. Spülen, füllen und dämmen; 5. Stromversorgung und Steuerung; 6. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai de pression; 4. Rincer, remplir et isoler; 5. Alimentation et commande; 6. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di pressione; 4. Sciacquare, riempire e isolare; 5. Alimentazione e comando; 6. Messa in servizio."@it ;
   dcterms:identifier "mep-pressure-booster" .
 
 :METHOD-MEP-RADIATOR a skos:Concept ;
@@ -2016,10 +1620,6 @@
   skos:definition "Platten- oder Röhrenradiator an der fertigen Wand montiert, an den Heizkreis angeschlossen und hydraulisch abgeglichen."@de ;
   skos:definition "Radiateur à panneaux ou à colonnes accroché au mur fini, raccordé au circuit de chauffage et équilibré hydrauliquement."@fr ;
   skos:definition "Radiatore a pannelli o a colonne appeso alla parete finita, collegato al circuito di riscaldamento e bilanciato idraulicamente."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Pressure test; 3. Hang radiator; 4. Fill and balance."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Druckprobe; 3. Heizkörper montieren; 4. Füllen und abgleichen."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Essai de pression; 3. Accrocher le radiateur; 4. Remplir et équilibrer."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Prova di pressione; 3. Appendere il radiatore; 4. Riempire e bilanciare."@it ;
   dcterms:identifier "mep-radiator" .
 
 :METHOD-MEP-SENSOR-ACTUATOR a skos:Concept ;
@@ -2034,10 +1634,6 @@
   skos:definition "Raum- oder Feldsensor bzw. Aktor am KNX- oder BACnet-Bus, adressiert und Datenpunkt für Datenpunkt geprüft."@de ;
   skos:definition "Capteur ou actionneur de pièce ou de terrain câblé sur le bus KNX ou BACnet, adressé et contrôlé point de données par point de données."@fr ;
   skos:definition "Sensore o attuatore ambiente o di campo cablato sul bus KNX o BACnet, indirizzato e controllato punto dati per punto dati."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Fit device; 3. Address and parametrise; 4. Data point test."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Gerät montieren; 3. Adressieren und parametrieren; 4. Datenpunkttest."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Monter l'appareil; 3. Adresser et paramétrer; 4. Essai des points de données."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Montare l'apparecchio; 3. Indirizzare e parametrizzare; 4. Prova dei punti dati."@it ;
   dcterms:identifier "mep-sensor-actuator" .
 
 :METHOD-MEP-SERVER a skos:Concept ;
@@ -2052,10 +1648,6 @@
   skos:definition "Server in einem Rack im gekühlten Serverraum montiert, über gesicherte Stromkreise versorgt und ans Netz angeschlossen."@de ;
   skos:definition "Serveur monté dans une baie en salle serveurs climatisée, alimenté par circuits protégés et raccordé au réseau."@fr ;
   skos:definition "Server montato in un rack in sala server climatizzata, alimentato da circuiti protetti e collegato alla rete."@it ;
-  skos:scopeNote "Steps: 1. Mount server; 2. Connect power and network; 3. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Server montieren; 2. Strom und Netzwerk anschliessen; 3. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Monter le serveur; 2. Raccorder alimentation et réseau; 3. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Montare il server; 2. Collegare alimentazione e rete; 3. Messa in servizio."@it ;
   dcterms:identifier "mep-server" .
 
 :METHOD-MEP-SHOWER a skos:Concept ;
@@ -2070,10 +1662,6 @@
   skos:definition "Dusche mit Unterputz-Grundkörper in der Wand, in die Abdichtung eingebunden und nach dem Plattenbelag montiert."@de ;
   skos:definition "Douche avec corps de mitigeur encastré dans le mur, intégré à l'étanchéité et montée après le carrelage."@fr ;
   skos:definition "Doccia con corpo miscelatore a incasso nella parete, integrato nell'impermeabilizzazione e montata dopo la piastrellatura."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Pressure test; 3. Seal into waterproofing; 4. Fit fixture; 5. Flush and function test."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Druckprobe; 3. In Abdichtung einbinden; 4. Apparat montieren; 5. Spülen und Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Essai de pression; 3. Intégrer à l'étanchéité; 4. Monter l'appareil sanitaire; 5. Rinçage et essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Prova di pressione; 3. Integrare nell'impermeabilizzazione; 4. Montare l'apparecchio sanitario; 5. Sciacquatura e prova di funzionamento."@it ;
   dcterms:identifier "mep-shower" .
 
 :METHOD-MEP-SINK-DRAIN a skos:Concept ;
@@ -2088,10 +1676,6 @@
   skos:definition "Abwasseranschluss für Spül- oder Waschbecken, Siphon zusammen mit dem Apparat montiert."@de ;
   skos:definition "Raccordement d'évacuation pour évier ou lavabo, siphon monté avec l'appareil."@fr ;
   skos:definition "Collegamento scarico per lavello o lavabo, sifone montato insieme all'apparecchio."@it ;
-  skos:scopeNote "Steps: 1. Drain rough-in; 2. Leak test; 3. Fit trap; 4. Drain test."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation Abwasser; 2. Dichtheitsprüfung; 3. Siphon montieren; 4. Ablaufprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation évacuation; 2. Essai d'étanchéité; 3. Monter le siphon; 4. Essai d'évacuation."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione scarichi; 2. Prova di tenuta; 3. Montare il sifone; 4. Prova di scarico."@it ;
   dcterms:identifier "mep-sink-drain" .
 
 :METHOD-MEP-SMOKE-DETECTOR a skos:Concept ;
@@ -2106,10 +1690,6 @@
   skos:definition "Automatischer Rauchmelder an einer Meldelinie, nach der Deckenoberfläche montiert und mit der Brandmeldezentrale geprüft."@de ;
   skos:definition "Détecteur de fumée automatique sur une ligne de détection, monté après le revêtement de plafond et contrôlé avec la centrale d'alarme incendie."@fr ;
   skos:definition "Rilevatore di fumo automatico su una linea di rivelazione, montato dopo la finitura del soffitto e controllato con la centrale antincendio."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Mount detectors; 3. Programme and test."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Melder montieren; 3. Programmieren und prüfen."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Monter les détecteurs; 3. Programmer et contrôler."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Montare i rilevatori; 3. Programmare e controllare."@it ;
   dcterms:identifier "mep-smoke-detector" .
 
 :METHOD-MEP-SOCKET-OUTLET a skos:Concept ;
@@ -2124,10 +1704,6 @@
   skos:definition "Unterputz- oder Aufputzsteckdose an einem Endstromkreis, vor dem Verputzen vorinstalliert und nach der Wandoberfläche montiert."@de ;
   skos:definition "Prise encastrée ou en saillie sur un circuit final, préinstallée avant le crépi et montée après le revêtement mural."@fr ;
   skos:definition "Presa ad incasso o a vista su circuito terminale, preinstallata prima dell'intonaco e montata dopo la finitura murale."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Fit device; 3. Initial verification."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Gerät montieren; 3. Erstprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Monter l'appareil; 3. Vérification initiale."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Montare l'apparecchio; 3. Verifica iniziale."@it ;
   dcterms:identifier "mep-socket-outlet" .
 
 :METHOD-MEP-SPRINKLER-HEAD a skos:Concept ;
@@ -2142,10 +1718,6 @@
   skos:definition "Sprinklerkopf an einem Abgang des Sprinklernetzes, im Deckenraster positioniert und nach der Deckenoberfläche montiert."@de ;
   skos:definition "Tête de sprinkler sur un départ du réseau sprinkler, positionnée dans le treillis de plafond et montée après le revêtement de plafond."@fr ;
   skos:definition "Testina sprinkler su un ramo della rete sprinkler, posizionata nella griglia del soffitto e montata dopo la finitura del soffitto."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Pressure test; 3. Fit heads; 4. Acceptance."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Druckprobe; 3. Köpfe montieren; 4. Abnahme."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Essai de pression; 3. Monter les têtes; 4. Réception."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Prova di pressione; 3. Montare le testine; 4. Collaudo."@it ;
   dcterms:identifier "mep-sprinkler-head" .
 
 :METHOD-MEP-SUB-DISTRIBUTION-BOARD a skos:Concept ;
@@ -2160,10 +1732,6 @@
   skos:definition "Geschoss- oder Bereichsunterverteilung in Steigzone oder Wandnische montiert und an Zuleitung und Endstromkreise angeschlossen."@de ;
   skos:definition "Tableau secondaire d'étage ou de zone monté dans une gaine ou niche murale et raccordé à son arrivée et aux circuits finaux."@fr ;
   skos:definition "Quadro secondario di piano o di zona montato in colonna o nicchia a parete e collegato alla sua alimentazione e ai circuiti finali."@it ;
-  skos:scopeNote "Steps: 1. Mount enclosure; 2. Terminate cables; 3. Initial verification; 4. Energise and hand over."@en ;
-  skos:scopeNote "Schritte: 1. Gehäuse montieren; 2. Kabel anschliessen; 3. Erstprüfung; 4. Einschalten und übergeben."@de ;
-  skos:scopeNote "Étapes: 1. Monter l'enveloppe; 2. Raccorder les câbles; 3. Vérification initiale; 4. Mettre sous tension et remettre."@fr ;
-  skos:scopeNote "Fasi: 1. Montare l'involucro; 2. Collegare i cavi; 3. Verifica iniziale; 4. Mettere in tensione e consegnare."@it ;
   dcterms:identifier "mep-sub-distribution-board" .
 
 :METHOD-MEP-SWITCH a skos:Concept ;
@@ -2178,10 +1746,6 @@
   skos:definition "Licht- oder Storenschalter an einem Endstromkreis, vor dem Verputzen vorinstalliert und nach der Wandoberfläche montiert."@de ;
   skos:definition "Interrupteur d'éclairage ou de store sur un circuit final, préinstallé avant le crépi et monté après le revêtement mural."@fr ;
   skos:definition "Interruttore luce o tende su circuito terminale, preinstallato prima dell'intonaco e montato dopo la finitura murale."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Fit device; 3. Initial verification."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Gerät montieren; 3. Erstprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Monter l'appareil; 3. Vérification initiale."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Montare l'apparecchio; 3. Verifica iniziale."@it ;
   dcterms:identifier "mep-switch" .
 
 :METHOD-MEP-TAP a skos:Concept ;
@@ -2196,10 +1760,6 @@
   skos:definition "Waschtisch- oder Spültischarmatur, an Kalt- und Warmwasser angeschlossen und nach der Wandoberfläche montiert."@de ;
   skos:definition "Robinetterie de lavabo ou d'évier raccordée aux dérivations d'eau froide et chaude et montée après le revêtement mural."@fr ;
   skos:definition "Rubinetteria di lavabo o lavello collegata alle derivazioni di acqua fredda e calda e montata dopo la finitura murale."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Pressure test; 3. Fit fixture; 4. Flush and function test."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Druckprobe; 3. Apparat montieren; 4. Spülen und Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Essai de pression; 3. Monter l'appareil sanitaire; 4. Rinçage et essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Prova di pressione; 3. Montare l'apparecchio sanitario; 4. Sciacquatura e prova di funzionamento."@it ;
   dcterms:identifier "mep-tap" .
 
 :METHOD-MEP-TRANSFORMER a skos:Concept ;
@@ -2214,10 +1774,6 @@
   skos:definition "Mittelspannungstransformator in der Trafostation aufgestellt und an Mittel- und Niederspannungsnetz angeschlossen."@de ;
   skos:definition "Transformateur moyenne tension placé dans le local transformateur et raccordé aux réseaux MT et BT."@fr ;
   skos:definition "Trasformatore di media tensione posizionato nel locale trasformatore e collegato alle reti MT e BT."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Terminate cables; 3. Initial verification; 4. Energise and hand over."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Kabel anschliessen; 3. Erstprüfung; 4. Einschalten und übergeben."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les câbles; 3. Vérification initiale; 4. Mettre sous tension et remettre."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare i cavi; 3. Verifica iniziale; 4. Mettere in tensione e consegnare."@it ;
   dcterms:identifier "mep-transformer" .
 
 :METHOD-MEP-UNDERFLOOR-HEATING-MANIFOLD a skos:Concept ;
@@ -2232,10 +1788,6 @@
   skos:definition "Verteiler im Wandschrank, an Steigleitung und Fussbodenheizkreise angeschlossen, vor dem Einbringen des Unterlagsbodens geprüft."@de ;
   skos:definition "Collecteur dans une armoire murale raccordé à la colonne et aux boucles de chauffage par le sol, contrôlé avant la pose de la chape."@fr ;
   skos:definition "Collettore in armadio a parete collegato alla colonna e ai circuiti di riscaldamento a pavimento, controllato prima della posa del massetto."@it ;
-  skos:scopeNote "Steps: 1. Set manifold cabinet; 2. Connect riser and loops; 3. Pressure test; 4. Balance and heat up."@en ;
-  skos:scopeNote "Schritte: 1. Verteilerschrank setzen; 2. Steigleitung und Heizkreise anschliessen; 3. Druckprobe; 4. Abgleichen und aufheizen."@de ;
-  skos:scopeNote "Étapes: 1. Poser l'armoire de collecteur; 2. Raccorder la colonne et les boucles; 3. Essai de pression; 4. Équilibrer et chauffer."@fr ;
-  skos:scopeNote "Fasi: 1. Posizionare l'armadio collettore; 2. Collegare la colonna e i circuiti; 3. Prova di pressione; 4. Bilanciare e riscaldare."@it ;
   dcterms:identifier "mep-underfloor-heating-manifold" .
 
 :METHOD-MEP-UPS a skos:Concept ;
@@ -2250,10 +1802,6 @@
   skos:definition "USV-Schränke und Batteriegestelle in belüftetem Raum aufgestellt und zwischen Einspeisung und geschützte Stromkreise geschaltet."@de ;
   skos:definition "Armoires UPS et racks de batteries placés dans un local ventilé et intercalés entre alimentation et circuits protégés."@fr ;
   skos:definition "Armadi UPS e rack batterie posizionati in un locale ventilato e intercalati tra alimentazione e circuiti protetti."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Install batteries; 3. Terminate cables; 4. Initial verification; 5. Energise and hand over."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Batterien einbauen; 3. Kabel anschliessen; 4. Erstprüfung; 5. Einschalten und übergeben."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Installer les batteries; 3. Raccorder les câbles; 4. Vérification initiale; 5. Mettre sous tension et remettre."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Installare le batterie; 3. Collegare i cavi; 4. Verifica iniziale; 5. Mettere in tensione e consegnare."@it ;
   dcterms:identifier "mep-ups" .
 
 :METHOD-MEP-WATER-HEATER a skos:Concept ;
@@ -2268,10 +1816,6 @@
   skos:definition "Wassererwärmer mit Speicher, angeschlossen an Kaltwasser, Warmwasser, Zirkulation und Wärmeerzeuger."@de ;
   skos:definition "Chauffe-eau avec stockage raccordé à l'eau froide, l'eau chaude, la circulation et le générateur de chaleur."@fr ;
   skos:definition "Scaldacqua con accumulo collegato ad acqua fredda, acqua calda, circolazione e generatore di calore."@it ;
-  skos:scopeNote "Steps: 1. Bring in and set; 2. Connect pipework; 3. Pressure test; 4. Flush, fill, and insulate; 5. Power and controls; 6. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Einbringen und aufstellen; 2. Rohrleitungen anschliessen; 3. Druckprobe; 4. Spülen, füllen und dämmen; 5. Stromversorgung und Steuerung; 6. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Amener et poser; 2. Raccorder les tuyauteries; 3. Essai de pression; 4. Rincer, remplir et isoler; 5. Alimentation et commande; 6. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Introdurre e posizionare; 2. Collegare le tubazioni; 3. Prova di pressione; 4. Sciacquare, riempire e isolare; 5. Alimentazione e comando; 6. Messa in servizio."@it ;
   dcterms:identifier "mep-water-heater" .
 
 :METHOD-MEP-WC-FLUSH a skos:Concept ;
@@ -2286,10 +1830,6 @@
   skos:definition "Unterputz-Spülkasten im Vorwand-Installationselement, durch die Wand geschlossen und mit der Betätigungsplatte abgeschlossen."@de ;
   skos:definition "Réservoir encastré dans un élément d'installation en pré-mur, fermé par le mur et terminé par la plaque de déclenchement."@fr ;
   skos:definition "Cassetta a incasso in elemento di installazione a predoso, chiusa dalla parete e completata con la placca di azionamento."@it ;
-  skos:scopeNote "Steps: 1. Set installation frame; 2. Pressure test; 3. Fit flush plate; 4. Flush and function test."@en ;
-  skos:scopeNote "Schritte: 1. Installationselement setzen; 2. Druckprobe; 3. Betätigungsplatte montieren; 4. Spülen und Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Poser l'élément d'installation; 2. Essai de pression; 3. Monter la plaque de déclenchement; 4. Rinçage et essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Posizionare l'elemento di installazione; 2. Prova di pressione; 3. Montare la placca di azionamento; 4. Sciacquatura e prova di funzionamento."@it ;
   dcterms:identifier "mep-wc-flush" .
 
 :METHOD-MEP-WC-OUTLET a skos:Concept ;
@@ -2304,10 +1844,6 @@
   skos:definition "WC-Abwasseranschluss im Installationselement, WC-Schale nach der Wandoberfläche montiert."@de ;
   skos:definition "Raccordement d'évacuation WC dans l'élément d'installation, cuvette WC montée après le revêtement mural."@fr ;
   skos:definition "Collegamento scarico WC nell'elemento di installazione, vaso WC montato dopo la finitura murale."@it ;
-  skos:scopeNote "Steps: 1. Drain rough-in; 2. Leak test; 3. Fit WC pan; 4. Flush test."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation Abwasser; 2. Dichtheitsprüfung; 3. WC-Schale montieren; 4. Spülprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation évacuation; 2. Essai d'étanchéité; 3. Monter la cuvette WC; 4. Essai de chasse."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione scarichi; 2. Prova di tenuta; 3. Montare il vaso WC; 4. Prova di scarico."@it ;
   dcterms:identifier "mep-wc-outlet" .
 
 :METHOD-MEP-WIFI-ACCESS-POINT a skos:Concept ;
@@ -2322,10 +1858,6 @@
   skos:definition "Deckenmontierter Access Point, über das Datenkabel gespeist und für die geplante Abdeckung konfiguriert."@de ;
   skos:definition "Point d'accès monté au plafond, alimenté par le câble de données et configuré pour la couverture prévue."@fr ;
   skos:definition "Access point montato a soffitto, alimentato tramite cavo dati e configurato per la copertura prevista."@it ;
-  skos:scopeNote "Steps: 1. Rough-in; 2. Mount access point; 3. Configure and measure coverage."@en ;
-  skos:scopeNote "Schritte: 1. Rohinstallation; 2. Access Point montieren; 3. Konfigurieren und Abdeckung messen."@de ;
-  skos:scopeNote "Étapes: 1. Préinstallation; 2. Monter le point d'accès; 3. Configurer et mesurer la couverture."@fr ;
-  skos:scopeNote "Fasi: 1. Preinstallazione; 2. Montare l'access point; 3. Configurare e misurare la copertura."@it ;
   dcterms:identifier "mep-wifi-access-point" .
 
 :METHOD-METAL-COMPOSITE-VENTILATED-FACADE a skos:Concept ;
@@ -2340,10 +1872,6 @@
   skos:definition "Aluminium-Verbundkassetten an hinterlüfteter Unterkonstruktion über Dämmung."@de ;
   skos:definition "Cassettes en composite aluminium accrochées sur sous-construction ventilée sur isolation."@fr ;
   skos:definition "Cassette in composito di alluminio montate su sottostruttura ventilata sopra isolamento."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Insulation; 3. Wind barrier and rails; 4. Cladding; 5. Closures and flashings."@en ;
-  skos:scopeNote "Schritte: 1. Wandhalter; 2. Dämmung; 3. Winddichtung und Tragprofile; 4. Bekleidung; 5. Abschlüsse und Bleche."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Isolation; 3. Pare-vent et profilés porteurs; 4. Bardage; 5. Habillages et tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a parete; 2. Isolamento; 3. Barriera al vento e profili portanti; 4. Rivestimento; 5. Chiusure e lamierini."@it ;
   dcterms:identifier "metal-composite-ventilated-facade" .
 
 :METHOD-METAL-DOOR a skos:Concept ;
@@ -2358,10 +1886,6 @@
   skos:definition "Stahl- oder Aluminiumtür mit Metallzarge, für innen oder aussen."@de ;
   skos:definition "Bloc-porte acier ou aluminium avec huisserie métallique, pour intérieur ou extérieur."@fr ;
   skos:definition "Blocco porta in acciaio o alluminio con telaio metallico, per interno o esterno."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Set frame; 3. Seal connection; 4. Hang leaf and fit hardware; 5. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Zarge setzen; 3. Anschluss abdichten; 4. Türblatt einhängen und beschlagen; 5. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Pose de l'huisserie; 3. Étanchéité du raccordement; 4. Pose du vantail et de la quincaillerie; 5. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Posa del telaio; 3. Sigillatura del collegamento; 4. Montaggio dell'anta e della ferramenta; 5. Prova di funzionamento."@it ;
   dcterms:identifier "metal-door" .
 
 :METHOD-METAL-GRID-CEILING a skos:Concept ;
@@ -2376,10 +1900,6 @@
   skos:definition "Offene Metallraster- oder Zellendecke an abgehängtem Tragsystem."@de ;
   skos:definition "Plafond ouvert à grille ou cellules métalliques suspendu à un système porteur."@fr ;
   skos:definition "Controsoffitto aperto a griglia o celle metalliche sospeso a un sistema portante."@it ;
-  skos:scopeNote "Steps: 1. Hangers and grid; 2. Release of void; 3. Hang grid modules."@en ;
-  skos:scopeNote "Schritte: 1. Abhänger und Unterkonstruktion; 2. Freigabe Hohlraum; 3. Rastermodule einhängen."@de ;
-  skos:scopeNote "Étapes: 1. Suspentes et ossature; 2. Libération du plénum; 3. Accrochage des modules de grille."@fr ;
-  skos:scopeNote "Fasi: 1. Pendini e sottostruttura; 2. Liberazione del vano; 3. Montaggio dei moduli a griglia."@it ;
   dcterms:identifier "metal-grid-ceiling" .
 
 :METHOD-METAL-PANEL-CEILING a skos:Concept ;
@@ -2394,10 +1914,6 @@
   skos:definition "Metallkassetten oder -paneele in abgehängtes Tragsystem geklemmt oder eingelegt."@de ;
   skos:definition "Cassettes ou lames métalliques clipsées ou posées dans un système porteur suspendu."@fr ;
   skos:definition "Cassette o doghe metalliche agganciate o inserite in un sistema portante sospeso."@it ;
-  skos:scopeNote "Steps: 1. Hangers and grid; 2. Release of void; 3. Lay in panels."@en ;
-  skos:scopeNote "Schritte: 1. Abhänger und Unterkonstruktion; 2. Freigabe Hohlraum; 3. Platten einlegen."@de ;
-  skos:scopeNote "Étapes: 1. Suspentes et ossature; 2. Libération du plénum; 3. Pose des panneaux."@fr ;
-  skos:scopeNote "Fasi: 1. Pendini e sottostruttura; 2. Liberazione del vano; 3. Inserimento dei pannelli."@it ;
   dcterms:identifier "metal-panel-ceiling" .
 
 :METHOD-METAL-SHEET-CEILING a skos:Concept ;
@@ -2412,10 +1928,6 @@
   skos:definition "Grossformatige gelochte oder glatte Metallbleche auf abgehängtem Tragsystem befestigt."@de ;
   skos:definition "Grandes tôles métalliques perforées ou lisses fixées sur système porteur suspendu."@fr ;
   skos:definition "Lamiere metalliche di grande formato forate o lisce fissate su sistema portante sospeso."@it ;
-  skos:scopeNote "Steps: 1. Hangers and grid; 2. Release of void; 3. Fix sheets."@en ;
-  skos:scopeNote "Schritte: 1. Abhänger und Unterkonstruktion; 2. Freigabe Hohlraum; 3. Bleche montieren."@de ;
-  skos:scopeNote "Étapes: 1. Suspentes et ossature; 2. Libération du plénum; 3. Montage des tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Pendini e sottostruttura; 2. Liberazione del vano; 3. Montaggio delle lamiere."@it ;
   dcterms:identifier "metal-sheet-ceiling" .
 
 :METHOD-METAL-SHEET-ROOF a skos:Concept ;
@@ -2430,10 +1942,6 @@
   skos:definition "Stehfalz- oder Profilblechdach auf Schalung mit Trennlage."@de ;
   skos:definition "Toiture en tôle à joints debout ou profilée sur voligeage avec couche de séparation."@fr ;
   skos:definition "Tetto in lamiera a aggraffatura o profilata su tavolato con strato di separazione."@it ;
-  skos:scopeNote "Steps: 1. Underlay and counter-battens; 2. Boarding and separation layer; 3. Lay sheets; 4. Flashings and gutters."@en ;
-  skos:scopeNote "Schritte: 1. Unterdach und Konterlattung; 2. Schalung und Trennlage; 3. Bleche verlegen; 4. Anschlussbleche und Rinnen."@de ;
-  skos:scopeNote "Étapes: 1. Sous-toiture et contre-lattage; 2. Voligeage et couche de séparation; 3. Pose des tôles; 4. Solins et gouttières."@fr ;
-  skos:scopeNote "Fasi: 1. Sottotetto e controlistellatura; 2. Tavolato e strato di separazione; 3. Posa delle lamiere; 4. Lamierini di raccordo e grondaie."@it ;
   dcterms:identifier "metal-sheet-roof" .
 
 :METHOD-MICROPILE a skos:Concept ;
@@ -2448,10 +1956,6 @@
   skos:definition "Gebohrter Pfahl kleinen Durchmessers mit Stahlstab oder -rohr, unter Druck verpresst."@de ;
   skos:definition "Pieu foré de petit diamètre avec barre ou tube d'acier, injecté sous pression."@fr ;
   skos:definition "Palo trivellato di piccolo diametro con barra o tubo d'acciaio, iniettato sotto pressione."@it ;
-  skos:scopeNote "Steps: 1. Piling platform and setting out; 2. Drill and grout; 3. Testing and cut-off."@en ;
-  skos:scopeNote "Schritte: 1. Arbeitsebene und Absteckung; 2. Bohren und Verpressen; 3. Prüfung und Pfahlkopf."@de ;
-  skos:scopeNote "Étapes: 1. Plateforme de travail et implantation; 2. Forage et injection; 3. Essais et tête de pieu."@fr ;
-  skos:scopeNote "Fasi: 1. Piano di lavoro e tracciamento; 2. Trivellazione e iniezione; 3. Prove e testa del palo."@it ;
   dcterms:identifier "micropile" .
 
 :METHOD-MINERAL-FIBRE-CEILING a skos:Concept ;
@@ -2466,10 +1970,6 @@
   skos:definition "Mineralfaserplatten in sichtbare oder verdeckte abgehängte Metallunterkonstruktion eingelegt."@de ;
   skos:definition "Dalles en fibres minérales posées dans une ossature métallique suspendue apparente ou cachée."@fr ;
   skos:definition "Pannelli in fibre minerali inseriti in sottostruttura metallica sospesa a vista o nascosta."@it ;
-  skos:scopeNote "Steps: 1. Hangers and grid; 2. Release of void; 3. Lay in panels."@en ;
-  skos:scopeNote "Schritte: 1. Abhänger und Unterkonstruktion; 2. Freigabe Hohlraum; 3. Platten einlegen."@de ;
-  skos:scopeNote "Étapes: 1. Suspentes et ossature; 2. Libération du plénum; 3. Pose des panneaux."@fr ;
-  skos:scopeNote "Fasi: 1. Pendini e sottostruttura; 2. Liberazione del vano; 3. Inserimento dei pannelli."@it ;
   dcterms:identifier "mineral-fibre-ceiling" .
 
 :METHOD-NATURAL-STONE-FLOOR a skos:Concept ;
@@ -2484,10 +1984,6 @@
   skos:definition "Natursteinplatten im Kleber- oder Mörtelbett verlegt, verfugt und imprägniert."@de ;
   skos:definition "Dalles en pierre naturelle posées au mortier-colle ou au mortier, jointoyées et imprégnées."@fr ;
   skos:definition "Lastre in pietra naturale posate in colla o malta, stuccate e impregnate."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Prime and level; 3. Lay in adhesive; 4. Grout and seal; 5. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Grundieren und Spachteln; 3. Im Kleber verlegen; 4. Verfugen und Versiegeln; 5. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Primaire et ragréage; 3. Pose au mortier-colle; 4. Jointoiement et étanchéité; 5. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Primer e livellamento; 3. Posa in colla; 4. Stuccatura e sigillatura; 5. Zoccolini e raccordi."@it ;
   dcterms:identifier "natural-stone-floor" .
 
 :METHOD-NATURAL-STONE-VENTILATED-FACADE a skos:Concept ;
@@ -2502,10 +1998,6 @@
   skos:definition "Natursteinplatten an Ankern oder Schienen vor Dämmung mit Hinterlüftung."@de ;
   skos:definition "Dalles en pierre naturelle accrochées sur ancrages ou rails devant l'isolation avec lame d'air."@fr ;
   skos:definition "Lastre in pietra naturale montate su ancoraggi o guide davanti all'isolamento con intercapedine ventilata."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Insulation; 3. Wind barrier and rails; 4. Cladding; 5. Closures and flashings."@en ;
-  skos:scopeNote "Schritte: 1. Wandhalter; 2. Dämmung; 3. Winddichtung und Tragprofile; 4. Bekleidung; 5. Abschlüsse und Bleche."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Isolation; 3. Pare-vent et profilés porteurs; 4. Bardage; 5. Habillages et tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a parete; 2. Isolamento; 3. Barriera al vento e profili portanti; 4. Rivestimento; 5. Chiusure e lamierini."@it ;
   dcterms:identifier "natural-stone-ventilated-facade" .
 
 :METHOD-NATURAL-STONE-WALL-ANCHORED a skos:Concept ;
@@ -2520,10 +2012,6 @@
   skos:definition "Natursteinplatten an nichtrostenden Ankern vor der Wand versetzt."@de ;
   skos:definition "Dalles en pierre naturelle posées sur ancrages inoxydables devant le mur."@fr ;
   skos:definition "Lastre in pietra naturale montate su ancoraggi inossidabili davanti alla parete."@it ;
-  skos:scopeNote "Steps: 1. Anchors; 2. Hang panels."@en ;
-  skos:scopeNote "Schritte: 1. Anker; 2. Platten versetzen."@de ;
-  skos:scopeNote "Étapes: 1. Ancrages; 2. Pose des panneaux."@fr ;
-  skos:scopeNote "Fasi: 1. Ancoraggi; 2. Montaggio dei pannelli."@it ;
   dcterms:identifier "natural-stone-wall-anchored" .
 
 :METHOD-NATURAL-STONE-WALL-BONDED a skos:Concept ;
@@ -2538,10 +2026,6 @@
   skos:definition "Dünne Natursteinplatten im Kleber auf die Wand verlegt."@de ;
   skos:definition "Dalles minces en pierre naturelle collées sur le mur."@fr ;
   skos:definition "Lastre sottili in pietra naturale incollate sulla parete."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Fill and prime; 3. Lay in adhesive; 4. Grout and seal."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Spachteln und Grundieren; 3. Im Kleber verlegen; 4. Verfugen und Versiegeln."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Enduit et primaire; 3. Pose au mortier-colle; 4. Jointoiement et étanchéité."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Stuccatura e primer; 3. Posa in colla; 4. Stuccatura e sigillatura."@it ;
   dcterms:identifier "natural-stone-wall-bonded" .
 
 :METHOD-PAD-FOOTING a skos:Concept ;
@@ -2556,10 +2040,6 @@
   skos:definition "Bewehrtes Einzelfundament unter einer Stütze, in einer Fundamentgrube betoniert."@de ;
   skos:definition "Semelle isolée en béton armé sous un poteau, coulée dans une fouille."@fr ;
   skos:definition "Plinto isolato in calcestruzzo armato sotto un pilastro, gettato in una fossa."@it ;
-  skos:scopeNote "Steps: 1. Blinding; 2. Reinforcement; 3. Pour and cure."@en ;
-  skos:scopeNote "Schritte: 1. Magerbeton; 2. Bewehrung; 3. Betonieren und Nachbehandeln."@de ;
-  skos:scopeNote "Étapes: 1. Béton de propreté; 2. Armature; 3. Bétonnage et cure."@fr ;
-  skos:scopeNote "Fasi: 1. Magrone; 2. Armatura; 3. Getto e maturazione."@it ;
   dcterms:identifier "pad-footing" .
 
 :METHOD-PARQUET-FLOOR a skos:Concept ;
@@ -2574,10 +2054,6 @@
   skos:definition "Massiv- oder Mehrschichtparkett auf Unterlagsboden geklebt, geschliffen und behandelt."@de ;
   skos:definition "Parquet massif ou multicouche collé sur chape, poncé et traité."@fr ;
   skos:definition "Parquet massiccio o multistrato incollato sul massetto, levigato e trattato."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Prime and level; 3. Lay and bond; 4. Sand and finish; 5. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Grundieren und Spachteln; 3. Verlegen und Kleben; 4. Schleifen und Behandeln; 5. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Primaire et ragréage; 3. Pose et collage; 4. Ponçage et finition; 5. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Primer e livellamento; 3. Posa e incollaggio; 4. Levigatura e trattamento; 5. Zoccolini e raccordi."@it ;
   dcterms:identifier "parquet-floor" .
 
 :METHOD-PERFORATED-METAL-RAILING a skos:Concept ;
@@ -2592,10 +2068,6 @@
   skos:definition "Geländer mit Füllungen aus Loch- oder Streckmetall zwischen Pfosten."@de ;
   skos:definition "Garde-corps avec remplissages en tôle perforée ou déployée entre montants."@fr ;
   skos:definition "Parapetto con riempimenti in lamiera forata o stirata tra montanti."@it ;
-  skos:scopeNote "Steps: 1. Posts and fixings; 2. Infill panels and handrail; 3. Height and opening check."@en ;
-  skos:scopeNote "Schritte: 1. Pfosten und Befestigung; 2. Füllungen und Handlauf; 3. Höhen- und Öffnungskontrolle."@de ;
-  skos:scopeNote "Étapes: 1. Montants et fixations; 2. Remplissages et main courante; 3. Contrôle de hauteur et d'ouverture."@fr ;
-  skos:scopeNote "Fasi: 1. Montanti e fissaggi; 2. Riempimenti e corrimano; 3. Controllo di altezza e aperture."@it ;
   dcterms:identifier "perforated-metal-railing" .
 
 :METHOD-PERMANENT-SHORING-WALL a skos:Concept ;
@@ -2610,10 +2082,6 @@
   skos:definition "Bohrpfahl-, Spund- oder verankerte Wand, die die Baugrube sichert und Teil des Bauwerks bleibt."@de ;
   skos:definition "Paroi en pieux forés, palplanches ou ancrée qui soutient la fouille et reste partie de l'ouvrage."@fr ;
   skos:definition "Parete a pali trivellati, palancole o ancorata che sostiene lo scavo e resta parte dell'edificio."@it ;
-  skos:scopeNote "Steps: 1. Guide wall and setting out; 2. Install wall elements; 3. Excavate and anchor."@en ;
-  skos:scopeNote "Schritte: 1. Leitwand und Absteckung; 2. Wandelemente herstellen; 3. Aushub und Verankerung."@de ;
-  skos:scopeNote "Étapes: 1. Murets-guides et implantation; 2. Exécution des éléments de paroi; 3. Fouille et ancrage."@fr ;
-  skos:scopeNote "Fasi: 1. Muri guida e tracciamento; 2. Realizzazione degli elementi di parete; 3. Scavo e ancoraggio."@it ;
   dcterms:identifier "permanent-shoring-wall" .
 
 :METHOD-PITCHED-ROOF-WINDOW a skos:Concept ;
@@ -2628,10 +2096,6 @@
   skos:definition "Dachfenster zwischen den Sparren mit Eindeckrahmen zur Dacheindeckung."@de ;
   skos:definition "Fenêtre de toit posée entre chevrons avec kit d'habillage vers la couverture."@fr ;
   skos:definition "Finestra da tetto posata tra i travetti con kit di scossalina verso la copertura."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Fix frame; 3. Seal connection; 4. Glazing and sashes."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Rahmen befestigen; 3. Anschluss abdichten; 4. Verglasung und Flügel."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Fixation du cadre; 3. Étanchéité du raccordement; 4. Vitrage et vantaux."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Fissaggio del telaio; 3. Sigillatura del collegamento; 4. Vetrazione e ante."@it ;
   dcterms:identifier "pitched-roof-window" .
 
 :METHOD-PRECAST-BASEMENT-WALL a skos:Concept ;
@@ -2646,10 +2110,6 @@
   skos:definition "Untergeschosswand aus Fertig- oder Doppelwandelementen, auf der Bodenplatte versetzt und vor Ort verfüllt bzw. verbunden."@de ;
   skos:definition "Mur de sous-sol en éléments préfabriqués ou double paroi, posés sur la dalle de base et remplis ou assemblés sur site."@fr ;
   skos:definition "Parete di cantina in elementi prefabbricati o a doppia parete, posati sulla soletta di base e riempiti o collegati in cantiere."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Set elements; 3. Core fill and joints."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Elemente versetzen; 3. Kernbeton und Fugen."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Pose des éléments; 3. Béton de noyau et joints."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Posa degli elementi; 3. Calcestruzzo del nucleo e giunti."@it ;
   dcterms:identifier "precast-basement-wall" .
 
 :METHOD-PRECAST-CONCRETE-BEAM a skos:Concept ;
@@ -2664,10 +2124,6 @@
   skos:definition "Im Werk gefertigter Betonträger, per Kran auf Lager versetzt und vor Ort verbunden."@de ;
   skos:definition "Poutre en béton fabriquée en usine, posée à la grue sur appuis et assemblée sur place."@fr ;
   skos:definition "Trave in calcestruzzo prodotta in fabbrica, posata a gru sugli appoggi e collegata in opera."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Set element; 3. Grout connections."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Element versetzen; 3. Anschlüsse vergiessen."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Pose de l'élément; 3. Scellement des assemblages."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Posa dell'elemento; 3. Sigillatura dei collegamenti."@it ;
   dcterms:identifier "precast-concrete-beam" .
 
 :METHOD-PRECAST-CONCRETE-COLUMN a skos:Concept ;
@@ -2682,10 +2138,6 @@
   skos:definition "Im Werk gefertigte Betonstütze, per Kran versetzt und in Köcher oder Hülsen vergossen."@de ;
   skos:definition "Poteau en béton fabriqué en usine, posé à la grue et injecté dans réservation ou manchons."@fr ;
   skos:definition "Pilastro in calcestruzzo prodotto in fabbrica, posato a gru e iniettato in pozzetto o manicotti."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Set element; 3. Grout connections."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Element versetzen; 3. Anschlüsse vergiessen."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Pose de l'élément; 3. Scellement des assemblages."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Posa dell'elemento; 3. Sigillatura dei collegamenti."@it ;
   dcterms:identifier "precast-concrete-column" .
 
 :METHOD-PRECAST-CONCRETE-STAIR a skos:Concept ;
@@ -2700,10 +2152,6 @@
   skos:definition "Im Werk gefertigter Betontreppenlauf, per Kran auf Trittschalllager an den Podesten versetzt."@de ;
   skos:definition "Volée en béton fabriquée en usine, posée à la grue sur appuis antivibratoires aux paliers."@fr ;
   skos:definition "Rampa in calcestruzzo prodotta in fabbrica, posata a gru su appoggi anticalpestio ai pianerottoli."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Set element; 3. Grout connections."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Element versetzen; 3. Anschlüsse vergiessen."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Pose de l'élément; 3. Scellement des assemblages."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Posa dell'elemento; 3. Sigillatura dei collegamenti."@it ;
   dcterms:identifier "precast-concrete-stair" .
 
 :METHOD-PRECAST-PARAPET a skos:Concept ;
@@ -2718,10 +2166,6 @@
   skos:definition "Im Werk gefertigte Brüstungselemente aus Beton, am Deckenrand versetzt und verbunden."@de ;
   skos:definition "Éléments de garde-corps en béton fabriqués en usine, posés au bord de dalle et assemblés."@fr ;
   skos:definition "Elementi di parapetto in calcestruzzo prodotti in fabbrica, posati sul bordo di soletta e collegati."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Set element; 3. Grout connections; 4. Height and opening check."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Element versetzen; 3. Anschlüsse vergiessen; 4. Höhen- und Öffnungskontrolle."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Pose de l'élément; 3. Scellement des assemblages; 4. Contrôle de hauteur et d'ouverture."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Posa dell'elemento; 3. Sigillatura dei collegamenti; 4. Controllo di altezza e aperture."@it ;
   dcterms:identifier "precast-parapet" .
 
 :METHOD-PREFAB-CONCRETE-SLAB a skos:Concept ;
@@ -2736,10 +2180,6 @@
   skos:definition "Decke aus vorgefertigten Betonelementen oder Hohldielen, per Kran verlegt, mit Ortbetonergänzung und Fugenverguss."@de ;
   skos:definition "Dalle en prédalles ou hourdis préfabriqués posés à la grue, avec chape rapportée et scellement des joints."@fr ;
   skos:definition "Soletta in predalles o lastre alveolari prefabbricate posate a gru, con soletta collaborante e stilatura dei giunti."@it ;
-  skos:scopeNote "Steps: 1. Shoring; 2. Set elements; 3. Joint and topping reinforcement; 4. Embeds and openings; 5. Topping and joint grout; 6. Remove shoring; 7. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Spriessung; 2. Elemente verlegen; 3. Fugen- und Aufbetonbewehrung; 4. Einlagen und Aussparungen; 5. Aufbeton und Fugenverguss; 6. Spriessung entfernen; 7. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Étaiement; 2. Pose des éléments; 3. Armature des joints et de la chape rapportée; 4. Inserts et réservations; 5. Chape rapportée et scellement des joints; 6. Retrait de l'étaiement; 7. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Puntellatura; 2. Posa degli elementi; 3. Armatura dei giunti e della soletta collaborante; 4. Inserti e vani; 5. Soletta collaborante e stilatura dei giunti; 6. Rimozione della puntellatura; 7. Sigillatura antincendio."@it ;
   dcterms:identifier "prefab-concrete-slab" .
 
 :METHOD-PREFAB-CONCRETE-WALL a skos:Concept ;
@@ -2754,10 +2194,6 @@
   skos:definition "Wand aus vorgefertigten Normalbetonelementen mit werkseitigen Einlagen, per Kran auf Futterplatten versetzt und durch Vergiessen verbunden."@de ;
   skos:definition "Mur en éléments préfabriqués de béton normal avec inserts d'usine, posés à la grue sur cales et reliés par injection."@fr ;
   skos:definition "Parete in elementi prefabbricati di calcestruzzo normale con inserti di fabbrica, posati a gru su piastre di regolazione e collegati per iniezione."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Delivery check; 3. Erect elements; 4. Connect; 5. Joints; 6. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Eingangskontrolle; 3. Elemente versetzen; 4. Verbinden; 5. Fugen; 6. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Contrôle à réception; 3. Pose des éléments; 4. Raccordement; 5. Joints; 6. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Controllo in ingresso; 3. Posizionamento elementi; 4. Collegamento; 5. Giunti; 6. Sigillatura antincendio."@it ;
   dcterms:identifier "prefab-concrete-wall" .
 
 :METHOD-PREFAB-MODULAR-METAL-FACADE a skos:Concept ;
@@ -2772,10 +2208,6 @@
   skos:definition "Geschosshohe Metall-Fassadenmodule mit integrierter Dämmung und Bekleidung, an Ankern eingehängt."@de ;
   skos:definition "Modules de façade métalliques de hauteur d'étage avec isolation et bardage intégrés, accrochés sur ancrages."@fr ;
   skos:definition "Moduli di facciata metallici a tutta altezza con isolamento e rivestimento integrati, montati su ancoraggi."@it ;
-  skos:scopeNote "Steps: 1. Anchors; 2. Delivery check; 3. Hang modules; 4. Joints and closures."@en ;
-  skos:scopeNote "Schritte: 1. Anker; 2. Eingangskontrolle; 3. Module einhängen; 4. Fugen und Abschlüsse."@de ;
-  skos:scopeNote "Étapes: 1. Ancrages; 2. Contrôle à la livraison; 3. Accrochage des modules; 4. Joints et habillages."@fr ;
-  skos:scopeNote "Fasi: 1. Ancoraggi; 2. Controllo in ingresso; 3. Montaggio dei moduli; 4. Giunti e chiusure."@it ;
   dcterms:identifier "prefab-modular-metal-facade" .
 
 :METHOD-PREFAB-MODULAR-TIMBER-FACADE a skos:Concept ;
@@ -2790,10 +2222,6 @@
   skos:definition "Geschosshohe Holzrahmen-Fassadenmodule mit Dämmung und Bekleidung, an Ankern eingehängt."@de ;
   skos:definition "Modules de façade à ossature bois de hauteur d'étage avec isolation et bardage, accrochés sur ancrages."@fr ;
   skos:definition "Moduli di facciata a telaio ligneo a tutta altezza con isolamento e rivestimento, montati su ancoraggi."@it ;
-  skos:scopeNote "Steps: 1. Anchors; 2. Delivery check; 3. Hang modules; 4. Joints and closures."@en ;
-  skos:scopeNote "Schritte: 1. Anker; 2. Eingangskontrolle; 3. Module einhängen; 4. Fugen und Abschlüsse."@de ;
-  skos:scopeNote "Étapes: 1. Ancrages; 2. Contrôle à la livraison; 3. Accrochage des modules; 4. Joints et habillages."@fr ;
-  skos:scopeNote "Fasi: 1. Ancoraggi; 2. Controllo in ingresso; 3. Montaggio dei moduli; 4. Giunti e chiusure."@it ;
   dcterms:identifier "prefab-modular-timber-facade" .
 
 :METHOD-PV-ROOF-INTEGRATED a skos:Concept ;
@@ -2808,10 +2236,6 @@
   skos:definition "Photovoltaikmodule anstelle der Dacheindeckung, in wasserführendem Montagesystem auf Lattung verlegt."@de ;
   skos:definition "Modules photovoltaïques remplaçant la couverture, posés dans un système de montage étanche sur lattage."@fr ;
   skos:definition "Moduli fotovoltaici in sostituzione della copertura, posati in un sistema di montaggio impermeabile su listellatura."@it ;
-  skos:scopeNote "Steps: 1. Underlay and counter-battens; 2. Battens; 3. Mounting system and modules; 4. Electrical connection; 5. Flashings and gutters."@en ;
-  skos:scopeNote "Schritte: 1. Unterdach und Konterlattung; 2. Lattung; 3. Montagesystem und Module; 4. Elektrischer Anschluss; 5. Anschlussbleche und Rinnen."@de ;
-  skos:scopeNote "Étapes: 1. Sous-toiture et contre-lattage; 2. Lattage; 3. Système de montage et modules; 4. Raccordement électrique; 5. Solins et gouttières."@fr ;
-  skos:scopeNote "Fasi: 1. Sottotetto e controlistellatura; 2. Listellatura; 3. Sistema di montaggio e moduli; 4. Collegamento elettrico; 5. Lamierini di raccordo e grondaie."@it ;
   dcterms:identifier "pv-roof-integrated" .
 
 :METHOD-PV-ROOF-MOUNTED a skos:Concept ;
@@ -2826,10 +2250,6 @@
   skos:definition "Photovoltaikmodule auf Montagegestell über der fertigen Dacheindeckung, ballastiert oder durch sie befestigt."@de ;
   skos:definition "Modules photovoltaïques sur châssis au-dessus de la couverture finie, lestés ou fixés à travers celle-ci."@fr ;
   skos:definition "Moduli fotovoltaici su telaio sopra la copertura finita, zavorrati o fissati attraverso di essa."@it ;
-  skos:scopeNote "Steps: 1. Mounting rack; 2. Modules; 3. Electrical connection."@en ;
-  skos:scopeNote "Schritte: 1. Montagegestell; 2. Module; 3. Elektrischer Anschluss."@de ;
-  skos:scopeNote "Étapes: 1. Châssis de montage; 2. Modules; 3. Raccordement électrique."@fr ;
-  skos:scopeNote "Fasi: 1. Telaio di montaggio; 2. Moduli; 3. Collegamento elettrico."@it ;
   dcterms:identifier "pv-roof-mounted" .
 
 :METHOD-PVC-DOOR a skos:Concept ;
@@ -2844,10 +2264,6 @@
   skos:definition "Kunststofftür mit verstärkten Profilen, in der Wand eingebaut."@de ;
   skos:definition "Porte PVC à profilés renforcés, posée dans le mur."@fr ;
   skos:definition "Porta in PVC con profili rinforzati, posata nella parete."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Set frame; 3. Seal connection; 4. Hang leaf and fit hardware; 5. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Zarge setzen; 3. Anschluss abdichten; 4. Türblatt einhängen und beschlagen; 5. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Pose de l'huisserie; 3. Étanchéité du raccordement; 4. Pose du vantail et de la quincaillerie; 5. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Posa del telaio; 3. Sigillatura del collegamento; 4. Montaggio dell'anta e della ferramenta; 5. Prova di funzionamento."@it ;
   dcterms:identifier "pvc-door" .
 
 :METHOD-PVC-WINDOW a skos:Concept ;
@@ -2862,10 +2278,6 @@
   skos:definition "Kunststofffenster mit verstärkten Profilen und Isolierverglasung, in der Wandöffnung befestigt."@de ;
   skos:definition "Fenêtre PVC à profilés renforcés et vitrage isolant, fixée dans l'ouverture murale."@fr ;
   skos:definition "Finestra in PVC con profili rinforzati e vetrocamera, fissata nell'apertura muraria."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Fix frame; 3. Seal connection; 4. Glazing and sashes; 5. Sill and finishing."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Rahmen befestigen; 3. Anschluss abdichten; 4. Verglasung und Flügel; 5. Fensterbank und Abschluss."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Fixation du cadre; 3. Étanchéité du raccordement; 4. Vitrage et vantaux; 5. Appui et finition."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Fissaggio del telaio; 3. Sigillatura del collegamento; 4. Vetrazione e ante; 5. Davanzale e finitura."@it ;
   dcterms:identifier "pvc-window" .
 
 :METHOD-RAFT-FOUNDATION a skos:Concept ;
@@ -2880,10 +2292,6 @@
   skos:definition "Bewehrte Bodenplatte, die die Gebäudelast über die ganze Grundfläche verteilt, auf Magerbeton und Dämmung wo vorgegeben."@de ;
   skos:definition "Dalle de fondation en béton armé répartissant la charge sur toute l'emprise, sur béton de propreté et isolation selon prescription."@fr ;
   skos:definition "Platea in calcestruzzo armato che ripartisce il carico su tutta l'impronta, su magrone e isolamento dove prescritto."@it ;
-  skos:scopeNote "Steps: 1. Blinding; 2. Under-slab insulation; 3. Edge formwork and embeds; 4. Reinforcement; 5. Pour and cure."@en ;
-  skos:scopeNote "Schritte: 1. Magerbeton; 2. Dämmung unter Platte; 3. Randschalung und Einlagen; 4. Bewehrung; 5. Betonieren und Nachbehandeln."@de ;
-  skos:scopeNote "Étapes: 1. Béton de propreté; 2. Isolation sous dalle; 3. Coffrage de rive et inserts; 4. Armature; 5. Bétonnage et cure."@fr ;
-  skos:scopeNote "Fasi: 1. Magrone; 2. Isolamento sotto la platea; 3. Cassero di bordo e inserti; 4. Armatura; 5. Getto e maturazione."@it ;
   dcterms:identifier "raft-foundation" .
 
 :METHOD-RAMMED-EARTH-WALL a skos:Concept ;
@@ -2898,10 +2306,6 @@
   skos:definition "Wand aus vor Ort lagenweise in Schalung verdichtetem Lehm, auf erhöhtem Sockel erstellt und bis zur Austrocknung vor Regen geschützt."@de ;
   skos:definition "Mur en terre compactée par couches en coffrage sur chantier, construit sur socle surélevé et protégé de la pluie jusqu'au séchage."@fr ;
   skos:definition "Parete in terra compressa a strati in cassero in cantiere, costruita su zoccolo rialzato e protetta dalla pioggia fino all'asciugatura."@it ;
-  skos:scopeNote "Steps: 1. Base; 2. Mix approval; 3. Formwork; 4. Ramming; 5. Strike and protect."@en ;
-  skos:scopeNote "Schritte: 1. Sockel; 2. Mischungsfreigabe; 3. Schalung; 4. Stampfen; 5. Ausschalen und Schützen."@de ;
-  skos:scopeNote "Étapes: 1. Socle; 2. Approbation du mélange; 3. Coffrage; 4. Pilonnage; 5. Décoffrage et protection."@fr ;
-  skos:scopeNote "Fasi: 1. Zoccolo; 2. Approvazione della miscela; 3. Cassero; 4. Battitura; 5. Scasseratura e protezione."@it ;
   dcterms:identifier "rammed-earth-wall" .
 
 :METHOD-RENDER-ETICS a skos:Concept ;
@@ -2916,10 +2320,6 @@
   skos:definition "Dämmplatten auf die Wand geklebt und gedübelt, armierter Grundputz und Deckputz."@de ;
   skos:definition "Panneaux d'isolation collés et chevillés au mur, sous-enduit armé et enduit de finition."@fr ;
   skos:definition "Pannelli isolanti incollati e tassellati alla parete, rasatura armata e intonaco di finitura."@it ;
-  skos:scopeNote "Steps: 1. Base profile; 2. Bond and anchor insulation; 3. Reinforced base coat; 4. Finishing render."@en ;
-  skos:scopeNote "Schritte: 1. Sockelprofil; 2. Dämmung kleben und dübeln; 3. Armierungsschicht; 4. Deckputz."@de ;
-  skos:scopeNote "Étapes: 1. Profilé de socle; 2. Coller et cheviller l'isolation; 3. Sous-enduit armé; 4. Enduit de finition."@fr ;
-  skos:scopeNote "Fasi: 1. Profilo di zoccolo; 2. Incollare e tassellare l'isolamento; 3. Rasatura armata; 4. Intonaco di finitura."@it ;
   dcterms:identifier "render-etics" .
 
 :METHOD-ROLLING-GATE a skos:Concept ;
@@ -2934,10 +2334,6 @@
   skos:definition "Tor aus Lamellen, die sich auf einer Welle über der Öffnung aufwickeln, mit Antrieb."@de ;
   skos:definition "Porte à lames s'enroulant sur un axe au-dessus de l'ouverture, avec motorisation."@fr ;
   skos:definition "Portone a stecche che si avvolgono su un rullo sopra l'apertura, con motore."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Guides and drive; 3. Barrel and curtain; 4. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Führungen und Antrieb; 3. Welle und Behang; 4. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Guidages et motorisation; 3. Axe et tablier; 4. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Guide e motore; 3. Rullo e manto; 4. Messa in servizio."@it ;
   dcterms:identifier "rolling-gate" .
 
 :METHOD-SEAMLESS-RESIN-FLOOR a skos:Concept ;
@@ -2952,10 +2348,6 @@
   skos:definition "Epoxid-, Polyurethan- oder Methacrylatbeschichtung, fugenlos in Schichten auf vorbereiteten Unterlagsboden oder Beton aufgetragen."@de ;
   skos:definition "Revêtement époxy, polyuréthane ou méthacrylate appliqué sans joints en couches sur chape ou béton préparé."@fr ;
   skos:definition "Rivestimento epoxy, poliuretanico o metacrilato applicato senza giunti a strati su massetto o calcestruzzo preparato."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Shot-blast and prime; 3. Apply coating; 4. Skirting and transitions."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Kugelstrahlen und Grundieren; 3. Beschichten; 4. Sockelleisten und Übergänge."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Grenaillage et primaire; 3. Application du revêtement; 4. Plinthes et transitions."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Pallinatura e primer; 3. Applicazione del rivestimento; 4. Zoccolini e raccordi."@it ;
   dcterms:identifier "seamless-resin-floor" .
 
 :METHOD-SEAMLESS-WALL-COATING a skos:Concept ;
@@ -2970,10 +2362,6 @@
   skos:definition "Fugenlose mineralische oder Kunstharzbeschichtung, in Schichten auf vorbereitete Wand gespachtelt."@de ;
   skos:definition "Revêtement minéral ou résine sans joints, appliqué à la taloche en couches sur mur préparé."@fr ;
   skos:definition "Rivestimento minerale o resinoso continuo, spatolato a strati su parete preparata."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Fill and prime; 3. Apply coating."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Spachteln und Grundieren; 3. Beschichten."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Enduit et primaire; 3. Application du revêtement."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Stuccatura e primer; 3. Applicazione del rivestimento."@it ;
   dcterms:identifier "seamless-wall-coating" .
 
 :METHOD-SECTIONAL-GATE a skos:Concept ;
@@ -2988,10 +2376,6 @@
   skos:definition "Deckenlauftor aus gelenkig verbundenen Paneelen in seitlichen Laufschienen, mit Antrieb."@de ;
   skos:definition "Porte à panneaux horizontaux articulés coulissant dans des rails latéraux, avec motorisation."@fr ;
   skos:definition "Portone a pannelli orizzontali articolati scorrevoli in guide laterali, con motore."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Guides and drive; 3. Panels and springs; 4. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Führungen und Antrieb; 3. Paneele und Federn; 4. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Guidages et motorisation; 3. Panneaux et ressorts; 4. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Guide e motore; 3. Pannelli e molle; 4. Messa in servizio."@it ;
   dcterms:identifier "sectional-gate" .
 
 :METHOD-SLATE-ROOF a skos:Concept ;
@@ -3006,10 +2390,6 @@
   skos:definition "Steildach aus Naturschiefer, auf Schalung oder Lattung genagelt oder gehakt."@de ;
   skos:definition "Toiture en pente en ardoises naturelles clouées ou crochetées sur voligeage ou lattage."@fr ;
   skos:definition "Tetto a falda in ardesia naturale inchiodata o agganciata su tavolato o listellatura."@it ;
-  skos:scopeNote "Steps: 1. Underlay and counter-battens; 2. Boarding or battens; 3. Lay slates; 4. Flashings and gutters."@en ;
-  skos:scopeNote "Schritte: 1. Unterdach und Konterlattung; 2. Schalung oder Lattung; 3. Schiefer decken; 4. Anschlussbleche und Rinnen."@de ;
-  skos:scopeNote "Étapes: 1. Sous-toiture et contre-lattage; 2. Voligeage ou lattage; 3. Pose des ardoises; 4. Solins et gouttières."@fr ;
-  skos:scopeNote "Fasi: 1. Sottotetto e controlistellatura; 2. Tavolato o listellatura; 3. Posa delle ardesie; 4. Lamierini di raccordo e grondaie."@it ;
   dcterms:identifier "slate-roof" .
 
 :METHOD-SLIDING-GATE a skos:Concept ;
@@ -3024,10 +2404,6 @@
   skos:definition "Torflügel auf Laufschiene oder freitragend verschiebbar, mit Antrieb."@de ;
   skos:definition "Vantail de portail coulissant sur rail ou en porte-à-faux, avec motorisation."@fr ;
   skos:definition "Anta di cancello scorrevole su binario o a sbalzo, con motore."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Guides and drive; 3. Leaf; 4. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Führungen und Antrieb; 3. Torflügel; 4. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Guidages et motorisation; 3. Vantail; 4. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Guide e motore; 3. Anta; 4. Messa in servizio."@it ;
   dcterms:identifier "sliding-gate" .
 
 :METHOD-SOIL-REPLACEMENT a skos:Concept ;
@@ -3042,10 +2418,6 @@
   skos:definition "Ungeeigneter Boden unter dem Fundament ausgehoben und durch verdichtetes Kiesmaterial ersetzt."@de ;
   skos:definition "Sol inapte sous la fondation excavé et remplacé par un remblai granulaire compacté."@fr ;
   skos:definition "Terreno inadatto sotto la fondazione scavato e sostituito con riempimento granulare compattato."@it ;
-  skos:scopeNote "Steps: 1. Excavate unsuitable soil; 2. Fill and compact."@en ;
-  skos:scopeNote "Schritte: 1. Ungeeigneten Boden ausheben; 2. Einbauen und Verdichten."@de ;
-  skos:scopeNote "Étapes: 1. Excavation du sol inapte; 2. Mise en place et compactage."@fr ;
-  skos:scopeNote "Fasi: 1. Scavo del terreno inadatto; 2. Posa in opera e compattazione."@it ;
   dcterms:identifier "soil-replacement" .
 
 :METHOD-STANDING-SEAM-FACADE a skos:Concept ;
@@ -3060,10 +2432,6 @@
   skos:definition "Metallbahnen mit Stehfalz auf Schalung oder hinterlüfteter Unterkonstruktion."@de ;
   skos:definition "Bandes de tôle jointes par joints debout sur voligeage ou sous-construction ventilée."@fr ;
   skos:definition "Nastri metallici uniti a aggraffatura su tavolato o sottostruttura ventilata."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Insulation; 3. Wind barrier and rails; 4. Cladding; 5. Closures and flashings."@en ;
-  skos:scopeNote "Schritte: 1. Wandhalter; 2. Dämmung; 3. Winddichtung und Tragprofile; 4. Bekleidung; 5. Abschlüsse und Bleche."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Isolation; 3. Pare-vent et profilés porteurs; 4. Bardage; 5. Habillages et tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a parete; 2. Isolamento; 3. Barriera al vento e profili portanti; 4. Rivestimento; 5. Chiusure e lamierini."@it ;
   dcterms:identifier "standing-seam-facade" .
 
 :METHOD-STEEL-BEAM a skos:Concept ;
@@ -3078,10 +2446,6 @@
   skos:definition "Gewalzter oder geschweisster Stahlträger, an Stützen oder Wände geschraubt und brandgeschützt."@de ;
   skos:definition "Poutre en acier laminée ou soudée, boulonnée aux poteaux ou murs et protégée au feu."@fr ;
   skos:definition "Trave in acciaio laminata o saldata, bullonata a pilastri o pareti e protetta al fuoco."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Erect and bolt; 3. Fire protection."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Montieren und verschrauben; 3. Brandschutz."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Monter et boulonner; 3. Protection incendie."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Montare e bullonare; 3. Protezione antincendio."@it ;
   dcterms:identifier "steel-beam" .
 
 :METHOD-STEEL-COLUMN a skos:Concept ;
@@ -3096,10 +2460,6 @@
   skos:definition "Stahlstütze auf untergossener Fussplatte, mit dem Tragwerk verschraubt und brandgeschützt."@de ;
   skos:definition "Poteau en acier sur platine de pied injectée, boulonné à la structure et protégé au feu."@fr ;
   skos:definition "Pilastro in acciaio su piastra di base iniettata, bullonato alla struttura e protetto al fuoco."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Erect and bolt; 3. Fire protection."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Montieren und verschrauben; 3. Brandschutz."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Monter et boulonner; 3. Protection incendie."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Montare e bullonare; 3. Protezione antincendio."@it ;
   dcterms:identifier "steel-column" .
 
 :METHOD-STEEL-FRAME-WALL a skos:Concept ;
@@ -3114,10 +2474,6 @@
   skos:definition "Wand mit primärem Stahltragwerk auf Ankern montiert, brandgeschützt, anschliessend ausgefacht, gedämmt und beplankt."@de ;
   skos:definition "Mur avec ossature primaire en acier montée sur ancrages, protégée au feu, puis remplie, isolée et plaquée."@fr ;
   skos:definition "Parete con telaio primario in acciaio montato su ancoraggi, protetto al fuoco, poi tamponato, isolato e rivestito."@it ;
-  skos:scopeNote "Steps: 1. Anchors and base plates; 2. Erect frame; 3. Fire protection of steel; 4. Infill and insulation; 5. Sheathing and membranes."@en ;
-  skos:scopeNote "Schritte: 1. Anker und Fussplatten; 2. Tragwerk montieren; 3. Brandschutz Stahl; 4. Ausfachung und Dämmung; 5. Beplankung und Bahnen."@de ;
-  skos:scopeNote "Étapes: 1. Ancrages et plaques de base; 2. Montage de l'ossature; 3. Protection incendie de l'acier; 4. Remplissage et isolation; 5. Plaquage et membranes."@fr ;
-  skos:scopeNote "Fasi: 1. Ancoraggi e piastre di base; 2. Montaggio del telaio; 3. Protezione antincendio dell'acciaio; 4. Tamponamento e isolamento; 5. Rivestimento e membrane."@it ;
   dcterms:identifier "steel-frame-wall" .
 
 :METHOD-STEEL-STAIR a skos:Concept ;
@@ -3132,10 +2488,6 @@
   skos:definition "Stahlwangen mit Stufen aus Stahl, Gitterrost oder anderem Material, mit dem Tragwerk verschraubt."@de ;
   skos:definition "Limons en acier avec marches en acier, caillebotis ou autre matériau, boulonnés à la structure."@fr ;
   skos:definition "Coschiali in acciaio con pedate in acciaio, grigliato o altro materiale, bullonati alla struttura."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Erect and bolt; 3. Fire protection."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Montieren und verschrauben; 3. Brandschutz."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Monter et boulonner; 3. Protection incendie."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Montare e bullonare; 3. Protezione antincendio."@it ;
   dcterms:identifier "steel-stair" .
 
 :METHOD-STEEL-WINDOW a skos:Concept ;
@@ -3150,10 +2502,6 @@
   skos:definition "Stahlfenster mit schlanken Profilen, in der Wandöffnung befestigt."@de ;
   skos:definition "Fenêtre acier à profilés fins, fixée dans l'ouverture murale."@fr ;
   skos:definition "Finestra in acciaio a profili snelli, fissata nell'apertura muraria."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Fix frame; 3. Seal connection; 4. Glazing and sashes; 5. Sill and finishing."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Rahmen befestigen; 3. Anschluss abdichten; 4. Verglasung und Flügel; 5. Fensterbank und Abschluss."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Fixation du cadre; 3. Étanchéité du raccordement; 4. Vitrage et vantaux; 5. Appui et finition."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Fissaggio del telaio; 3. Sigillatura del collegamento; 4. Vetrazione e ante; 5. Davanzale e finitura."@it ;
   dcterms:identifier "steel-window" .
 
 :METHOD-STRETCH-MEMBRANE-CEILING a skos:Concept ;
@@ -3168,10 +2516,6 @@
   skos:definition "PVC- oder Stoffmembran unter der Rohdecke in Randprofile gespannt."@de ;
   skos:definition "Membrane PVC ou tissu tendue dans des profilés périphériques sous la dalle."@fr ;
   skos:definition "Membrana in PVC o tessuto tesa in profili perimetrali sotto la soletta."@it ;
-  skos:scopeNote "Steps: 1. Perimeter profiles; 2. Release of void; 3. Stretch membrane."@en ;
-  skos:scopeNote "Schritte: 1. Randprofile; 2. Freigabe Hohlraum; 3. Membran spannen."@de ;
-  skos:scopeNote "Étapes: 1. Profilés périphériques; 2. Libération du plénum; 3. Tension de la membrane."@fr ;
-  skos:scopeNote "Fasi: 1. Profili perimetrali; 2. Liberazione del vano; 3. Tensione della membrana."@it ;
   dcterms:identifier "stretch-membrane-ceiling" .
 
 :METHOD-STRETCHED-FABRIC-WALL a skos:Concept ;
@@ -3186,10 +2530,6 @@
   skos:definition "Stoff in Randprofile vor der Wand gespannt, mit Akustikfüllung."@de ;
   skos:definition "Tissu tendu dans des profilés périphériques devant le mur, avec remplissage acoustique."@fr ;
   skos:definition "Tessuto teso in profili perimetrali davanti alla parete, con riempimento acustico."@it ;
-  skos:scopeNote "Steps: 1. Perimeter profiles; 2. Acoustic infill; 3. Stretch fabric."@en ;
-  skos:scopeNote "Schritte: 1. Randprofile; 2. Akustikfüllung; 3. Stoff spannen."@de ;
-  skos:scopeNote "Étapes: 1. Profilés périphériques; 2. Remplissage acoustique; 3. Tension du tissu."@fr ;
-  skos:scopeNote "Fasi: 1. Profili perimetrali; 2. Riempimento acustico; 3. Tensione del tessuto."@it ;
   dcterms:identifier "stretched-fabric-wall" .
 
 :METHOD-STRIP-FOOTING a skos:Concept ;
@@ -3204,10 +2544,6 @@
   skos:definition "Durchlaufendes bewehrtes Fundament unter einer Wand, im Graben oder in Schalung betoniert."@de ;
   skos:definition "Semelle continue en béton armé sous un mur, coulée en tranchée ou en coffrage."@fr ;
   skos:definition "Fondazione continua in calcestruzzo armato sotto una parete, gettata in scavo o in cassero."@it ;
-  skos:scopeNote "Steps: 1. Blinding; 2. Side formwork; 3. Reinforcement; 4. Pour and cure."@en ;
-  skos:scopeNote "Schritte: 1. Magerbeton; 2. Seitenschalung; 3. Bewehrung; 4. Betonieren und Nachbehandeln."@de ;
-  skos:scopeNote "Étapes: 1. Béton de propreté; 2. Coffrage latéral; 3. Armature; 4. Bétonnage et cure."@fr ;
-  skos:scopeNote "Fasi: 1. Magrone; 2. Cassero laterale; 3. Armatura; 4. Getto e maturazione."@it ;
   dcterms:identifier "strip-footing" .
 
 :METHOD-SYNTHETIC-PANEL-CEILING a skos:Concept ;
@@ -3222,10 +2558,6 @@
   skos:definition "Kunststoff- oder Verbundpaneele in abgehängte Unterkonstruktion eingelegt oder befestigt."@de ;
   skos:definition "Panneaux synthétiques ou composites posés ou fixés sur ossature suspendue."@fr ;
   skos:definition "Pannelli sintetici o compositi inseriti o fissati su sottostruttura sospesa."@it ;
-  skos:scopeNote "Steps: 1. Hangers and grid; 2. Release of void; 3. Lay in panels."@en ;
-  skos:scopeNote "Schritte: 1. Abhänger und Unterkonstruktion; 2. Freigabe Hohlraum; 3. Platten einlegen."@de ;
-  skos:scopeNote "Étapes: 1. Suspentes et ossature; 2. Libération du plénum; 3. Pose des panneaux."@fr ;
-  skos:scopeNote "Fasi: 1. Pendini e sottostruttura; 2. Liberazione del vano; 3. Inserimento dei pannelli."@it ;
   dcterms:identifier "synthetic-panel-ceiling" .
 
 :METHOD-SYNTHETIC-VENTILATED-FACADE a skos:Concept ;
@@ -3240,10 +2572,6 @@
   skos:definition "Kunststoffpaneele auf hinterlüfteter Unterkonstruktion über Dämmung."@de ;
   skos:definition "Panneaux synthétiques fixés sur sous-construction ventilée sur isolation."@fr ;
   skos:definition "Pannelli sintetici fissati su sottostruttura ventilata sopra isolamento."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Insulation; 3. Wind barrier and rails; 4. Cladding; 5. Closures and flashings."@en ;
-  skos:scopeNote "Schritte: 1. Wandhalter; 2. Dämmung; 3. Winddichtung und Tragprofile; 4. Bekleidung; 5. Abschlüsse und Bleche."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Isolation; 3. Pare-vent et profilés porteurs; 4. Bardage; 5. Habillages et tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a parete; 2. Isolamento; 3. Barriera al vento e profili portanti; 4. Rivestimento; 5. Chiusure e lamierini."@it ;
   dcterms:identifier "synthetic-ventilated-facade" .
 
 :METHOD-SYNTHETIC-WALL-PANEL a skos:Concept ;
@@ -3258,10 +2586,6 @@
   skos:definition "Kunststoff- oder Kompaktplatten auf Lattung befestigt oder auf die Wand geklebt."@de ;
   skos:definition "Panneaux synthétiques ou compact fixés sur lattage ou collés au mur."@fr ;
   skos:definition "Pannelli sintetici o compact fissati su listellatura o incollati alla parete."@it ;
-  skos:scopeNote "Steps: 1. Battens; 2. Fix panels."@en ;
-  skos:scopeNote "Schritte: 1. Lattung; 2. Platten montieren."@de ;
-  skos:scopeNote "Étapes: 1. Lattage; 2. Montage des panneaux."@fr ;
-  skos:scopeNote "Fasi: 1. Listellatura; 2. Montaggio dei pannelli."@it ;
   dcterms:identifier "synthetic-wall-panel" .
 
 :METHOD-SYSTEM-PARTITION a skos:Concept ;
@@ -3276,10 +2600,6 @@
   skos:definition "Nichttragende Innenwand aus vorgefertigten, demontierbaren Pfosten, Paneelen und Verglasungen, auf dem Fertigboden montiert."@de ;
   skos:definition "Cloison intérieure non porteuse en poteaux, panneaux et vitrages préfabriqués démontables, montée sur le sol fini."@fr ;
   skos:definition "Parete interna non portante in montanti, pannelli e vetrate prefabbricati smontabili, montata sul pavimento finito."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Floor and ceiling rails; 3. Posts; 4. Services; 5. Panels and glazing; 6. Doors."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Boden- und Deckenschienen; 3. Pfosten; 4. Installationen; 5. Paneele und Verglasung; 6. Türen."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Rails de sol et de plafond; 3. Poteaux; 4. Installations; 5. Panneaux et vitrage; 6. Portes."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Guide a pavimento e a soffitto; 3. Montanti; 4. Impianti; 5. Pannelli e vetrata; 6. Porte."@it ;
   dcterms:identifier "system-partition" .
 
 :METHOD-TEXTILE-WALL-COVERING a skos:Concept ;
@@ -3294,10 +2614,6 @@
   skos:definition "Textiler Wandbelag in Bahnen auf vorbereitete Wand geklebt."@de ;
   skos:definition "Revêtement mural textile collé en lés sur mur préparé."@fr ;
   skos:definition "Rivestimento murale tessile incollato a rotoli su parete preparata."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Fill and prime; 3. Hang."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Spachteln und Grundieren; 3. Kleben."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Enduit et primaire; 3. Collage."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Stuccatura e primer; 3. Incollaggio."@it ;
   dcterms:identifier "textile-wall-covering" .
 
 :METHOD-TIMBER-BEAM a skos:Concept ;
@@ -3312,10 +2628,6 @@
   skos:definition "Vollholz- oder Brettschichtholzträger, auf Auflager gesetzt und mit Stahlverbindern verbunden."@de ;
   skos:definition "Poutre en bois massif ou en lamellé-collé, posée sur appuis et assemblée avec connecteurs métalliques."@fr ;
   skos:definition "Trave in legno massiccio o lamellare, posata su appoggi e collegata con connettori metallici."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Erect and connect."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Montieren und verbinden."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Monter et assembler."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Montare e collegare."@it ;
   dcterms:identifier "timber-beam" .
 
 :METHOD-TIMBER-CLAY-SLAB a skos:Concept ;
@@ -3330,10 +2642,6 @@
   skos:definition "Holzdecke mit Lehmfüllung für Masse, Schallschutz und Feuchtepufferung."@de ;
   skos:definition "Plancher bois avec remplissage terre pour masse, isolation acoustique et régulation d'humidité."@fr ;
   skos:definition "Solaio in legno con riempimento in terra cruda per massa, isolamento acustico e regolazione dell'umidità."@it ;
-  skos:scopeNote "Steps: 1. Erect elements; 2. Connect; 3. Clay infill; 4. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Elemente verlegen; 2. Verbinden; 3. Lehmfüllung; 4. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Pose des éléments; 2. Assemblage; 3. Remplissage terre; 4. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Posa degli elementi; 2. Collegamento; 3. Riempimento in terra cruda; 4. Sigillatura antincendio."@it ;
   dcterms:identifier "timber-clay-slab" .
 
 :METHOD-TIMBER-COLUMN a skos:Concept ;
@@ -3348,10 +2656,6 @@
   skos:definition "Vollholz- oder Brettschichtholzstütze auf Stahlschuh, mit dem Tragwerk verbunden."@de ;
   skos:definition "Poteau en bois massif ou en lamellé-collé sur sabot en acier, relié à la structure."@fr ;
   skos:definition "Pilastro in legno massiccio o lamellare su scarpa in acciaio, collegato alla struttura."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Erect and connect."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Montieren und verbinden."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Monter et assembler."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Montare e collegare."@it ;
   dcterms:identifier "timber-column" .
 
 :METHOD-TIMBER-CONCRETE-INSITU-SLAB a skos:Concept ;
@@ -3366,10 +2670,6 @@
   skos:definition "Holzdecke mit Verbundmitteln und vor Ort betonierter Ortbetonschicht."@de ;
   skos:definition "Plancher bois avec connecteurs et chape béton coulée en place sur site."@fr ;
   skos:definition "Solaio in legno con connettori e soletta in calcestruzzo gettata in cantiere."@it ;
-  skos:scopeNote "Steps: 1. Erect elements; 2. Connect; 3. Shoring; 4. Shear connectors and separation layer; 5. Reinforcement; 6. Pour and cure; 7. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Elemente verlegen; 2. Verbinden; 3. Spriessung; 4. Verbundmittel und Trennlage; 5. Bewehrung; 6. Betonieren und Nachbehandeln; 7. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Pose des éléments; 2. Assemblage; 3. Étaiement; 4. Connecteurs et couche de séparation; 5. Armature; 6. Bétonnage et cure; 7. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Posa degli elementi; 2. Collegamento; 3. Puntellatura; 4. Connettori e strato di separazione; 5. Armatura; 6. Getto e maturazione; 7. Sigillatura antincendio."@it ;
   dcterms:identifier "timber-concrete-insitu-slab" .
 
 :METHOD-TIMBER-CONCRETE-PRECAST-SLAB a skos:Concept ;
@@ -3384,10 +2684,6 @@
   skos:definition "Im Werk gefertigte Holz-Beton-Verbundelemente, per Kran verlegt und vor Ort verbunden."@de ;
   skos:definition "Éléments mixtes bois–béton fabriqués en usine, posés à la grue et assemblés sur site."@fr ;
   skos:definition "Elementi collaboranti legno–calcestruzzo prodotti in fabbrica, posati a gru e collegati in cantiere."@it ;
-  skos:scopeNote "Steps: 1. Erect elements; 2. Connect; 3. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Elemente verlegen; 2. Verbinden; 3. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Pose des éléments; 2. Assemblage; 3. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Posa degli elementi; 2. Collegamento; 3. Sigillatura antincendio."@it ;
   dcterms:identifier "timber-concrete-precast-slab" .
 
 :METHOD-TIMBER-FRAME-WALL a skos:Concept ;
@@ -3402,10 +2698,6 @@
   skos:definition "Wand aus vorgefertigten Holzrahmenelementen mit Dämmung zwischen den Ständern, auf einer Schwelle montiert und vor Ort geschlossen."@de ;
   skos:definition "Mur en éléments préfabriqués à ossature bois avec isolation entre montants, monté sur une sole et fermé sur chantier."@fr ;
   skos:definition "Parete in elementi prefabbricati a telaio ligneo con isolamento tra i montanti, montata su una travetta di base e chiusa in cantiere."@it ;
-  skos:scopeNote "Steps: 1. Sill plate; 2. Erect elements; 3. Connect; 4. Airtight layer; 5. Services; 6. Interior lining; 7. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Schwelle; 2. Elemente montieren; 3. Verbinden; 4. Luftdichtheitsschicht; 5. Installationen; 6. Innenbeplankung; 7. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Sole; 2. Montage des éléments; 3. Raccordement; 4. Couche d'étanchéité à l'air; 5. Installations; 6. Plaquage intérieur; 7. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Travetta di base; 2. Montaggio elementi; 3. Collegamento; 4. Strato di tenuta all'aria; 5. Impianti; 6. Rivestimento interno; 7. Sigillatura antincendio."@it ;
   dcterms:identifier "timber-frame-wall" .
 
 :METHOD-TIMBER-RAILING a skos:Concept ;
@@ -3420,10 +2712,6 @@
   skos:definition "Holzpfosten, -füllung und -handlauf an Decke oder Treppe befestigt."@de ;
   skos:definition "Montants, remplissage et main courante en bois fixés à la dalle ou à l'escalier."@fr ;
   skos:definition "Montanti, riempimento e corrimano in legno fissati alla soletta o alla scala."@it ;
-  skos:scopeNote "Steps: 1. Posts and fixings; 2. Infill and handrail; 3. Height and opening check."@en ;
-  skos:scopeNote "Schritte: 1. Pfosten und Befestigung; 2. Füllung und Handlauf; 3. Höhen- und Öffnungskontrolle."@de ;
-  skos:scopeNote "Étapes: 1. Montants et fixations; 2. Remplissage et main courante; 3. Contrôle de hauteur et d'ouverture."@fr ;
-  skos:scopeNote "Fasi: 1. Montanti e fissaggi; 2. Riempimento e corrimano; 3. Controllo di altezza e aperture."@it ;
   dcterms:identifier "timber-railing" .
 
 :METHOD-TIMBER-SLAB a skos:Concept ;
@@ -3438,10 +2726,6 @@
   skos:definition "Decke aus Holzbalken oder Kastenelementen mit tragender Beplankung, Schalldämmung und Beschwerung gemäss Vorgabe."@de ;
   skos:definition "Plancher en solives ou caissons bois avec panneautage porteur, isolation acoustique et lestage selon prescription."@fr ;
   skos:definition "Solaio a travetti o elementi a cassetta in legno con tavolato portante, isolamento acustico e zavorra secondo specifica."@it ;
-  skos:scopeNote "Steps: 1. Erect elements; 2. Connect; 3. Insulation and ballast; 4. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Elemente verlegen; 2. Verbinden; 3. Dämmung und Beschwerung; 4. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Pose des éléments; 2. Assemblage; 3. Isolation et lestage; 4. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Posa degli elementi; 2. Collegamento; 3. Isolamento e zavorra; 4. Sigillatura antincendio."@it ;
   dcterms:identifier "timber-slab" .
 
 :METHOD-TIMBER-SOLID-WALL a skos:Concept ;
@@ -3456,10 +2740,6 @@
   skos:definition "Wand aus Brettsperrholz- oder Brettstapelelementen, per Kran versetzt, mit Stahlverbindern verbunden und an den Stössen luftdicht abgeklebt."@de ;
   skos:definition "Mur en panneaux de bois lamellé-croisé ou empilé, posés à la grue, reliés par connecteurs métalliques et joints collés étanches à l'air."@fr ;
   skos:definition "Parete in pannelli di legno lamellare a strati incrociati o a listelli, posati a gru, collegati con connettori metallici e giunti nastrati a tenuta d'aria."@it ;
-  skos:scopeNote "Steps: 1. Sill and levelling strip; 2. Erect panels; 3. Connect; 4. Airtight joints; 5. Services; 6. Firestop."@en ;
-  skos:scopeNote "Schritte: 1. Schwelle und Ausgleich; 2. Elemente versetzen; 3. Verbinden; 4. Luftdichte Stösse; 5. Installationen; 6. Brandschutzabschottung."@de ;
-  skos:scopeNote "Étapes: 1. Sole et bande de nivellement; 2. Pose des éléments; 3. Raccordement; 4. Joints étanches à l'air; 5. Installations; 6. Calfeutrement coupe-feu."@fr ;
-  skos:scopeNote "Fasi: 1. Travetta di base e livellamento; 2. Posizionamento elementi; 3. Collegamento; 4. Giunti a tenuta d'aria; 5. Impianti; 6. Sigillatura antincendio."@it ;
   dcterms:identifier "timber-solid-wall" .
 
 :METHOD-TIMBER-STAIR a skos:Concept ;
@@ -3474,10 +2754,6 @@
   skos:definition "Holztreppe mit Wangen und Stufen, vom Schreiner vorgefertigt und am Tragwerk befestigt."@de ;
   skos:definition "Escalier en bois avec limons et marches, préfabriqué par le menuisier et fixé à la structure."@fr ;
   skos:definition "Scala in legno con coschiali e pedate, prefabbricata dal falegname e fissata alla struttura."@it ;
-  skos:scopeNote "Steps: 1. Setting out; 2. Erect and connect."@en ;
-  skos:scopeNote "Schritte: 1. Einmessen; 2. Montieren und verbinden."@de ;
-  skos:scopeNote "Étapes: 1. Implantation; 2. Monter et assembler."@fr ;
-  skos:scopeNote "Fasi: 1. Tracciamento; 2. Montare e collegare."@it ;
   dcterms:identifier "timber-stair" .
 
 :METHOD-TIMBER-VENTILATED-FACADE a skos:Concept ;
@@ -3492,10 +2768,6 @@
   skos:definition "Holzschalung oder -schindeln auf Lattung über Dämmung und Winddichtung."@de ;
   skos:definition "Bardage ou bardeaux de bois sur lattage sur isolation et pare-vent."@fr ;
   skos:definition "Tavole o scandole di legno su listellatura sopra isolamento e barriera al vento."@it ;
-  skos:scopeNote "Steps: 1. Brackets; 2. Insulation; 3. Wind barrier and rails; 4. Cladding; 5. Closures and flashings."@en ;
-  skos:scopeNote "Schritte: 1. Wandhalter; 2. Dämmung; 3. Winddichtung und Tragprofile; 4. Bekleidung; 5. Abschlüsse und Bleche."@de ;
-  skos:scopeNote "Étapes: 1. Consoles; 2. Isolation; 3. Pare-vent et profilés porteurs; 4. Bardage; 5. Habillages et tôles."@fr ;
-  skos:scopeNote "Fasi: 1. Supporti a parete; 2. Isolamento; 3. Barriera al vento e profili portanti; 4. Rivestimento; 5. Chiusure e lamierini."@it ;
   dcterms:identifier "timber-ventilated-facade" .
 
 :METHOD-UP-OVER-GATE a skos:Concept ;
@@ -3510,10 +2782,6 @@
   skos:definition "Einteiliges Tor, das mit Federausgleich nach oben unter die Decke schwingt."@de ;
   skos:definition "Porte monobloc basculant vers le haut sous le plafond grâce à des ressorts de compensation."@fr ;
   skos:definition "Portone monoblocco che oscilla verso l'alto sotto il soffitto con molle di bilanciamento."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Guides and drive; 3. Panel and springs; 4. Commissioning."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Führungen und Antrieb; 3. Torblatt und Federn; 4. Inbetriebnahme."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Guidages et motorisation; 3. Panneau et ressorts; 4. Mise en service."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Guide e motore; 3. Anta e molle; 4. Messa in servizio."@it ;
   dcterms:identifier "up-over-gate" .
 
 :METHOD-WALLPAPER a skos:Concept ;
@@ -3528,10 +2796,6 @@
   skos:definition "Papier-, Vlies- oder Vinyltapete in Bahnen auf vorbereitete Wand geklebt."@de ;
   skos:definition "Papier peint, intissé ou vinyle collé en lés sur mur préparé."@fr ;
   skos:definition "Carta da parati, tessuto non tessuto o vinile incollata a rotoli su parete preparata."@it ;
-  skos:scopeNote "Steps: 1. Substrate check; 2. Fill and prime; 3. Hang."@en ;
-  skos:scopeNote "Schritte: 1. Untergrundprüfung; 2. Spachteln und Grundieren; 3. Tapezieren."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle du support; 2. Enduit et primaire; 3. Pose."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo del supporto; 2. Stuccatura e primer; 3. Posare."@it ;
   dcterms:identifier "wallpaper" .
 
 :METHOD-WATERTIGHT-CONCRETE a skos:Concept ;
@@ -3546,10 +2810,6 @@
   skos:definition "Untergeschoss-Platte und -Wände aus wasserundurchlässigem Beton mit abgedichteten Arbeitsfugen, ohne Abdichtungsbahn."@de ;
   skos:definition "Dalle et murs de sous-sol en béton étanche avec joints de construction étanchés, sans membrane."@fr ;
   skos:definition "Soletta e pareti di cantina in calcestruzzo impermeabile con giunti di ripresa sigillati, senza membrana."@it ;
-  skos:scopeNote "Steps: 1. Blinding; 2. Joint sealing; 3. Reinforcement; 4. Pour and cure; 5. Leak check."@en ;
-  skos:scopeNote "Schritte: 1. Magerbeton; 2. Fugenabdichtung; 3. Bewehrung; 4. Betonieren und Nachbehandeln; 5. Dichtheitskontrolle."@de ;
-  skos:scopeNote "Étapes: 1. Béton de propreté; 2. Étanchéité des joints; 3. Armature; 4. Bétonnage et cure; 5. Contrôle d'étanchéité."@fr ;
-  skos:scopeNote "Fasi: 1. Magrone; 2. Sigillatura dei giunti; 3. Armatura; 4. Getto e maturazione; 5. Controllo di tenuta."@it ;
   dcterms:identifier "watertight-concrete" .
 
 :METHOD-WOOD-CEILING a skos:Concept ;
@@ -3564,10 +2824,6 @@
   skos:definition "Holzbretter, -latten oder -paneele auf Lattung oder abgehängter Unterkonstruktion, mit Akustikhinterlage wo vorgegeben."@de ;
   skos:definition "Planches, lattes ou panneaux de bois fixés sur lattage ou ossature suspendue, avec sous-couche acoustique où prescrit."@fr ;
   skos:definition "Assi, listelli o pannelli di legno fissati su listellatura o sottostruttura sospesa, con sottofondo acustico dove prescritto."@it ;
-  skos:scopeNote "Steps: 1. Hangers and grid; 2. Release of void; 3. Fix lining."@en ;
-  skos:scopeNote "Schritte: 1. Abhänger und Unterkonstruktion; 2. Freigabe Hohlraum; 3. Verkleidung montieren."@de ;
-  skos:scopeNote "Étapes: 1. Suspentes et ossature; 2. Libération du plénum; 3. Montage de l'habillage."@fr ;
-  skos:scopeNote "Fasi: 1. Pendini e sottostruttura; 2. Liberazione del vano; 3. Montaggio del rivestimento."@it ;
   dcterms:identifier "wood-ceiling" .
 
 :METHOD-WOOD-ENTRANCE-DOOR a skos:Concept ;
@@ -3582,10 +2838,6 @@
   skos:definition "Gedämmte Holz-Haustür in der Aussenwand mit luft- und schlagregendichtem Anschluss."@de ;
   skos:definition "Porte d'entrée bois isolée posée dans le mur extérieur avec raccordements étanches à l'air et à la pluie battante."@fr ;
   skos:definition "Porta d'ingresso in legno isolata posata nella parete esterna con collegamenti a tenuta all'aria e alla pioggia battente."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Set frame; 3. Seal connection; 4. Hang leaf and fit hardware; 5. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Zarge setzen; 3. Anschluss abdichten; 4. Türblatt einhängen und beschlagen; 5. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Pose de l'huisserie; 3. Étanchéité du raccordement; 4. Pose du vantail et de la quincaillerie; 5. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Posa del telaio; 3. Sigillatura del collegamento; 4. Montaggio dell'anta e della ferramenta; 5. Prova di funzionamento."@it ;
   dcterms:identifier "wood-entrance-door" .
 
 :METHOD-WOOD-INTERIOR-DOOR a skos:Concept ;
@@ -3600,10 +2852,6 @@
   skos:definition "Holztürblatt in Holz- oder Stahlzarge in einer Innenwand."@de ;
   skos:definition "Vantail bois dans une huisserie bois ou acier posée dans une cloison intérieure."@fr ;
   skos:definition "Anta in legno in telaio legno o acciaio posato in una parete interna."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Set frame; 3. Hang leaf and fit hardware; 4. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Zarge setzen; 3. Türblatt einhängen und beschlagen; 4. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Pose de l'huisserie; 3. Pose du vantail et de la quincaillerie; 4. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Posa del telaio; 3. Montaggio dell'anta e della ferramenta; 4. Prova di funzionamento."@it ;
   dcterms:identifier "wood-interior-door" .
 
 :METHOD-WOOD-METAL-DOOR a skos:Concept ;
@@ -3618,10 +2866,6 @@
   skos:definition "Holztür mit äusserer Metallschale, in der Aussenwand eingebaut."@de ;
   skos:definition "Porte bois avec enveloppe métallique extérieure, posée dans le mur extérieur."@fr ;
   skos:definition "Porta in legno con involucro metallico esterno, posata nella parete esterna."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Set frame; 3. Seal connection; 4. Hang leaf and fit hardware; 5. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Zarge setzen; 3. Anschluss abdichten; 4. Türblatt einhängen und beschlagen; 5. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Pose de l'huisserie; 3. Étanchéité du raccordement; 4. Pose du vantail et de la quincaillerie; 5. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Posa del telaio; 3. Sigillatura del collegamento; 4. Montaggio dell'anta e della ferramenta; 5. Prova di funzionamento."@it ;
   dcterms:identifier "wood-metal-door" .
 
 :METHOD-WOOD-METAL-WINDOW a skos:Concept ;
@@ -3636,10 +2880,6 @@
   skos:definition "Holzfenster mit Aluminium-Wetterschale, in der Wandöffnung mit abgedichteten Anschlüssen befestigt."@de ;
   skos:definition "Fenêtre bois avec enveloppe aluminium, fixée dans l'ouverture murale avec raccordements étanches."@fr ;
   skos:definition "Finestra in legno con involucro in alluminio, fissata nell'apertura muraria con collegamenti sigillati."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Fix frame; 3. Seal connection; 4. Glazing and sashes; 5. Sill and finishing."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Rahmen befestigen; 3. Anschluss abdichten; 4. Verglasung und Flügel; 5. Fensterbank und Abschluss."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Fixation du cadre; 3. Étanchéité du raccordement; 4. Vitrage et vantaux; 5. Appui et finition."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Fissaggio del telaio; 3. Sigillatura del collegamento; 4. Vetrazione e ante; 5. Davanzale e finitura."@it ;
   dcterms:identifier "wood-metal-window" .
 
 :METHOD-WOOD-RATED-DOOR a skos:Concept ;
@@ -3654,10 +2894,6 @@
   skos:definition "Zertifiziertes Holztürelement, exakt wie geprüft eingebaut, mit klassifizierten Dichtungen und Türschliesser."@de ;
   skos:definition "Bloc-porte bois certifié, posé exactement comme essayé, avec joints classés et ferme-porte."@fr ;
   skos:definition "Blocco porta in legno certificato, montato esattamente come collaudato, con guarnizioni classificate e chiudiporta."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Set frame; 3. Hang leaf and fit hardware; 4. Function test."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Zarge setzen; 3. Türblatt einhängen und beschlagen; 4. Funktionsprüfung."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Pose de l'huisserie; 3. Pose du vantail et de la quincaillerie; 4. Essai de fonctionnement."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Posa del telaio; 3. Montaggio dell'anta e della ferramenta; 4. Prova di funzionamento."@it ;
   dcterms:identifier "wood-rated-door" .
 
 :METHOD-WOOD-SHINGLE-ROOF a skos:Concept ;
@@ -3672,10 +2908,6 @@
   skos:definition "Steildach aus gespaltenen oder gesägten Holzschindeln in mehreren Lagen auf Lattung."@de ;
   skos:definition "Toiture en pente en bardeaux de bois fendus ou sciés en plusieurs couches sur lattage."@fr ;
   skos:definition "Tetto a falda in scandole di legno spaccate o segate in più strati su listellatura."@it ;
-  skos:scopeNote "Steps: 1. Underlay and counter-battens; 2. Battens; 3. Lay shingles; 4. Flashings and gutters."@en ;
-  skos:scopeNote "Schritte: 1. Unterdach und Konterlattung; 2. Lattung; 3. Schindeln decken; 4. Anschlussbleche und Rinnen."@de ;
-  skos:scopeNote "Étapes: 1. Sous-toiture et contre-lattage; 2. Lattage; 3. Pose des bardeaux; 4. Solins et gouttières."@fr ;
-  skos:scopeNote "Fasi: 1. Sottotetto e controlistellatura; 2. Listellatura; 3. Posa delle scandole; 4. Lamierini di raccordo e grondaie."@it ;
   dcterms:identifier "wood-shingle-roof" .
 
 :METHOD-WOOD-WALL-PANEL a skos:Concept ;
@@ -3690,10 +2922,6 @@
   skos:definition "Holzpaneele oder Bretter auf Lattung befestigt, mit Akustikhinterlage wo vorgegeben."@de ;
   skos:definition "Panneaux ou planches de bois fixés sur lattage, avec sous-couche acoustique où prescrit."@fr ;
   skos:definition "Pannelli o assi di legno fissati su listellatura, con sottofondo acustico dove prescritto."@it ;
-  skos:scopeNote "Steps: 1. Battens; 2. Fix panels."@en ;
-  skos:scopeNote "Schritte: 1. Lattung; 2. Paneele montieren."@de ;
-  skos:scopeNote "Étapes: 1. Lattage; 2. Montage des panneaux."@fr ;
-  skos:scopeNote "Fasi: 1. Listellatura; 2. Montaggio dei pannelli."@it ;
   dcterms:identifier "wood-wall-panel" .
 
 :METHOD-WOOD-WINDOW a skos:Concept ;
@@ -3708,8 +2936,4 @@
   skos:definition "Holzfenster mit Isolierverglasung, in der Wandöffnung mit abgedichteten Anschlüssen befestigt."@de ;
   skos:definition "Fenêtre bois à vitrage isolant, fixée dans l'ouverture murale avec raccordements étanches."@fr ;
   skos:definition "Finestra in legno con vetrocamera, fissata nell'apertura muraria con collegamenti sigillati."@it ;
-  skos:scopeNote "Steps: 1. Opening check; 2. Fix frame; 3. Seal connection; 4. Glazing and sashes; 5. Sill and finishing."@en ;
-  skos:scopeNote "Schritte: 1. Öffnungskontrolle; 2. Rahmen befestigen; 3. Anschluss abdichten; 4. Verglasung und Flügel; 5. Fensterbank und Abschluss."@de ;
-  skos:scopeNote "Étapes: 1. Contrôle de l'ouverture; 2. Fixation du cadre; 3. Étanchéité du raccordement; 4. Vitrage et vantaux; 5. Appui et finition."@fr ;
-  skos:scopeNote "Fasi: 1. Controllo dell'apertura; 2. Fissaggio del telaio; 3. Sigillatura del collegamento; 4. Vetrazione e ante; 5. Davanzale e finitura."@it ;
   dcterms:identifier "wood-window" .
