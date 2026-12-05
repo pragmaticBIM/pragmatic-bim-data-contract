@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Validate construction method YAML and generate its SKOS index and mapping bridges.
+"""Validate construction method YAML from the pragmaticBIM Reference and generate SKOS.
 
-Reads:
-  classification/abstract-construction-method-classification/methods/*.yaml
-  classification/abstract-construction-method-classification/site-gates.yaml
+Reads (from the Reference checkout, see PBS_REFERENCE_PATH):
+  construction-methods/*.yaml          # Elementplan ConstructionMethod records
+  construction-methods/_site-gates.yaml
+
+Also reads from this contract repo:
   classification/abstract-trade-classification/trades.skos.ttl
   classification/abstract-tolerance-classification/tolerances.skos.ttl
   product vocabularies registered in classification/catalog.yaml
@@ -39,8 +41,6 @@ from product_schemes import SCHEME_IRI_PREFIXES  # noqa: E402
 
 CLASSIFICATION = REPO_ROOT / "classification"
 METHOD_DIR = CLASSIFICATION / "abstract-construction-method-classification"
-METHODS = METHOD_DIR / "methods"
-GATES = METHOD_DIR / "site-gates.yaml"
 TRADES = CLASSIFICATION / "abstract-trade-classification/trades.skos.ttl"
 TOLERANCES = CLASSIFICATION / "abstract-tolerance-classification/tolerances.skos.ttl"
 CATALOG = CLASSIFICATION / "catalog.yaml"
@@ -66,6 +66,10 @@ ELEMENT_RE = re.compile(rf"^element/({KEBAB})$")
 PRODUCT_RE = re.compile(rf"^product/({KEBAB})$")
 REQUIREMENT_RE = re.compile(rf"^requirement/{KEBAB}$")
 TOKEN_RE = re.compile(rf"^{KEBAB}$")
+PBIM_METHOD_RE = re.compile(rf"^pragmaticbim:method/({KEBAB})$")
+PBIM_PRODUCT_RE = re.compile(rf"^pragmaticbim:product/({KEBAB})$")
+PBIM_ELEMENT_RE = re.compile(rf"^pragmaticbim:element/({KEBAB})$")
+PBIM_REQUIREMENT_RE = re.compile(rf"^pragmaticbim:requirement/({KEBAB})$")
 
 METHOD_KEYS = {"id", "label", "definition", "product", "trade", "result", "steps"}
 STEP_KEYS = {
@@ -118,6 +122,28 @@ def scheme_prefix(notation_prefix: str) -> str:
     return notation_prefix.rstrip("-").lower()
 
 
+def reference_root() -> Path:
+    return Path(os.environ[REFERENCE_ENV]) if os.environ.get(REFERENCE_ENV) else REFERENCE_DEFAULT
+
+
+def reference_methods_dir() -> Path | None:
+    path = reference_root() / "construction-methods"
+    return path if path.is_dir() else None
+
+
+def reference_elements_dir() -> Path | None:
+    elements = reference_root() / "elements"
+    return elements if elements.is_dir() else None
+
+
+def reference_gates_path() -> Path | None:
+    methods = reference_methods_dir()
+    if methods is None:
+        return None
+    path = methods / "_site-gates.yaml"
+    return path if path.is_file() else None
+
+
 def load_identifiers(path: Path) -> set[str]:
     graph = Graph()
     graph.parse(path, format="turtle")
@@ -153,33 +179,83 @@ def load_products() -> dict[str, ProductConcept]:
     return products
 
 
-def reference_elements_dir() -> Path | None:
-    root = Path(os.environ[REFERENCE_ENV]) if os.environ.get(REFERENCE_ENV) else REFERENCE_DEFAULT
-    elements = root / "elements"
-    return elements if elements.is_dir() else None
+def strip_pbim(curie: str, kind: str) -> str:
+    """pragmaticbim:element/foo → element/foo."""
+    prefix = f"pragmaticbim:{kind}/"
+    if curie.startswith(prefix):
+        return f"{kind}/{curie[len(prefix):]}"
+    if curie.startswith(f"{kind}/"):
+        return curie
+    raise ValueError(f"expected {prefix}…, got {curie!r}")
 
 
-FAMILY_KEYS = {"templates", "methods"}
+def from_elementplan(record: dict[str, Any]) -> dict[str, Any]:
+    """Map an Elementplan ConstructionMethod record to the generator's internal shape."""
+    match = PBIM_METHOD_RE.match(str(record.get("id", "")))
+    if not match:
+        raise ValueError(f"id must look like pragmaticbim:method/{{kebab}}, got {record.get('id')!r}")
+    slug = match.group(1)
+    steps = []
+    for step in record.get("steps") or []:
+        internal_step: dict[str, Any] = {
+            "id": step["key"],
+            "label": step["name"],
+            "requires": list(step.get("requires") or []),
+            "produces": list(step.get("produces") or []),
+        }
+        adds = []
+        for curie in step.get("adds_elements") or []:
+            adds.append(strip_pbim(curie, "element"))
+        for curie in step.get("adds_products") or []:
+            adds.append(strip_pbim(curie, "product"))
+        if adds:
+            internal_step["adds"] = adds
+        if step.get("trades"):
+            internal_step["trades"] = list(step["trades"])
+        if step.get("checklist"):
+            internal_step["checklist"] = list(step["checklist"])
+        if step.get("tolerances"):
+            internal_step["tolerances"] = [t["kind"] if isinstance(t, dict) else t for t in step["tolerances"]]
+        if step.get("inspection"):
+            internal_step["hold_point"] = step["inspection"]["description"]
+        if step.get("meets"):
+            internal_step["meets"] = [strip_pbim(m, "requirement") for m in step["meets"]]
+        steps.append(internal_step)
+
+    result = [strip_pbim(r, "element") for r in (record.get("result") or [])]
+    return {
+        "id": f"method/{slug}",
+        "label": record["name"],
+        "definition": record["description"],
+        "product": strip_pbim(record["product"], "product"),
+        "trade": record["trade"],
+        "result": result,
+        "steps": steps,
+    }
 
 
 def load_methods() -> tuple[list[Method], list[str]]:
-    """Load single-method files and family files (top-level `methods:` list plus optional `templates:`)."""
+    """Load Elementplan ConstructionMethod YAML from the Reference."""
     methods: list[Method] = []
     errors: list[str] = []
-    for path in sorted(METHODS.glob("*.yaml")):
-        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
-        source = f"methods/{path.name}"
-        if "methods" not in data:
-            methods.append(Method(slug=path.stem, data=data, source=source, single_file=True))
+    methods_dir = reference_methods_dir()
+    if methods_dir is None:
+        return [], [f"reference construction-methods/ not found (set {REFERENCE_ENV})"]
+    for path in sorted(methods_dir.glob("*.yaml")):
+        if path.name.startswith("_"):
             continue
-        for key in sorted(set(data) - FAMILY_KEYS):
-            errors.append(f"{source}: unknown top-level field {key!r} in family file")
-        for index, item in enumerate(data["methods"] or [], start=1):
-            match = METHOD_ID_RE.match(str((item or {}).get("id", "")))
-            if not match:
-                errors.append(f"{source}: method #{index} needs an id like method/{{kebab-id}}")
-                continue
-            methods.append(Method(slug=match.group(1), data=item, source=source, single_file=False))
+        source = f"construction-methods/{path.name}"
+        try:
+            record = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+            data = from_elementplan(record)
+        except Exception as exc:  # noqa: BLE001 — surface any conversion error per file
+            errors.append(f"{source}: {exc}")
+            continue
+        match = METHOD_ID_RE.match(data["id"])
+        assert match
+        if match.group(1) != path.stem:
+            errors.append(f"{source}: id {data['id']!r} must match file stem {path.stem!r}")
+        methods.append(Method(slug=match.group(1), data=data, source=source, single_file=True))
     methods.sort(key=lambda m: m.slug)
     return methods, errors
 
@@ -187,10 +263,15 @@ def load_methods() -> tuple[list[Method], list[str]]:
 class Validator:
     def __init__(self) -> None:
         self.errors: list[str] = []
-        self.gates = {
-            gate["id"]
-            for gate in (yaml.safe_load(GATES.read_text(encoding="utf-8")) or {}).get("gates", [])
-        }
+        gates_path = reference_gates_path()
+        if gates_path is None:
+            self.gates: set[str] = set()
+            self.errors.append(f"construction-methods/_site-gates.yaml not found (set {REFERENCE_ENV})")
+        else:
+            self.gates = {
+                gate["id"]
+                for gate in (yaml.safe_load(gates_path.read_text(encoding="utf-8")) or {}).get("gates", [])
+            }
         self.trades = load_identifiers(TRADES)
         self.tolerances = load_identifiers(TOLERANCES)
         self.products = load_products()
@@ -233,7 +314,7 @@ class Validator:
 
     def check_method(self, method: Method, seen_ids: set[str]) -> None:
         data = method.data
-        where = method.source if method.single_file else f"{method.source} {data.get('id')}"
+        where = method.source
 
         for key in sorted(set(data) - METHOD_KEYS):
             self.error(where, f"unknown field {key!r}")
@@ -338,7 +419,7 @@ def render_skos(methods: list[Method]) -> str:
         "@prefix dcterms: <http://purl.org/dc/terms/> .",
         "",
         "# Generated by scripts/generate_construction_method_vocabulary.py from",
-        "# classification/abstract-construction-method-classification/methods/*.yaml. Do not edit.",
+        "# pragmaticBIM-reference/construction-methods/*.yaml. Do not edit.",
         "",
         ":scheme a skos:ConceptScheme ;",
         '  skos:prefLabel "Abstract construction methods"@en ;',
@@ -355,25 +436,25 @@ def render_skos(methods: list[Method]) -> str:
         '  skos:definition "How a product class is built on site: an ordered sequence of steps from site '
         "preconditions to a finished element. Each method names its primary product and the element it "
         'produces; step detail (states, checklists, tolerances, hold points, requirements) lives in the '
-        'method YAML."@en ;',
+        'pragmaticBIM Reference method YAML."@en ;',
         '  skos:definition "Wie eine Produktklasse vor Ort erstellt wird: eine geordnete Abfolge von '
         "Schritten von den Baustellenvoraussetzungen bis zum fertigen Bauteil. Jedes Verfahren nennt sein "
         "Hauptprodukt und das Bauteil, das es erzeugt; Schrittdetails (Zustände, Checklisten, Toleranzen, "
-        'Haltepunkte, Anforderungen) stehen im Verfahrens-YAML."@de ;',
+        'Haltepunkte, Anforderungen) stehen im Verfahrens-YAML der pragmaticBIM Reference."@de ;',
         '  skos:definition "Comment une classe de produit est réalisée sur chantier : une séquence ordonnée '
         "d'étapes des préconditions de chantier jusqu'à l'élément fini. Chaque procédé nomme son produit "
         "principal et l'élément qu'il produit ; le détail des étapes (états, listes de contrôle, tolérances, "
-        'points d\'arrêt, exigences) figure dans le YAML du procédé."@fr ;',
+        "points d'arrêt, exigences) figure dans le YAML du procédé de la Référence pragmaticBIM.\"@fr ;",
         '  skos:definition "Come una classe di prodotto viene realizzata in cantiere: una sequenza ordinata '
         "di fasi dalle precondizioni di cantiere fino all'elemento finito. Ogni metodo indica il prodotto "
         "principale e l'elemento che produce; i dettagli delle fasi (stati, checklist, tolleranze, punti di "
-        'fermo, requisiti) sono nel YAML del metodo."@it ;',
+        'fermo, requisiti) sono nel YAML del metodo della pragmaticBIM Reference."@it ;',
         '  skos:scopeNote "Methods exist only for active top-level product classes. Fallback (*-OTH), '
         'deprecated, and LCA layer concepts have no method."@en ;',
         '  skos:scopeNote "Verfahren gibt es nur für aktive Produktklassen der obersten Ebene. Sammel- '
         '(*-OTH), veraltete und Ökobilanz-Schichtkonzepte haben kein Verfahren."@de ;',
         '  skos:scopeNote "Les procédés n\'existent que pour les classes de produit actives de premier niveau. '
-        'Les concepts fourre-tout (*-OTH), obsolètes et de couches ACV n\'ont pas de procédé."@fr ;',
+        "Les concepts fourre-tout (*-OTH), obsolètes et de couches ACV n'ont pas de procédé.\"@fr ;",
         '  skos:scopeNote "I metodi esistono solo per classi di prodotto attive di primo livello. Concetti '
         'catchall (*-OTH), deprecati e di strati LCA non hanno metodo."@it ;',
         "  skos:hasTopConcept",
@@ -447,10 +528,12 @@ def render_product_mapping(methods: list[Method], products: dict[str, ProductCon
         ["cm:scheme"] + [f"{scheme_prefix(p)}:scheme" for p in sorted(used)],
         "Links each construction method to the product class it builds (skos:closeMatch). "
         "skos:relatedMatch lists further products a step adds. A product can have several method "
-        "variants. Generated by scripts/generate_construction_method_vocabulary.py.",
+        "variants. Source: pragmaticBIM Reference construction-methods/. Generated by "
+        "scripts/generate_construction_method_vocabulary.py.",
         "Verknüpft jedes Bauverfahren mit der Produktklasse, die es erstellt (skos:closeMatch). "
         "skos:relatedMatch nennt weitere Produkte, die ein Schritt einbringt. Ein Produkt kann mehrere "
-        "Verfahrensvarianten haben. Erzeugt durch scripts/generate_construction_method_vocabulary.py.",
+        "Verfahrensvarianten haben. Quelle: pragmaticBIM Reference construction-methods/. Erzeugt durch "
+        "scripts/generate_construction_method_vocabulary.py.",
     )
     return "\n".join(prefixes + [""] + header + [""] + rows) + "\n"
 
@@ -490,12 +573,13 @@ def render_element_mapping(methods: list[Method]) -> str:
         "Links each construction method to the pragmaticBIM reference elements it produces "
         "(pbs:resultElement) and to the further elements its steps add, such as drywall reinforcement "
         "or firestop seals (pbs:addsElement). Element IRIs resolve against the pragmaticBIM Reference. "
-        "Generated by scripts/generate_construction_method_vocabulary.py.",
+        "Source: pragmaticBIM Reference construction-methods/. Generated by "
+        "scripts/generate_construction_method_vocabulary.py.",
         "Verknüpft jedes Bauverfahren mit den pragmaticBIM-Referenzbauteilen, die es erzeugt "
         "(pbs:resultElement), und mit weiteren Bauteilen, die seine Schritte einbringen, etwa "
         "Trockenbauverstärkungen oder Brandschutzabschottungen (pbs:addsElement). Bauteil-IRIs werden "
-        "gegen die pragmaticBIM Reference aufgelöst. Erzeugt durch "
-        "scripts/generate_construction_method_vocabulary.py.",
+        "gegen die pragmaticBIM Reference aufgelöst. Quelle: pragmaticBIM Reference construction-methods/. "
+        "Erzeugt durch scripts/generate_construction_method_vocabulary.py.",
     )
     return "\n".join(prefixes + [""] + header + [""] + rows) + "\n"
 
@@ -508,8 +592,8 @@ def main() -> int:
     validator = Validator()
     methods, load_errors = load_methods()
     validator.errors.extend(load_errors)
-    if not methods:
-        print(f"No method YAML found in {METHODS}", file=sys.stderr)
+    if not methods and not validator.errors:
+        print(f"No method YAML found in reference construction-methods/ (set {REFERENCE_ENV})", file=sys.stderr)
         return 1
     seen: set[str] = set()
     for method in methods:
