@@ -1,0 +1,35 @@
+@prefix jtp: <https://pragmaticbim.ch/c/joint-product/> .
+@prefix kbobbm: <https://example.org/ch/kbob/ecobilans/baumat/2009-1-2022/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+map:joint-products-to-kbob-ecobilans a dcterms:Dataset ;
+  dcterms:title "Abstract joint products to KBOB ecobilans mapping"@en ;
+  dcterms:title "Mapping abstrakter Anschlussprodukte nach KBOB Ökobilanz"@de ;
+  dcterms:references jtp:scheme, kbobbm:scheme ;
+  dcterms:issued "2026-12-08" ;
+  dcterms:description "Maps abstract joint products to KBOB ecobilans rows of possible substances. All links are skos:relatedMatch, because a joint product class does not fix the substance; choose the row once the product is known. No row is linked for JTP-AIRTIGHT-TAPE, JTP-WEATHER-TAPE, JTP-DECOUPLING-STRIP, JTP-SCREW, JTP-ANCHOR, JTP-OTH."@en ;
+  dcterms:description "Ordnet abstrakte Anschlussprodukte KBOB-Ökobilanz-Zeilen möglicher Substanzen zu. Alle Verknüpfungen sind skos:relatedMatch, weil die Anschlussproduktklasse die Substanz nicht festlegt; die Zeile wird gewählt, sobald das Produkt bekannt ist. Keine Zeile verknüpft für JTP-AIRTIGHT-TAPE, JTP-WEATHER-TAPE, JTP-DECOUPLING-STRIP, JTP-SCREW, JTP-ANCHOR, JTP-OTH."@de .
+
+jtp:JTP-JOINT-FOAM skos:relatedMatch kbobbm:10_006 .
+
+jtp:JTP-JOINT-WOOL skos:relatedMatch kbobbm:10_001, kbobbm:10_008, kbobbm:10_016 .
+
+jtp:JTP-INSULATION-PIECE skos:relatedMatch kbobbm:10_004, kbobbm:10_005, kbobbm:10_008 .
+
+jtp:JTP-SUPPORT-BLOCK skos:relatedMatch kbobbm:07_008, kbobbm:13_003 .
+
+jtp:JTP-WATERPROOFING-STRIP skos:relatedMatch kbobbm:09_003, kbobbm:09_004, kbobbm:09_005 .
+
+jtp:JTP-SEALANT skos:relatedMatch kbobbm:08_003, kbobbm:08_004, kbobbm:08_005 .
+
+jtp:JTP-METAL-SILL skos:relatedMatch kbobbm:06_001, kbobbm:06_004, kbobbm:06_011, kbobbm:06_013 .
+
+jtp:JTP-METAL-COPING skos:relatedMatch kbobbm:06_001, kbobbm:06_004, kbobbm:06_011, kbobbm:06_013 .
+
+jtp:JTP-WINDOW-BOARD skos:relatedMatch kbobbm:07_001, kbobbm:07_012, kbobbm:07_016 .
+
+jtp:JTP-REVEAL-LINING skos:relatedMatch kbobbm:03_007, kbobbm:03_008 .
+
+jtp:JTP-MORTAR-BED skos:relatedMatch kbobbm:04_008 .

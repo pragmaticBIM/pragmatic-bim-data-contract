@@ -41,6 +41,7 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | [Abstract beam products](beam-product.md) | `abstract-member-product-classification/beam-products.skos.ttl` |
 | [Abstract stair products](stair-product.md) | `abstract-member-product-classification/stair-products.skos.ttl` |
 | [Abstract railing products](railing-product.md) | `abstract-member-product-classification/railing-products.skos.ttl` |
+| [Abstract joint products](joint-product.md) | `abstract-joint-product-classification/joint-products.skos.ttl` |
 | [Abstract MEP unit products](mep-unit-product.md) | `abstract-mep-product-classification/mep-unit-products.skos.ttl` |
 | [Abstract MEP terminal products](mep-terminal-product.md) | `abstract-mep-product-classification/mep-terminal-products.skos.ttl` |
 | [Abstract person relationship types](person-relationship-type.md) | `abstract-person-relationship-classification/person-relationship-type.skos.ttl` |
@@ -101,6 +102,8 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | [Abstract separator products to DIN 276 mapping](mapping-separator-products-to-din276.md) | `mapping/abstract-separator-products-to-din276.mapping.ttl` |
 | [Abstract separator products to ÖNORM B 1801 mapping](mapping-separator-products-to-onorm-b1801.md) | `mapping/abstract-separator-products-to-onorm-b1801.mapping.ttl` |
 | [Abstract connector products to material mapping](mapping-connector-products-to-material.md) | `mapping/abstract-connector-products-to-material.mapping.ttl` |
+| [Joint products to material mapping](mapping-joint-products-to-material.md) | `mapping/abstract-joint-products-to-material.mapping.ttl` |
+| [Joint products to KBOB ecobilans mapping](mapping-joint-products-to-kbob-ecobilans.md) | `mapping/abstract-joint-products-to-kbob-ecobilans.mapping.ttl` |
 | [Abstract connector products to BKP mapping](mapping-connector-products-to-bkp.md) | `mapping/abstract-connector-products-to-bkp.mapping.ttl` |
 | [Abstract connector products to DIN 276 mapping](mapping-connector-products-to-din276.md) | `mapping/abstract-connector-products-to-din276.mapping.ttl` |
 | [Abstract connector products to ÖNORM B 1801 mapping](mapping-connector-products-to-onorm-b1801.md) | `mapping/abstract-connector-products-to-onorm-b1801.mapping.ttl` |

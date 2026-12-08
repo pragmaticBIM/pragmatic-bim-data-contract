@@ -1,0 +1,226 @@
+@prefix : <https://pragmaticbim.ch/c/joint-product/> .
+@prefix kbobbm: <https://example.org/ch/kbob/ecobilans/baumat/2009-1-2022/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+:scheme a skos:ConceptScheme ;
+  skos:prefLabel "Abstract joint products"@en ;
+  skos:prefLabel "Abstrakte Anschlussprodukte"@de ;
+  dcterms:title "Abstract joint products"@en ;
+  dcterms:title "Abstrakte Anschlussprodukte"@de ;
+  dcterms:identifier "AbstractJointProduct" ;
+  dcterms:creator "abstract" ;
+  dcterms:issued "2026-12-08" ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:source <https://github.com/pragmaticBIM/pragmatic-bim-data-contract> ;
+  dcterms:references map:joint-products-to-material, map:joint-products-to-kbob-ecobilans, kbobbm:scheme ;
+  skos:definition "Product types used where two building elements meet: joint fillings, tapes, sealants, flashings, linings, and fixings. They belong to the junction and are not a layer of one of the elements."@en ;
+  skos:definition "Produkttypen, die dort eingesetzt werden, wo zwei Bauteile aufeinandertreffen: Fugenfüllungen, Bänder, Dichtstoffe, Abdeckungen, Bekleidungen und Befestigungen. Sie gehören zum Anschluss und sind keine Schicht eines der Bauteile."@de ;
+  skos:scopeNote "A layer that continues from an element into the junction keeps the class of that element, for example the roof membrane (RCP-FLAT-BITUMEN-MEM). The class says what a product does; performance values stay in the project requirements. The scheme starts with the parts used in the construction details of the pragmaticBIM Reference."@en ;
+  skos:scopeNote "Eine Schicht, die von einem Bauteil in den Anschluss weiterläuft, behält die Klasse dieses Bauteils, zum Beispiel die Dachabdichtung (RCP-FLAT-BITUMEN-MEM). Die Klasse beschreibt die Aufgabe des Produkts; Leistungswerte bleiben in den Projektanforderungen. Das Schema beginnt mit den Teilen aus den Konstruktionsdetails der pragmaticBIM Referenz."@de ;
+  skos:hasTopConcept
+    :JTP-JOINT-FOAM,
+    :JTP-JOINT-WOOL,
+    :JTP-INSULATION-PIECE,
+    :JTP-SUPPORT-BLOCK,
+    :JTP-WATERPROOFING-STRIP,
+    :JTP-AIRTIGHT-TAPE,
+    :JTP-WEATHER-TAPE,
+    :JTP-SEALANT,
+    :JTP-DECOUPLING-STRIP,
+    :JTP-METAL-SILL,
+    :JTP-METAL-COPING,
+    :JTP-WINDOW-BOARD,
+    :JTP-REVEAL-LINING,
+    :JTP-MORTAR-BED,
+    :JTP-SCREW,
+    :JTP-ANCHOR,
+    :JTP-OTH .
+
+:JTP-JOINT-FOAM a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-JOINT-FOAM" ;
+  skos:prefLabel "Joint foam"@en ;
+  skos:prefLabel "Fugenschaum"@de ;
+  skos:definition "In-place polyurethane or similar foam filling the gap between two elements."@en ;
+  skos:definition "Ortschaum aus Polyurethan oder Ähnlichem, der die Fuge zwischen zwei Bauteilen füllt."@de ;
+  dcterms:subject "IfcCovering" ;
+  dcterms:identifier "joint-foam" .
+
+:JTP-JOINT-WOOL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-JOINT-WOOL" ;
+  skos:prefLabel "Joint insulation wool"@en ;
+  skos:prefLabel "Fugendämmstoff aus Wolle"@de ;
+  skos:definition "Mineral or natural fibre wool packed into the gap between two elements."@en ;
+  skos:definition "Mineral- oder Naturfaserwolle, in die Fuge zwischen zwei Bauteilen gestopft."@de ;
+  dcterms:subject "IfcCovering" ;
+  dcterms:identifier "joint-wool" .
+
+:JTP-INSULATION-PIECE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-INSULATION-PIECE" ;
+  skos:prefLabel "Shaped insulation piece"@en ;
+  skos:prefLabel "Dämmpassstück"@de ;
+  skos:definition "Insulation cut or shaped for a junction, such as a sloped wedge under a sill or coping."@en ;
+  skos:definition "Für einen Anschluss zugeschnittener Dämmstoff, zum Beispiel ein Gefällekeil unter Fensterbank oder Attikaabdeckung."@de ;
+  dcterms:subject "IfcCovering" ;
+  dcterms:identifier "insulation-piece" .
+
+:JTP-SUPPORT-BLOCK a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-SUPPORT-BLOCK" ;
+  skos:prefLabel "Load-bearing block"@en ;
+  skos:prefLabel "Tragklotz"@de ;
+  skos:definition "Block that carries the weight of a window, door, or facade part into the structure."@en ;
+  skos:definition "Klotz, der das Gewicht von Fenster, Tür oder Fassadenteil in das Tragwerk abträgt."@de ;
+  dcterms:subject "IfcDiscreteAccessory" ;
+  dcterms:identifier "support-block" .
+
+:JTP-WATERPROOFING-STRIP a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-WATERPROOFING-STRIP" ;
+  skos:prefLabel "Junction waterproofing strip"@en ;
+  skos:prefLabel "Anschlussabdichtung"@de ;
+  skos:definition "Membrane strip that takes the waterproofing across a junction, such as under a sill or at an upstand."@en ;
+  skos:definition "Bahnenstreifen, der die Abdichtung über einen Anschluss führt, zum Beispiel unter einer Fensterbank oder an einer Aufbordung."@de ;
+  dcterms:subject "IfcCovering" ;
+  dcterms:identifier "waterproofing-strip" .
+
+:JTP-AIRTIGHT-TAPE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-AIRTIGHT-TAPE" ;
+  skos:prefLabel "Airtight tape"@en ;
+  skos:prefLabel "Luftdichtes Anschlussband"@de ;
+  skos:definition "Tape or strip on the room side that joins the airtight layers of two elements."@en ;
+  skos:definition "Band auf der Raumseite, das die Luftdichtheitsebenen zweier Bauteile verbindet."@de ;
+  dcterms:subject "IfcFastener" ;
+  dcterms:identifier "airtight-tape" .
+
+:JTP-WEATHER-TAPE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-WEATHER-TAPE" ;
+  skos:prefLabel "Windtight and rain-resistant tape"@en ;
+  skos:prefLabel "Wind- und schlagregendichtes Anschlussband"@de ;
+  skos:definition "Tape or strip on the outer side that closes a joint against wind and driving rain."@en ;
+  skos:definition "Band auf der Aussenseite, das eine Fuge gegen Wind und Schlagregen schliesst."@de ;
+  dcterms:subject "IfcFastener" ;
+  dcterms:identifier "weather-tape" .
+
+:JTP-SEALANT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-SEALANT" ;
+  skos:prefLabel "Joint sealant"@en ;
+  skos:prefLabel "Fugendichtstoff"@de ;
+  skos:definition "Elastic or plastic compound gunned into a joint, such as silicone, acrylic, or polysulfide."@en ;
+  skos:definition "Elastische oder plastische Masse, in eine Fuge gespritzt, zum Beispiel Silikon, Acryl oder Polysulfid."@de ;
+  dcterms:subject "IfcFastener" ;
+  dcterms:identifier "sealant" .
+
+:JTP-DECOUPLING-STRIP a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-DECOUPLING-STRIP" ;
+  skos:prefLabel "Decoupling strip"@en ;
+  skos:prefLabel "Entkopplungsstreifen"@de ;
+  skos:definition "Resilient strip between two elements that limits sound transmission and takes up tolerances."@en ;
+  skos:definition "Elastischer Streifen zwischen zwei Bauteilen, der die Schallübertragung begrenzt und Toleranzen aufnimmt."@de ;
+  dcterms:subject "IfcDiscreteAccessory" ;
+  dcterms:identifier "decoupling-strip" .
+
+:JTP-METAL-SILL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-METAL-SILL" ;
+  skos:prefLabel "External metal sill"@en ;
+  skos:prefLabel "Aussenfensterbank aus Metall"@de ;
+  skos:definition "Folded or extruded metal sill that drains water away from the window."@en ;
+  skos:definition "Gekantete oder stranggepresste Metallfensterbank, die Wasser vom Fenster ableitet."@de ;
+  dcterms:subject "IfcCovering" ;
+  dcterms:identifier "metal-sill" .
+
+:JTP-METAL-COPING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-METAL-COPING" ;
+  skos:prefLabel "Metal coping"@en ;
+  skos:prefLabel "Mauerabdeckung aus Metall"@de ;
+  skos:definition "Folded sheet metal covering the top of a parapet or free-standing wall."@en ;
+  skos:definition "Gekantetes Blech, das die Krone einer Attika oder freistehenden Wand abdeckt."@de ;
+  dcterms:subject "IfcCovering" ;
+  dcterms:identifier "metal-coping" .
+
+:JTP-WINDOW-BOARD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-WINDOW-BOARD" ;
+  skos:prefLabel "Interior window board"@en ;
+  skos:prefLabel "Fensterbrett innen"@de ;
+  skos:definition "Board or slab covering the interior sill of a window."@en ;
+  skos:definition "Brett oder Platte als innere Abdeckung der Fensterbrüstung."@de ;
+  dcterms:subject "IfcCovering" ;
+  dcterms:identifier "window-board" .
+
+:JTP-REVEAL-LINING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-REVEAL-LINING" ;
+  skos:prefLabel "Interior reveal lining"@en ;
+  skos:prefLabel "Leibungsbekleidung innen"@de ;
+  skos:definition "Board lining the interior reveal of a window or door opening."@en ;
+  skos:definition "Platte als innere Bekleidung der Leibung einer Fenster- oder Türöffnung."@de ;
+  dcterms:subject "IfcCovering" ;
+  dcterms:identifier "reveal-lining" .
+
+:JTP-MORTAR-BED a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-MORTAR-BED" ;
+  skos:prefLabel "Mortar bed"@en ;
+  skos:prefLabel "Mörtelbett"@de ;
+  skos:definition "Mortar that beds or levels a part at a junction."@en ;
+  skos:definition "Mörtel, der ein Teil an einem Anschluss auflagert oder ausgleicht."@de ;
+  dcterms:subject "IfcFastener" ;
+  dcterms:identifier "mortar-bed" .
+
+:JTP-SCREW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-SCREW" ;
+  skos:prefLabel "Screw"@en ;
+  skos:prefLabel "Schraube"@de ;
+  skos:definition "Screw that fixes one element to another without a separate anchor."@en ;
+  skos:definition "Schraube, die ein Bauteil ohne separaten Dübel an einem anderen befestigt."@de ;
+  dcterms:subject "IfcMechanicalFastener" ;
+  dcterms:identifier "screw" .
+
+:JTP-ANCHOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-ANCHOR" ;
+  skos:prefLabel "Anchor"@en ;
+  skos:prefLabel "Dübel und Anker"@de ;
+  skos:definition "Plastic plug with screw, or metal or bonded anchor, fixing an element to concrete or masonry."@en ;
+  skos:definition "Kunststoffdübel mit Schraube, Metall- oder Verbundanker zur Befestigung an Beton oder Mauerwerk."@de ;
+  dcterms:subject "IfcMechanicalFastener" ;
+  dcterms:identifier "anchor" .
+
+:JTP-OTH a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "JTP-OTH" ;
+  skos:prefLabel "Other or unknown joint product"@en ;
+  skos:prefLabel "Anderes oder unbekanntes Anschlussprodukt"@de ;
+  skos:definition "Joint product that is not covered by the other classes or not yet decided."@en ;
+  skos:definition "Anschlussprodukt, das von den anderen Klassen nicht abgedeckt oder noch nicht bestimmt ist."@de ;
+  dcterms:subject "IfcDiscreteAccessory" ;
+  dcterms:identifier "joint-other" .
