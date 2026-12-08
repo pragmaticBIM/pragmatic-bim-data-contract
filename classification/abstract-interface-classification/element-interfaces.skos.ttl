@@ -1,0 +1,2040 @@
+@prefix : <https://pragmaticbim.ch/c/element-interface/> .
+@prefix ifn: <https://pragmaticbim.ch/c/interface-function/> .
+@prefix pbs: <https://schema.pragmaticbim.ch/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:scheme a skos:ConceptScheme ;
+  skos:prefLabel "Element interfaces and detail types"@en ;
+  skos:prefLabel "Bauteilschnittstellen und Detailtypen"@de ;
+  dcterms:title "Element interfaces and detail types"@en ;
+  dcterms:title "Bauteilschnittstellen und Detailtypen"@de ;
+  dcterms:identifier "ElementInterface" ;
+  dcterms:creator "abstract.foundation" ;
+  dcterms:issued "2026-12-08"^^xsd:date ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:source <https://github.com/pragmaticBIM/pragmatic-bim-data-contract> ;
+  dcterms:references map:element-interfaces-to-elementplan-elements, ifn:scheme ;
+  skos:definition "Interfaces between building elements and the detail types needed at them. An interface (IF-*) is a pair of Elementplan elements that meet. A detail type (DT-*) is one position or condition at that interface."@en ;
+  skos:definition "Schnittstellen zwischen Bauteilen und die dort nötigen Detailtypen. Eine Schnittstelle (IF-*) ist ein Paar von Elementplan-Bauteilen, die aufeinandertreffen. Ein Detailtyp (DT-*) ist eine Lage oder Bedingung an dieser Schnittstelle."@de ;
+  skos:scopeNote "The pair is unordered; its code lists the elements in Elementplan order. Products are not part of the code: a project detail combines a detail type with the product classes of the elements. Where the host elements meet, the detail belongs to the host pair and coverings are involved elements."@en ;
+  skos:scopeNote "Das Paar ist ungerichtet; der Code nennt die Bauteile in der Reihenfolge des Elementplans. Produkte sind nicht Teil des Codes: Ein Projektdetail kombiniert einen Detailtyp mit den Produktklassen der Bauteile. Wo die tragenden oder trennenden Bauteile aufeinandertreffen, gehört das Detail zu deren Paar; Bekleidungen sind beteiligte Bauteile."@de ;
+  skos:hasTopConcept
+    :IF-WALL-EXT-X-WALL-EXT,
+    :IF-WALL-EXT-X-WALL-INT-LB,
+    :IF-WALL-EXT-X-WALL-INT,
+    :IF-WALL-EXT-X-WALL-CLAD-EXT,
+    :IF-WALL-EXT-X-FLOOR-COV,
+    :IF-WALL-EXT-X-CEILING,
+    :IF-WALL-EXT-X-SLAB-BASE,
+    :IF-WALL-EXT-X-SLAB-FLOOR,
+    :IF-WALL-EXT-X-SLAB-BALCONY,
+    :IF-WALL-EXT-X-ROOF-FLAT,
+    :IF-WALL-EXT-X-ROOF-PITCH,
+    :IF-WALL-EXT-X-FOOTING,
+    :IF-WALL-EXT-X-COLUMN,
+    :IF-WALL-EXT-X-BEAM,
+    :IF-WALL-EXT-X-RAILING,
+    :IF-WALL-EXT-X-WINDOW,
+    :IF-WALL-EXT-X-DOOR,
+    :IF-WALL-INT-LB-X-WALL-INT-LB,
+    :IF-WALL-INT-LB-X-WALL-INT,
+    :IF-WALL-INT-LB-X-FLOOR-COV,
+    :IF-WALL-INT-LB-X-CEILING,
+    :IF-WALL-INT-LB-X-SLAB-BASE,
+    :IF-WALL-INT-LB-X-SLAB-FLOOR,
+    :IF-WALL-INT-LB-X-ROOF-FLAT,
+    :IF-WALL-INT-LB-X-ROOF-PITCH,
+    :IF-WALL-INT-LB-X-BEAM,
+    :IF-WALL-INT-LB-X-STAIR,
+    :IF-WALL-INT-LB-X-WINDOW,
+    :IF-WALL-INT-LB-X-DOOR,
+    :IF-WALL-INT-X-WALL-INT,
+    :IF-WALL-INT-X-FLOOR-COV,
+    :IF-WALL-INT-X-CEILING,
+    :IF-WALL-INT-X-SLAB-BASE,
+    :IF-WALL-INT-X-SLAB-FLOOR,
+    :IF-WALL-INT-X-ROOF-FLAT,
+    :IF-WALL-INT-X-ROOF-PITCH,
+    :IF-WALL-INT-X-WINDOW,
+    :IF-WALL-INT-X-DOOR,
+    :IF-WALL-CLAD-EXT-X-WALL-CLAD-EXT,
+    :IF-WALL-CLAD-X-FLOOR-COV,
+    :IF-FLOOR-COV-X-FLOOR-COV,
+    :IF-FLOOR-COV-X-DOOR,
+    :IF-CEILING-X-CEILING,
+    :IF-SLAB-BASE-X-SLAB-BASE,
+    :IF-SLAB-BASE-X-FOOTING,
+    :IF-SLAB-BASE-X-COLUMN,
+    :IF-SLAB-BASE-X-STAIR,
+    :IF-SLAB-BASE-X-WINDOW,
+    :IF-SLAB-BASE-X-DOOR,
+    :IF-SLAB-FLOOR-X-SLAB-FLOOR,
+    :IF-SLAB-FLOOR-X-SLAB-BALCONY,
+    :IF-SLAB-FLOOR-X-COLUMN,
+    :IF-SLAB-FLOOR-X-BEAM,
+    :IF-SLAB-FLOOR-X-STAIR,
+    :IF-SLAB-FLOOR-X-RAILING,
+    :IF-SLAB-FLOOR-X-WINDOW,
+    :IF-SLAB-FLOOR-X-DOOR,
+    :IF-SLAB-BALCONY-X-RAILING,
+    :IF-ROOF-FLAT-X-ROOF-FLAT,
+    :IF-ROOF-FLAT-X-ROOF-PITCH,
+    :IF-ROOF-FLAT-X-ROOF-DRAIN,
+    :IF-ROOF-FLAT-X-RAILING,
+    :IF-ROOF-FLAT-X-WINDOW,
+    :IF-ROOF-FLAT-X-DOOR,
+    :IF-ROOF-PITCH-X-ROOF-PITCH,
+    :IF-ROOF-PITCH-X-WINDOW,
+    :IF-FOOTING-X-COLUMN,
+    :IF-COLUMN-X-BEAM,
+    :IF-BEAM-X-BEAM,
+    :IF-STAIR-X-RAILING .
+
+:IF-WALL-EXT-X-WALL-EXT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-WALL-EXT" ;
+  skos:prefLabel "Exterior wall / Exterior wall"@en ;
+  skos:prefLabel "Aussenwand / Aussenwand"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-WALL-EXT."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-WALL-EXT."@de ;
+  skos:narrower :DT-WALL-EXT-X-WALL-EXT-CORNER-EXTERNAL, :DT-WALL-EXT-X-WALL-EXT-CORNER-INTERNAL, :DT-WALL-EXT-X-WALL-EXT-MOVEMENT-JOINT, :DT-WALL-EXT-X-WALL-EXT-TRANSITION ;
+  dcterms:identifier "IF-WALL-EXT-X-WALL-EXT" .
+
+:DT-WALL-EXT-X-WALL-EXT-CORNER-EXTERNAL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WALL-EXT ;
+  skos:notation "DT-WALL-EXT-X-WALL-EXT-CORNER-EXTERNAL" ;
+  skos:prefLabel "Facade external corner"@en ;
+  skos:prefLabel "Fassade Aussenecke"@de ;
+  skos:definition "Two exterior walls meet at a corner projecting outwards."@en ;
+  skos:definition "Zwei Aussenwände treffen an einer nach aussen vorspringenden Ecke zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-EXT-CORNER-EXTERNAL" .
+
+:DT-WALL-EXT-X-WALL-EXT-CORNER-INTERNAL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WALL-EXT ;
+  skos:notation "DT-WALL-EXT-X-WALL-EXT-CORNER-INTERNAL" ;
+  skos:prefLabel "Facade internal corner"@en ;
+  skos:prefLabel "Fassade Innenecke"@de ;
+  skos:definition "Two exterior walls meet at a corner recessed into the building."@en ;
+  skos:definition "Zwei Aussenwände treffen an einer zurückspringenden Ecke zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-EXT-CORNER-INTERNAL" .
+
+:DT-WALL-EXT-X-WALL-EXT-MOVEMENT-JOINT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WALL-EXT ;
+  skos:notation "DT-WALL-EXT-X-WALL-EXT-MOVEMENT-JOINT" ;
+  skos:prefLabel "Facade movement joint"@en ;
+  skos:prefLabel "Fassade Dilatationsfuge"@de ;
+  skos:definition "Vertical joint separating two exterior wall sections so they can move independently."@en ;
+  skos:definition "Vertikale Fuge, die zwei Aussenwandabschnitte trennt, damit sie sich unabhängig bewegen können."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER, ifn:IFN-FIRE, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-EXT-MOVEMENT-JOINT" .
+
+:DT-WALL-EXT-X-WALL-EXT-TRANSITION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WALL-EXT ;
+  skos:notation "DT-WALL-EXT-X-WALL-EXT-TRANSITION" ;
+  skos:prefLabel "Change of exterior wall construction"@en ;
+  skos:prefLabel "Wechsel der Aussenwandkonstruktion"@de ;
+  skos:definition "Two exterior walls of different construction meet in the same plane, side by side or one above the other."@en ;
+  skos:definition "Zwei Aussenwände unterschiedlicher Konstruktion treffen in derselben Ebene neben- oder übereinander zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-EXT-TRANSITION" .
+
+:IF-WALL-EXT-X-WALL-INT-LB a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-WALL-INT-LB" ;
+  skos:prefLabel "Exterior wall / Load-bearing interior wall"@en ;
+  skos:prefLabel "Aussenwand / Tragende Innenwand"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-WALL-INT-LB."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-WALL-INT-LB."@de ;
+  skos:narrower :DT-WALL-EXT-X-WALL-INT-LB-TEE ;
+  dcterms:identifier "IF-WALL-EXT-X-WALL-INT-LB" .
+
+:DT-WALL-EXT-X-WALL-INT-LB-TEE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WALL-INT-LB ;
+  skos:notation "DT-WALL-EXT-X-WALL-INT-LB-TEE" ;
+  skos:prefLabel "Load-bearing interior wall to facade"@en ;
+  skos:prefLabel "Tragende Innenwand an Fassade"@de ;
+  skos:definition "A load-bearing interior wall ends at the inner side of the exterior wall."@en ;
+  skos:definition "Eine tragende Innenwand endet an der Innenseite der Aussenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-INT-LB-TEE" .
+
+:IF-WALL-EXT-X-WALL-INT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-WALL-INT" ;
+  skos:prefLabel "Exterior wall / Non-load-bearing interior wall"@en ;
+  skos:prefLabel "Aussenwand / Nichttragende Innenwand"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-WALL-INT."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-WALL-INT."@de ;
+  skos:narrower :DT-WALL-EXT-X-WALL-INT-TEE ;
+  dcterms:identifier "IF-WALL-EXT-X-WALL-INT" .
+
+:DT-WALL-EXT-X-WALL-INT-TEE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WALL-INT ;
+  skos:notation "DT-WALL-EXT-X-WALL-INT-TEE" ;
+  skos:prefLabel "Partition to facade"@en ;
+  skos:prefLabel "Nichttragende Innenwand an Fassade"@de ;
+  skos:definition "A non-load-bearing interior wall ends at the inner side of the exterior wall, including at a facade mullion."@en ;
+  skos:definition "Eine nichttragende Innenwand endet an der Innenseite der Aussenwand, auch an einem Fassadenpfosten."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-AIRTIGHT, ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-INT-TEE" .
+
+:IF-WALL-EXT-X-WALL-CLAD-EXT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-WALL-CLAD-EXT" ;
+  skos:prefLabel "Exterior wall / Facade cladding"@en ;
+  skos:prefLabel "Aussenwand / Fassadenbekleidung"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-WALL-CLAD-EXT."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-WALL-CLAD-EXT."@de ;
+  skos:narrower :DT-WALL-EXT-X-WALL-CLAD-EXT-FIELD, :DT-WALL-EXT-X-WALL-CLAD-EXT-LOWER-EDGE, :DT-WALL-EXT-X-WALL-CLAD-EXT-CAVITY-BARRIER, :DT-WALL-EXT-X-WALL-CLAD-EXT-ATTACHMENT ;
+  dcterms:identifier "IF-WALL-EXT-X-WALL-CLAD-EXT" .
+
+:DT-WALL-EXT-X-WALL-CLAD-EXT-FIELD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WALL-CLAD-EXT ;
+  skos:notation "DT-WALL-EXT-X-WALL-CLAD-EXT-FIELD" ;
+  skos:prefLabel "Cladding build-up and fixing"@en ;
+  skos:prefLabel "Bekleidungsaufbau und Befestigung"@de ;
+  skos:definition "Regular build-up of the facade cladding on the exterior wall, with insulation and fixing."@en ;
+  skos:definition "Regelaufbau der Fassadenbekleidung auf der Aussenwand mit Dämmung und Befestigung."@de ;
+  pbs:interfaceGeometry "surface" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-WATER, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-CLAD-EXT-FIELD" .
+
+:DT-WALL-EXT-X-WALL-CLAD-EXT-LOWER-EDGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WALL-CLAD-EXT ;
+  skos:notation "DT-WALL-EXT-X-WALL-CLAD-EXT-LOWER-EDGE" ;
+  skos:prefLabel "Cladding lower edge"@en ;
+  skos:prefLabel "Unterer Abschluss Bekleidung"@de ;
+  skos:definition "The cladding ends at the bottom while the exterior wall continues, including the air inlet of a ventilated cavity."@en ;
+  skos:definition "Die Bekleidung endet unten, während die Aussenwand weiterläuft, inklusive Zuluftöffnung bei Hinterlüftung."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-THERMAL, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-CLAD-EXT-LOWER-EDGE" .
+
+:DT-WALL-EXT-X-WALL-CLAD-EXT-CAVITY-BARRIER a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WALL-CLAD-EXT ;
+  skos:notation "DT-WALL-EXT-X-WALL-CLAD-EXT-CAVITY-BARRIER" ;
+  skos:prefLabel "Cavity fire barrier"@en ;
+  skos:prefLabel "Brandriegel in der Fassade"@de ;
+  skos:definition "Barrier in the insulation or ventilated cavity that limits fire spread across the facade."@en ;
+  skos:definition "Riegel in der Dämmung oder Hinterlüftung, der die Brandausbreitung über die Fassade begrenzt."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-CLAD-EXT-CAVITY-BARRIER" .
+
+:DT-WALL-EXT-X-WALL-CLAD-EXT-ATTACHMENT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WALL-CLAD-EXT ;
+  skos:notation "DT-WALL-EXT-X-WALL-CLAD-EXT-ATTACHMENT" ;
+  skos:prefLabel "Attachment through the cladding"@en ;
+  skos:prefLabel "Befestigung durch die Bekleidung"@de ;
+  skos:definition "An external attachment is fixed to the exterior wall through cladding and insulation."@en ;
+  skos:definition "Ein aussenliegendes Anbauteil ist durch Bekleidung und Dämmung an der Aussenwand befestigt."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-CLAD-EXT-ATTACHMENT" .
+
+:IF-WALL-EXT-X-FLOOR-COV a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-FLOOR-COV" ;
+  skos:prefLabel "Exterior wall / Floor build-up"@en ;
+  skos:prefLabel "Aussenwand / Bodenaufbau"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-FLOOR-COV."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-FLOOR-COV."@de ;
+  skos:narrower :DT-WALL-EXT-X-FLOOR-COV-EDGE ;
+  dcterms:identifier "IF-WALL-EXT-X-FLOOR-COV" .
+
+:DT-WALL-EXT-X-FLOOR-COV-EDGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-FLOOR-COV ;
+  skos:notation "DT-WALL-EXT-X-FLOOR-COV-EDGE" ;
+  skos:prefLabel "Floor build-up to facade"@en ;
+  skos:prefLabel "Bodenaufbau an Fassade"@de ;
+  skos:definition "The floor build-up ends at the inner side of the exterior wall with an edge strip."@en ;
+  skos:definition "Der Bodenaufbau endet mit Randdämmstreifen an der Innenseite der Aussenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-FLOOR-COV-EDGE" .
+
+:IF-WALL-EXT-X-CEILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-CEILING" ;
+  skos:prefLabel "Exterior wall / Suspended ceiling"@en ;
+  skos:prefLabel "Aussenwand / Abhangdecke"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-CEILING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-CEILING."@de ;
+  skos:narrower :DT-WALL-EXT-X-CEILING-EDGE ;
+  dcterms:identifier "IF-WALL-EXT-X-CEILING" .
+
+:DT-WALL-EXT-X-CEILING-EDGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-CEILING ;
+  skos:notation "DT-WALL-EXT-X-CEILING-EDGE" ;
+  skos:prefLabel "Ceiling to facade"@en ;
+  skos:prefLabel "Decke an Fassade"@de ;
+  skos:definition "The suspended ceiling ends at the inner side of the exterior wall."@en ;
+  skos:definition "Die abgehängte Decke endet an der Innenseite der Aussenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-CEILING-EDGE" .
+
+:IF-WALL-EXT-X-SLAB-BASE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-SLAB-BASE" ;
+  skos:prefLabel "Exterior wall / Base slab"@en ;
+  skos:prefLabel "Aussenwand / Bodenplatte"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-SLAB-BASE."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-SLAB-BASE."@de ;
+  skos:narrower :DT-WALL-EXT-X-SLAB-BASE-PLINTH, :DT-WALL-EXT-X-SLAB-BASE-BELOW-GROUND ;
+  dcterms:identifier "IF-WALL-EXT-X-SLAB-BASE" .
+
+:DT-WALL-EXT-X-SLAB-BASE-PLINTH a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-SLAB-BASE ;
+  skos:notation "DT-WALL-EXT-X-SLAB-BASE-PLINTH" ;
+  skos:prefLabel "Facade plinth"@en ;
+  skos:prefLabel "Fassadensockel"@de ;
+  skos:definition "The exterior wall stands on the base slab at ground level."@en ;
+  skos:definition "Die Aussenwand steht auf Terrainhöhe auf der Bodenplatte."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-SLAB-BASE-PLINTH" .
+
+:DT-WALL-EXT-X-SLAB-BASE-BELOW-GROUND a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-SLAB-BASE ;
+  skos:notation "DT-WALL-EXT-X-SLAB-BASE-BELOW-GROUND" ;
+  skos:prefLabel "Basement wall foot"@en ;
+  skos:prefLabel "Wandfuss im Erdreich"@de ;
+  skos:definition "The exterior wall stands on the base slab below ground level."@en ;
+  skos:definition "Die Aussenwand steht unter Terrain auf der Bodenplatte."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-SLAB-BASE-BELOW-GROUND" .
+
+:IF-WALL-EXT-X-SLAB-FLOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-SLAB-FLOOR" ;
+  skos:prefLabel "Exterior wall / Floor slab"@en ;
+  skos:prefLabel "Aussenwand / Geschossdecke"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-SLAB-FLOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-SLAB-FLOOR."@de ;
+  skos:narrower :DT-WALL-EXT-X-SLAB-FLOOR-BEARING, :DT-WALL-EXT-X-SLAB-FLOOR-SLAB-EDGE, :DT-WALL-EXT-X-SLAB-FLOOR-OVERHANG ;
+  dcterms:identifier "IF-WALL-EXT-X-SLAB-FLOOR" .
+
+:DT-WALL-EXT-X-SLAB-FLOOR-BEARING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-SLAB-FLOOR ;
+  skos:notation "DT-WALL-EXT-X-SLAB-FLOOR-BEARING" ;
+  skos:prefLabel "Floor slab bearing on facade"@en ;
+  skos:prefLabel "Deckenauflager Aussenwand"@de ;
+  skos:definition "The floor slab bears on the load-bearing exterior wall."@en ;
+  skos:definition "Die Geschossdecke liegt auf der tragenden Aussenwand auf."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-EXT-X-SLAB-FLOOR-BEARING" .
+
+:DT-WALL-EXT-X-SLAB-FLOOR-SLAB-EDGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-SLAB-FLOOR ;
+  skos:notation "DT-WALL-EXT-X-SLAB-FLOOR-SLAB-EDGE" ;
+  skos:prefLabel "Facade passing the slab edge"@en ;
+  skos:prefLabel "Fassade vor Deckenstirn"@de ;
+  skos:definition "A non-load-bearing exterior wall or curtain wall passes in front of the slab edge and is fixed to it."@en ;
+  skos:definition "Eine nichttragende Aussenwand oder Vorhangfassade läuft vor der Deckenstirn durch und ist daran befestigt."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-SLAB-FLOOR-SLAB-EDGE" .
+
+:DT-WALL-EXT-X-SLAB-FLOOR-OVERHANG a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-SLAB-FLOOR ;
+  skos:notation "DT-WALL-EXT-X-SLAB-FLOOR-OVERHANG" ;
+  skos:prefLabel "Exterior wall on overhanging slab"@en ;
+  skos:prefLabel "Aussenwand auf Auskragung"@de ;
+  skos:definition "The exterior wall stands on a floor slab whose underside is exposed to the outside."@en ;
+  skos:definition "Die Aussenwand steht auf einer Geschossdecke, deren Unterseite an Aussenluft grenzt."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-SLAB-FLOOR-OVERHANG" .
+
+:IF-WALL-EXT-X-SLAB-BALCONY a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-SLAB-BALCONY" ;
+  skos:prefLabel "Exterior wall / Balcony slab"@en ;
+  skos:prefLabel "Aussenwand / Balkon"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-SLAB-BALCONY."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-SLAB-BALCONY."@de ;
+  skos:narrower :DT-WALL-EXT-X-SLAB-BALCONY-UPSTAND ;
+  dcterms:identifier "IF-WALL-EXT-X-SLAB-BALCONY" .
+
+:DT-WALL-EXT-X-SLAB-BALCONY-UPSTAND a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-SLAB-BALCONY ;
+  skos:notation "DT-WALL-EXT-X-SLAB-BALCONY-UPSTAND" ;
+  skos:prefLabel "Balcony upstand at facade"@en ;
+  skos:prefLabel "Balkonanschluss an Fassade"@de ;
+  skos:definition "The balcony surface ends at the exterior wall with a waterproofing upstand."@en ;
+  skos:definition "Die Balkonfläche endet mit einer Abdichtungsaufbordung an der Aussenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-THERMAL, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-SLAB-BALCONY-UPSTAND" .
+
+:IF-WALL-EXT-X-ROOF-FLAT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-ROOF-FLAT" ;
+  skos:prefLabel "Exterior wall / Flat roof"@en ;
+  skos:prefLabel "Aussenwand / Flachdach"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-ROOF-FLAT."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-ROOF-FLAT."@de ;
+  skos:narrower :DT-WALL-EXT-X-ROOF-FLAT-PARAPET, :DT-WALL-EXT-X-ROOF-FLAT-ROOF-EDGE, :DT-WALL-EXT-X-ROOF-FLAT-RISING-WALL ;
+  dcterms:identifier "IF-WALL-EXT-X-ROOF-FLAT" .
+
+:DT-WALL-EXT-X-ROOF-FLAT-PARAPET a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-ROOF-FLAT ;
+  skos:notation "DT-WALL-EXT-X-ROOF-FLAT-PARAPET" ;
+  skos:prefLabel "Parapet"@en ;
+  skos:prefLabel "Attika"@de ;
+  skos:definition "The exterior wall rises above the flat roof and forms its edge."@en ;
+  skos:definition "Die Aussenwand ragt über das Flachdach hinaus und bildet dessen Rand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-ROOF-FLAT-PARAPET" .
+
+:DT-WALL-EXT-X-ROOF-FLAT-ROOF-EDGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-ROOF-FLAT ;
+  skos:notation "DT-WALL-EXT-X-ROOF-FLAT-ROOF-EDGE" ;
+  skos:prefLabel "Flat roof edge without parapet"@en ;
+  skos:prefLabel "Flachdachrand ohne Attika"@de ;
+  skos:definition "The flat roof covers the top of the exterior wall and ends with an edge trim or overhang."@en ;
+  skos:definition "Das Flachdach überdeckt die Wandkrone und endet mit Randabschluss oder Vordach."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-ROOF-FLAT-ROOF-EDGE" .
+
+:DT-WALL-EXT-X-ROOF-FLAT-RISING-WALL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-ROOF-FLAT ;
+  skos:notation "DT-WALL-EXT-X-ROOF-FLAT-RISING-WALL" ;
+  skos:prefLabel "Flat roof to rising facade"@en ;
+  skos:prefLabel "Flachdach an aufgehender Fassade"@de ;
+  skos:definition "The flat roof ends at an exterior wall that continues upwards."@en ;
+  skos:definition "Das Flachdach endet an einer Aussenwand, die nach oben weiterläuft."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-ROOF-FLAT-RISING-WALL" .
+
+:IF-WALL-EXT-X-ROOF-PITCH a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-ROOF-PITCH" ;
+  skos:prefLabel "Exterior wall / Pitched roof"@en ;
+  skos:prefLabel "Aussenwand / Steildach"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-ROOF-PITCH."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-ROOF-PITCH."@de ;
+  skos:narrower :DT-WALL-EXT-X-ROOF-PITCH-EAVES, :DT-WALL-EXT-X-ROOF-PITCH-VERGE, :DT-WALL-EXT-X-ROOF-PITCH-RISING-WALL ;
+  dcterms:identifier "IF-WALL-EXT-X-ROOF-PITCH" .
+
+:DT-WALL-EXT-X-ROOF-PITCH-EAVES a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-ROOF-PITCH ;
+  skos:notation "DT-WALL-EXT-X-ROOF-PITCH-EAVES" ;
+  skos:prefLabel "Eaves"@en ;
+  skos:prefLabel "Traufe"@de ;
+  skos:definition "The lower edge of the pitched roof meets the exterior wall."@en ;
+  skos:definition "Der untere Rand des Steildachs trifft auf die Aussenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-ROOF-PITCH-EAVES" .
+
+:DT-WALL-EXT-X-ROOF-PITCH-VERGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-ROOF-PITCH ;
+  skos:notation "DT-WALL-EXT-X-ROOF-PITCH-VERGE" ;
+  skos:prefLabel "Verge"@en ;
+  skos:prefLabel "Ortgang"@de ;
+  skos:definition "The sloping edge of the pitched roof meets the gable wall."@en ;
+  skos:definition "Der geneigte Rand des Steildachs trifft auf die Giebelwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-ROOF-PITCH-VERGE" .
+
+:DT-WALL-EXT-X-ROOF-PITCH-RISING-WALL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-ROOF-PITCH ;
+  skos:notation "DT-WALL-EXT-X-ROOF-PITCH-RISING-WALL" ;
+  skos:prefLabel "Pitched roof to rising facade"@en ;
+  skos:prefLabel "Steildach an aufgehender Fassade"@de ;
+  skos:definition "The pitched roof ends at an exterior wall that continues upwards."@en ;
+  skos:definition "Das Steildach endet an einer Aussenwand, die nach oben weiterläuft."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-ROOF-PITCH-RISING-WALL" .
+
+:IF-WALL-EXT-X-FOOTING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-FOOTING" ;
+  skos:prefLabel "Exterior wall / Footing"@en ;
+  skos:prefLabel "Aussenwand / Fundament"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-FOOTING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-FOOTING."@de ;
+  skos:narrower :DT-WALL-EXT-X-FOOTING-FOOT ;
+  dcterms:identifier "IF-WALL-EXT-X-FOOTING" .
+
+:DT-WALL-EXT-X-FOOTING-FOOT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-FOOTING ;
+  skos:notation "DT-WALL-EXT-X-FOOTING-FOOT" ;
+  skos:prefLabel "Exterior wall on footing"@en ;
+  skos:prefLabel "Aussenwand auf Fundament"@de ;
+  skos:definition "The exterior wall stands directly on the footing."@en ;
+  skos:definition "Die Aussenwand steht direkt auf dem Fundament."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-EXT-X-FOOTING-FOOT" .
+
+:IF-WALL-EXT-X-COLUMN a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-COLUMN" ;
+  skos:prefLabel "Exterior wall / Column"@en ;
+  skos:prefLabel "Aussenwand / Stütze"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-COLUMN."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-COLUMN."@de ;
+  skos:narrower :DT-WALL-EXT-X-COLUMN-ABUTMENT ;
+  dcterms:identifier "IF-WALL-EXT-X-COLUMN" .
+
+:DT-WALL-EXT-X-COLUMN-ABUTMENT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-COLUMN ;
+  skos:notation "DT-WALL-EXT-X-COLUMN-ABUTMENT" ;
+  skos:prefLabel "Column at facade"@en ;
+  skos:prefLabel "Stütze an Fassade"@de ;
+  skos:definition "A column stands in or directly behind the exterior wall."@en ;
+  skos:definition "Eine Stütze steht in oder unmittelbar hinter der Aussenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-COLUMN-ABUTMENT" .
+
+:IF-WALL-EXT-X-BEAM a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-BEAM" ;
+  skos:prefLabel "Exterior wall / Beam"@en ;
+  skos:prefLabel "Aussenwand / Unterzug oder Überzug"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-BEAM."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-BEAM."@de ;
+  skos:narrower :DT-WALL-EXT-X-BEAM-BEARING ;
+  dcterms:identifier "IF-WALL-EXT-X-BEAM" .
+
+:DT-WALL-EXT-X-BEAM-BEARING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-BEAM ;
+  skos:notation "DT-WALL-EXT-X-BEAM-BEARING" ;
+  skos:prefLabel "Beam bearing on facade"@en ;
+  skos:prefLabel "Trägerauflager Aussenwand"@de ;
+  skos:definition "A beam bears on or in the exterior wall."@en ;
+  skos:definition "Ein Träger liegt auf oder in der Aussenwand auf."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT ;
+  dcterms:identifier "DT-WALL-EXT-X-BEAM-BEARING" .
+
+:IF-WALL-EXT-X-RAILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-RAILING" ;
+  skos:prefLabel "Exterior wall / Railing and fall protection"@en ;
+  skos:prefLabel "Aussenwand / Geländer und Absturzsicherung"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and ARC-RAILING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und ARC-RAILING."@de ;
+  skos:narrower :DT-WALL-EXT-X-RAILING-FIXING ;
+  dcterms:identifier "IF-WALL-EXT-X-RAILING" .
+
+:DT-WALL-EXT-X-RAILING-FIXING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-RAILING ;
+  skos:notation "DT-WALL-EXT-X-RAILING-FIXING" ;
+  skos:prefLabel "Railing fixed to facade"@en ;
+  skos:prefLabel "Geländerbefestigung an Fassade"@de ;
+  skos:definition "A railing is fixed to the exterior wall, for example in front of a floor-level window."@en ;
+  skos:definition "Ein Geländer ist an der Aussenwand befestigt, zum Beispiel vor einem bodentiefen Fenster."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-WATER, ifn:IFN-FALL-PROTECTION ;
+  dcterms:identifier "DT-WALL-EXT-X-RAILING-FIXING" .
+
+:IF-WALL-EXT-X-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-WINDOW" ;
+  skos:prefLabel "Exterior wall / Window"@en ;
+  skos:prefLabel "Aussenwand / Fenster"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and WINDOW."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und WINDOW."@de ;
+  skos:narrower :DT-WALL-EXT-X-WINDOW-HEAD, :DT-WALL-EXT-X-WINDOW-JAMB, :DT-WALL-EXT-X-WINDOW-SILL ;
+  dcterms:identifier "IF-WALL-EXT-X-WINDOW" .
+
+:DT-WALL-EXT-X-WINDOW-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WINDOW ;
+  skos:notation "DT-WALL-EXT-X-WINDOW-HEAD" ;
+  skos:prefLabel "Window head"@en ;
+  skos:prefLabel "Fenstersturz"@de ;
+  skos:definition "Upper window connection to the exterior wall, including sun shading where present."@en ;
+  skos:definition "Oberer Fensteranschluss an die Aussenwand, inklusive Sonnenschutz, falls vorhanden."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-WINDOW-HEAD" .
+
+:DT-WALL-EXT-X-WINDOW-JAMB a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WINDOW ;
+  skos:notation "DT-WALL-EXT-X-WINDOW-JAMB" ;
+  skos:prefLabel "Window jamb"@en ;
+  skos:prefLabel "Fensterleibung"@de ;
+  skos:definition "Lateral window connection to the exterior wall."@en ;
+  skos:definition "Seitlicher Fensteranschluss an die Aussenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-WINDOW-JAMB" .
+
+:DT-WALL-EXT-X-WINDOW-SILL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-WINDOW ;
+  skos:notation "DT-WALL-EXT-X-WINDOW-SILL" ;
+  skos:prefLabel "Window sill"@en ;
+  skos:prefLabel "Fensterbrüstung"@de ;
+  skos:definition "Lower window connection to the exterior wall."@en ;
+  skos:definition "Unterer Fensteranschluss an die Aussenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-WINDOW-SILL" .
+
+:IF-WALL-EXT-X-DOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-EXT-X-DOOR" ;
+  skos:prefLabel "Exterior wall / Door"@en ;
+  skos:prefLabel "Aussenwand / Tür"@de ;
+  skos:definition "Interface between the elements ARC-WALL-EXT and DOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-EXT und DOOR."@de ;
+  skos:narrower :DT-WALL-EXT-X-DOOR-HEAD, :DT-WALL-EXT-X-DOOR-JAMB ;
+  dcterms:identifier "IF-WALL-EXT-X-DOOR" .
+
+:DT-WALL-EXT-X-DOOR-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-DOOR ;
+  skos:notation "DT-WALL-EXT-X-DOOR-HEAD" ;
+  skos:prefLabel "Exterior door head"@en ;
+  skos:prefLabel "Aussentür Sturz"@de ;
+  skos:definition "Upper door connection to the exterior wall."@en ;
+  skos:definition "Oberer Türanschluss an die Aussenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-DOOR-HEAD" .
+
+:DT-WALL-EXT-X-DOOR-JAMB a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-EXT-X-DOOR ;
+  skos:notation "DT-WALL-EXT-X-DOOR-JAMB" ;
+  skos:prefLabel "Exterior door jamb"@en ;
+  skos:prefLabel "Aussentür Leibung"@de ;
+  skos:definition "Lateral door connection to the exterior wall."@en ;
+  skos:definition "Seitlicher Türanschluss an die Aussenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-EXT-X-DOOR-JAMB" .
+
+:IF-WALL-INT-LB-X-WALL-INT-LB a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-WALL-INT-LB" ;
+  skos:prefLabel "Load-bearing interior wall / Load-bearing interior wall"@en ;
+  skos:prefLabel "Tragende Innenwand / Tragende Innenwand"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and ARC-WALL-INT-LB."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und ARC-WALL-INT-LB."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-WALL-INT-LB-CORNER-TEE ;
+  dcterms:identifier "IF-WALL-INT-LB-X-WALL-INT-LB" .
+
+:DT-WALL-INT-LB-X-WALL-INT-LB-CORNER-TEE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-WALL-INT-LB ;
+  skos:notation "DT-WALL-INT-LB-X-WALL-INT-LB-CORNER-TEE" ;
+  skos:prefLabel "Load-bearing interior wall junction"@en ;
+  skos:prefLabel "Stoss tragender Innenwände"@de ;
+  skos:definition "Two load-bearing interior walls meet at a corner, T-junction, or crossing."@en ;
+  skos:definition "Zwei tragende Innenwände treffen an Ecke, T-Stoss oder Kreuzung zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-INT-LB-X-WALL-INT-LB-CORNER-TEE" .
+
+:IF-WALL-INT-LB-X-WALL-INT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-WALL-INT" ;
+  skos:prefLabel "Load-bearing interior wall / Non-load-bearing interior wall"@en ;
+  skos:prefLabel "Tragende Innenwand / Nichttragende Innenwand"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and ARC-WALL-INT."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und ARC-WALL-INT."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-WALL-INT-TEE ;
+  dcterms:identifier "IF-WALL-INT-LB-X-WALL-INT" .
+
+:DT-WALL-INT-LB-X-WALL-INT-TEE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-WALL-INT ;
+  skos:notation "DT-WALL-INT-LB-X-WALL-INT-TEE" ;
+  skos:prefLabel "Partition to load-bearing wall"@en ;
+  skos:prefLabel "Nichttragende an tragende Innenwand"@de ;
+  skos:definition "A non-load-bearing interior wall ends at a load-bearing interior wall."@en ;
+  skos:definition "Eine nichttragende Innenwand endet an einer tragenden Innenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-LB-X-WALL-INT-TEE" .
+
+:IF-WALL-INT-LB-X-FLOOR-COV a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-FLOOR-COV" ;
+  skos:prefLabel "Load-bearing interior wall / Floor build-up"@en ;
+  skos:prefLabel "Tragende Innenwand / Bodenaufbau"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and ARC-FLOOR-COV."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und ARC-FLOOR-COV."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-FLOOR-COV-EDGE ;
+  dcterms:identifier "IF-WALL-INT-LB-X-FLOOR-COV" .
+
+:DT-WALL-INT-LB-X-FLOOR-COV-EDGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-FLOOR-COV ;
+  skos:notation "DT-WALL-INT-LB-X-FLOOR-COV-EDGE" ;
+  skos:prefLabel "Floor build-up to load-bearing wall"@en ;
+  skos:prefLabel "Bodenaufbau an tragender Innenwand"@de ;
+  skos:definition "The floor build-up ends at a load-bearing interior wall with an edge strip."@en ;
+  skos:definition "Der Bodenaufbau endet mit Randdämmstreifen an einer tragenden Innenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-LB-X-FLOOR-COV-EDGE" .
+
+:IF-WALL-INT-LB-X-CEILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-CEILING" ;
+  skos:prefLabel "Load-bearing interior wall / Suspended ceiling"@en ;
+  skos:prefLabel "Tragende Innenwand / Abhangdecke"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and ARC-CEILING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und ARC-CEILING."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-CEILING-EDGE ;
+  dcterms:identifier "IF-WALL-INT-LB-X-CEILING" .
+
+:DT-WALL-INT-LB-X-CEILING-EDGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-CEILING ;
+  skos:notation "DT-WALL-INT-LB-X-CEILING-EDGE" ;
+  skos:prefLabel "Ceiling to load-bearing wall"@en ;
+  skos:prefLabel "Decke an tragender Innenwand"@de ;
+  skos:definition "The suspended ceiling ends at a load-bearing interior wall."@en ;
+  skos:definition "Die abgehängte Decke endet an einer tragenden Innenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-LB-X-CEILING-EDGE" .
+
+:IF-WALL-INT-LB-X-SLAB-BASE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-SLAB-BASE" ;
+  skos:prefLabel "Load-bearing interior wall / Base slab"@en ;
+  skos:prefLabel "Tragende Innenwand / Bodenplatte"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and ARC-SLAB-BASE."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und ARC-SLAB-BASE."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-SLAB-BASE-FOOT ;
+  dcterms:identifier "IF-WALL-INT-LB-X-SLAB-BASE" .
+
+:DT-WALL-INT-LB-X-SLAB-BASE-FOOT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-SLAB-BASE ;
+  skos:notation "DT-WALL-INT-LB-X-SLAB-BASE-FOOT" ;
+  skos:prefLabel "Load-bearing wall on base slab"@en ;
+  skos:prefLabel "Tragende Innenwand auf Bodenplatte"@de ;
+  skos:definition "A load-bearing interior wall stands on the base slab."@en ;
+  skos:definition "Eine tragende Innenwand steht auf der Bodenplatte."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-WATER ;
+  dcterms:identifier "DT-WALL-INT-LB-X-SLAB-BASE-FOOT" .
+
+:IF-WALL-INT-LB-X-SLAB-FLOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-SLAB-FLOOR" ;
+  skos:prefLabel "Load-bearing interior wall / Floor slab"@en ;
+  skos:prefLabel "Tragende Innenwand / Geschossdecke"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and ARC-SLAB-FLOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und ARC-SLAB-FLOOR."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-SLAB-FLOOR-BEARING ;
+  dcterms:identifier "IF-WALL-INT-LB-X-SLAB-FLOOR" .
+
+:DT-WALL-INT-LB-X-SLAB-FLOOR-BEARING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-SLAB-FLOOR ;
+  skos:notation "DT-WALL-INT-LB-X-SLAB-FLOOR-BEARING" ;
+  skos:prefLabel "Floor slab bearing on interior wall"@en ;
+  skos:prefLabel "Deckenauflager Innenwand"@de ;
+  skos:definition "The floor slab bears on a load-bearing interior wall, with or without a wall continuing above."@en ;
+  skos:definition "Die Geschossdecke liegt auf einer tragenden Innenwand auf, mit oder ohne weiterlaufende Wand darüber."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-INT-LB-X-SLAB-FLOOR-BEARING" .
+
+:IF-WALL-INT-LB-X-ROOF-FLAT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-ROOF-FLAT" ;
+  skos:prefLabel "Load-bearing interior wall / Flat roof"@en ;
+  skos:prefLabel "Tragende Innenwand / Flachdach"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and ARC-ROOF-FLAT."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und ARC-ROOF-FLAT."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-ROOF-FLAT-BEARING ;
+  dcterms:identifier "IF-WALL-INT-LB-X-ROOF-FLAT" .
+
+:DT-WALL-INT-LB-X-ROOF-FLAT-BEARING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-ROOF-FLAT ;
+  skos:notation "DT-WALL-INT-LB-X-ROOF-FLAT-BEARING" ;
+  skos:prefLabel "Flat roof bearing on interior wall"@en ;
+  skos:prefLabel "Flachdachauflager Innenwand"@de ;
+  skos:definition "The flat roof bears on a load-bearing interior wall."@en ;
+  skos:definition "Das Flachdach liegt auf einer tragenden Innenwand auf."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-LB-X-ROOF-FLAT-BEARING" .
+
+:IF-WALL-INT-LB-X-ROOF-PITCH a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-ROOF-PITCH" ;
+  skos:prefLabel "Load-bearing interior wall / Pitched roof"@en ;
+  skos:prefLabel "Tragende Innenwand / Steildach"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and ARC-ROOF-PITCH."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und ARC-ROOF-PITCH."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-ROOF-PITCH-HEAD ;
+  dcterms:identifier "IF-WALL-INT-LB-X-ROOF-PITCH" .
+
+:DT-WALL-INT-LB-X-ROOF-PITCH-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-ROOF-PITCH ;
+  skos:notation "DT-WALL-INT-LB-X-ROOF-PITCH-HEAD" ;
+  skos:prefLabel "Load-bearing wall to pitched roof"@en ;
+  skos:prefLabel "Tragende Innenwand an Steildach"@de ;
+  skos:definition "A load-bearing interior wall ends at the underside of the pitched roof."@en ;
+  skos:definition "Eine tragende Innenwand endet an der Unterseite des Steildachs."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-INT-LB-X-ROOF-PITCH-HEAD" .
+
+:IF-WALL-INT-LB-X-BEAM a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-BEAM" ;
+  skos:prefLabel "Load-bearing interior wall / Beam"@en ;
+  skos:prefLabel "Tragende Innenwand / Unterzug oder Überzug"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and ARC-BEAM."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und ARC-BEAM."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-BEAM-BEARING ;
+  dcterms:identifier "IF-WALL-INT-LB-X-BEAM" .
+
+:DT-WALL-INT-LB-X-BEAM-BEARING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-BEAM ;
+  skos:notation "DT-WALL-INT-LB-X-BEAM-BEARING" ;
+  skos:prefLabel "Beam bearing on interior wall"@en ;
+  skos:prefLabel "Trägerauflager Innenwand"@de ;
+  skos:definition "A beam bears on or in a load-bearing interior wall."@en ;
+  skos:definition "Ein Träger liegt auf oder in einer tragenden Innenwand auf."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-INT-LB-X-BEAM-BEARING" .
+
+:IF-WALL-INT-LB-X-STAIR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-STAIR" ;
+  skos:prefLabel "Load-bearing interior wall / Stair"@en ;
+  skos:prefLabel "Tragende Innenwand / Treppe"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and ARC-STAIR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und ARC-STAIR."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-STAIR-SUPPORT ;
+  dcterms:identifier "IF-WALL-INT-LB-X-STAIR" .
+
+:DT-WALL-INT-LB-X-STAIR-SUPPORT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-STAIR ;
+  skos:notation "DT-WALL-INT-LB-X-STAIR-SUPPORT" ;
+  skos:prefLabel "Stair to load-bearing wall"@en ;
+  skos:prefLabel "Treppe an tragender Innenwand"@de ;
+  skos:definition "A stair flight or landing is supported by or runs along a load-bearing interior wall."@en ;
+  skos:definition "Ein Treppenlauf oder Podest ist an einer tragenden Innenwand aufgelagert oder läuft an ihr entlang."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-INT-LB-X-STAIR-SUPPORT" .
+
+:IF-WALL-INT-LB-X-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-WINDOW" ;
+  skos:prefLabel "Load-bearing interior wall / Window"@en ;
+  skos:prefLabel "Tragende Innenwand / Fenster"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and WINDOW."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und WINDOW."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-WINDOW-PERIMETER ;
+  dcterms:identifier "IF-WALL-INT-LB-X-WINDOW" .
+
+:DT-WALL-INT-LB-X-WINDOW-PERIMETER a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-WINDOW ;
+  skos:notation "DT-WALL-INT-LB-X-WINDOW-PERIMETER" ;
+  skos:prefLabel "Interior window in load-bearing wall"@en ;
+  skos:prefLabel "Innenfenster in tragender Innenwand"@de ;
+  skos:definition "Perimeter connection of an interior window to a load-bearing interior wall."@en ;
+  skos:definition "Umlaufender Anschluss eines Innenfensters an eine tragende Innenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-LB-X-WINDOW-PERIMETER" .
+
+:IF-WALL-INT-LB-X-DOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-LB-X-DOOR" ;
+  skos:prefLabel "Load-bearing interior wall / Door"@en ;
+  skos:prefLabel "Tragende Innenwand / Tür"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT-LB and DOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT-LB und DOOR."@de ;
+  skos:narrower :DT-WALL-INT-LB-X-DOOR-PERIMETER ;
+  dcterms:identifier "IF-WALL-INT-LB-X-DOOR" .
+
+:DT-WALL-INT-LB-X-DOOR-PERIMETER a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-LB-X-DOOR ;
+  skos:notation "DT-WALL-INT-LB-X-DOOR-PERIMETER" ;
+  skos:prefLabel "Door frame in load-bearing wall"@en ;
+  skos:prefLabel "Türzarge in tragender Innenwand"@de ;
+  skos:definition "Head and jamb connection of a door frame to a load-bearing interior wall."@en ;
+  skos:definition "Anschluss der Türzarge an Sturz und Leibung einer tragenden Innenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-LB-X-DOOR-PERIMETER" .
+
+:IF-WALL-INT-X-WALL-INT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-X-WALL-INT" ;
+  skos:prefLabel "Non-load-bearing interior wall / Non-load-bearing interior wall"@en ;
+  skos:prefLabel "Nichttragende Innenwand / Nichttragende Innenwand"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT and ARC-WALL-INT."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT und ARC-WALL-INT."@de ;
+  skos:narrower :DT-WALL-INT-X-WALL-INT-CORNER-TEE ;
+  dcterms:identifier "IF-WALL-INT-X-WALL-INT" .
+
+:DT-WALL-INT-X-WALL-INT-CORNER-TEE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-WALL-INT ;
+  skos:notation "DT-WALL-INT-X-WALL-INT-CORNER-TEE" ;
+  skos:prefLabel "Partition junction"@en ;
+  skos:prefLabel "Stoss nichttragender Innenwände"@de ;
+  skos:definition "Two non-load-bearing interior walls meet at a corner, T-junction, or crossing."@en ;
+  skos:definition "Zwei nichttragende Innenwände treffen an Ecke, T-Stoss oder Kreuzung zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-INT-X-WALL-INT-CORNER-TEE" .
+
+:IF-WALL-INT-X-FLOOR-COV a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-X-FLOOR-COV" ;
+  skos:prefLabel "Non-load-bearing interior wall / Floor build-up"@en ;
+  skos:prefLabel "Nichttragende Innenwand / Bodenaufbau"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT and ARC-FLOOR-COV."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT und ARC-FLOOR-COV."@de ;
+  skos:narrower :DT-WALL-INT-X-FLOOR-COV-EDGE, :DT-WALL-INT-X-FLOOR-COV-FOOT ;
+  dcterms:identifier "IF-WALL-INT-X-FLOOR-COV" .
+
+:DT-WALL-INT-X-FLOOR-COV-EDGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-FLOOR-COV ;
+  skos:notation "DT-WALL-INT-X-FLOOR-COV-EDGE" ;
+  skos:prefLabel "Floor build-up to partition"@en ;
+  skos:prefLabel "Bodenaufbau an nichttragender Innenwand"@de ;
+  skos:definition "The floor build-up ends at a partition that stands on the structural slab."@en ;
+  skos:definition "Der Bodenaufbau endet an einer Innenwand, die auf der Rohdecke steht."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-X-FLOOR-COV-EDGE" .
+
+:DT-WALL-INT-X-FLOOR-COV-FOOT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-FLOOR-COV ;
+  skos:notation "DT-WALL-INT-X-FLOOR-COV-FOOT" ;
+  skos:prefLabel "Partition on floor build-up"@en ;
+  skos:prefLabel "Nichttragende Innenwand auf Bodenaufbau"@de ;
+  skos:definition "A partition stands on the screed or the finished floor."@en ;
+  skos:definition "Eine nichttragende Innenwand steht auf dem Unterlagsboden oder dem fertigen Boden."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-INT-X-FLOOR-COV-FOOT" .
+
+:IF-WALL-INT-X-CEILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-X-CEILING" ;
+  skos:prefLabel "Non-load-bearing interior wall / Suspended ceiling"@en ;
+  skos:prefLabel "Nichttragende Innenwand / Abhangdecke"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT and ARC-CEILING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT und ARC-CEILING."@de ;
+  skos:narrower :DT-WALL-INT-X-CEILING-EDGE, :DT-WALL-INT-X-CEILING-HEAD ;
+  dcterms:identifier "IF-WALL-INT-X-CEILING" .
+
+:DT-WALL-INT-X-CEILING-EDGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-CEILING ;
+  skos:notation "DT-WALL-INT-X-CEILING-EDGE" ;
+  skos:prefLabel "Ceiling to partition"@en ;
+  skos:prefLabel "Decke an nichttragender Innenwand"@de ;
+  skos:definition "The suspended ceiling ends at a partition that continues to the structural slab."@en ;
+  skos:definition "Die abgehängte Decke endet an einer Innenwand, die bis zur Rohdecke läuft."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-X-CEILING-EDGE" .
+
+:DT-WALL-INT-X-CEILING-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-CEILING ;
+  skos:notation "DT-WALL-INT-X-CEILING-HEAD" ;
+  skos:prefLabel "Partition ending at ceiling"@en ;
+  skos:prefLabel "Nichttragende Innenwand bis abgehängte Decke"@de ;
+  skos:definition "A partition ends at the underside of the suspended ceiling."@en ;
+  skos:definition "Eine nichttragende Innenwand endet an der Unterseite der abgehängten Decke."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-X-CEILING-HEAD" .
+
+:IF-WALL-INT-X-SLAB-BASE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-X-SLAB-BASE" ;
+  skos:prefLabel "Non-load-bearing interior wall / Base slab"@en ;
+  skos:prefLabel "Nichttragende Innenwand / Bodenplatte"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT and ARC-SLAB-BASE."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT und ARC-SLAB-BASE."@de ;
+  skos:narrower :DT-WALL-INT-X-SLAB-BASE-FOOT ;
+  dcterms:identifier "IF-WALL-INT-X-SLAB-BASE" .
+
+:DT-WALL-INT-X-SLAB-BASE-FOOT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-SLAB-BASE ;
+  skos:notation "DT-WALL-INT-X-SLAB-BASE-FOOT" ;
+  skos:prefLabel "Partition on base slab"@en ;
+  skos:prefLabel "Nichttragende Innenwand auf Bodenplatte"@de ;
+  skos:definition "A partition stands on the base slab."@en ;
+  skos:definition "Eine nichttragende Innenwand steht auf der Bodenplatte."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-WATER, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-INT-X-SLAB-BASE-FOOT" .
+
+:IF-WALL-INT-X-SLAB-FLOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-X-SLAB-FLOOR" ;
+  skos:prefLabel "Non-load-bearing interior wall / Floor slab"@en ;
+  skos:prefLabel "Nichttragende Innenwand / Geschossdecke"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT and ARC-SLAB-FLOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT und ARC-SLAB-FLOOR."@de ;
+  skos:narrower :DT-WALL-INT-X-SLAB-FLOOR-HEAD, :DT-WALL-INT-X-SLAB-FLOOR-FOOT ;
+  dcterms:identifier "IF-WALL-INT-X-SLAB-FLOOR" .
+
+:DT-WALL-INT-X-SLAB-FLOOR-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-SLAB-FLOOR ;
+  skos:notation "DT-WALL-INT-X-SLAB-FLOOR-HEAD" ;
+  skos:prefLabel "Partition head at slab"@en ;
+  skos:prefLabel "Wandkopf an Geschossdecke"@de ;
+  skos:definition "A partition ends at the underside of the floor slab and allows for slab deflection."@en ;
+  skos:definition "Eine nichttragende Innenwand endet an der Unterseite der Geschossdecke und lässt die Deckendurchbiegung zu."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-X-SLAB-FLOOR-HEAD" .
+
+:DT-WALL-INT-X-SLAB-FLOOR-FOOT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-SLAB-FLOOR ;
+  skos:notation "DT-WALL-INT-X-SLAB-FLOOR-FOOT" ;
+  skos:prefLabel "Partition foot on slab"@en ;
+  skos:prefLabel "Wandfuss auf Geschossdecke"@de ;
+  skos:definition "A partition stands on the structural floor slab."@en ;
+  skos:definition "Eine nichttragende Innenwand steht auf der Rohdecke."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-WALL-INT-X-SLAB-FLOOR-FOOT" .
+
+:IF-WALL-INT-X-ROOF-FLAT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-X-ROOF-FLAT" ;
+  skos:prefLabel "Non-load-bearing interior wall / Flat roof"@en ;
+  skos:prefLabel "Nichttragende Innenwand / Flachdach"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT and ARC-ROOF-FLAT."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT und ARC-ROOF-FLAT."@de ;
+  skos:narrower :DT-WALL-INT-X-ROOF-FLAT-HEAD ;
+  dcterms:identifier "IF-WALL-INT-X-ROOF-FLAT" .
+
+:DT-WALL-INT-X-ROOF-FLAT-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-ROOF-FLAT ;
+  skos:notation "DT-WALL-INT-X-ROOF-FLAT-HEAD" ;
+  skos:prefLabel "Partition head at flat roof"@en ;
+  skos:prefLabel "Wandkopf an Flachdach"@de ;
+  skos:definition "A partition ends at the underside of the flat roof structure."@en ;
+  skos:definition "Eine nichttragende Innenwand endet an der Unterseite der Flachdachkonstruktion."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-X-ROOF-FLAT-HEAD" .
+
+:IF-WALL-INT-X-ROOF-PITCH a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-X-ROOF-PITCH" ;
+  skos:prefLabel "Non-load-bearing interior wall / Pitched roof"@en ;
+  skos:prefLabel "Nichttragende Innenwand / Steildach"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT and ARC-ROOF-PITCH."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT und ARC-ROOF-PITCH."@de ;
+  skos:narrower :DT-WALL-INT-X-ROOF-PITCH-HEAD ;
+  dcterms:identifier "IF-WALL-INT-X-ROOF-PITCH" .
+
+:DT-WALL-INT-X-ROOF-PITCH-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-ROOF-PITCH ;
+  skos:notation "DT-WALL-INT-X-ROOF-PITCH-HEAD" ;
+  skos:prefLabel "Partition head at pitched roof"@en ;
+  skos:prefLabel "Wandkopf an Steildach"@de ;
+  skos:definition "A partition ends at the underside of the pitched roof."@en ;
+  skos:definition "Eine nichttragende Innenwand endet an der Unterseite des Steildachs."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-AIRTIGHT, ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-X-ROOF-PITCH-HEAD" .
+
+:IF-WALL-INT-X-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-X-WINDOW" ;
+  skos:prefLabel "Non-load-bearing interior wall / Window"@en ;
+  skos:prefLabel "Nichttragende Innenwand / Fenster"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT and WINDOW."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT und WINDOW."@de ;
+  skos:narrower :DT-WALL-INT-X-WINDOW-ABUTMENT, :DT-WALL-INT-X-WINDOW-PERIMETER ;
+  dcterms:identifier "IF-WALL-INT-X-WINDOW" .
+
+:DT-WALL-INT-X-WINDOW-ABUTMENT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-WINDOW ;
+  skos:notation "DT-WALL-INT-X-WINDOW-ABUTMENT" ;
+  skos:prefLabel "Partition to facade window"@en ;
+  skos:prefLabel "Nichttragende Innenwand an Fassadenfenster"@de ;
+  skos:definition "A partition ends at the frame or mullion of an exterior window."@en ;
+  skos:definition "Eine nichttragende Innenwand endet am Rahmen oder Pfosten eines Aussenfensters."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-X-WINDOW-ABUTMENT" .
+
+:DT-WALL-INT-X-WINDOW-PERIMETER a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-WINDOW ;
+  skos:notation "DT-WALL-INT-X-WINDOW-PERIMETER" ;
+  skos:prefLabel "Interior window in partition"@en ;
+  skos:prefLabel "Innenfenster in nichttragender Innenwand"@de ;
+  skos:definition "Perimeter connection of an interior window to a partition."@en ;
+  skos:definition "Umlaufender Anschluss eines Innenfensters an eine nichttragende Innenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-X-WINDOW-PERIMETER" .
+
+:IF-WALL-INT-X-DOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-INT-X-DOOR" ;
+  skos:prefLabel "Non-load-bearing interior wall / Door"@en ;
+  skos:prefLabel "Nichttragende Innenwand / Tür"@de ;
+  skos:definition "Interface between the elements ARC-WALL-INT and DOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-INT und DOOR."@de ;
+  skos:narrower :DT-WALL-INT-X-DOOR-PERIMETER ;
+  dcterms:identifier "IF-WALL-INT-X-DOOR" .
+
+:DT-WALL-INT-X-DOOR-PERIMETER a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-INT-X-DOOR ;
+  skos:notation "DT-WALL-INT-X-DOOR-PERIMETER" ;
+  skos:prefLabel "Door frame in partition"@en ;
+  skos:prefLabel "Türzarge in nichttragender Innenwand"@de ;
+  skos:definition "Head and jamb connection of a door frame to a partition."@en ;
+  skos:definition "Anschluss der Türzarge an Sturz und Leibung einer nichttragenden Innenwand."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-INT-X-DOOR-PERIMETER" .
+
+:IF-WALL-CLAD-EXT-X-WALL-CLAD-EXT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-CLAD-EXT-X-WALL-CLAD-EXT" ;
+  skos:prefLabel "Facade cladding / Facade cladding"@en ;
+  skos:prefLabel "Fassadenbekleidung / Fassadenbekleidung"@de ;
+  skos:definition "Interface between the elements ARC-WALL-CLAD-EXT and ARC-WALL-CLAD-EXT."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-CLAD-EXT und ARC-WALL-CLAD-EXT."@de ;
+  skos:narrower :DT-WALL-CLAD-EXT-X-WALL-CLAD-EXT-PANEL-JOINT, :DT-WALL-CLAD-EXT-X-WALL-CLAD-EXT-TRANSITION ;
+  dcterms:identifier "IF-WALL-CLAD-EXT-X-WALL-CLAD-EXT" .
+
+:DT-WALL-CLAD-EXT-X-WALL-CLAD-EXT-PANEL-JOINT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-CLAD-EXT-X-WALL-CLAD-EXT ;
+  skos:notation "DT-WALL-CLAD-EXT-X-WALL-CLAD-EXT-PANEL-JOINT" ;
+  skos:prefLabel "Cladding joint"@en ;
+  skos:prefLabel "Bekleidungsfuge"@de ;
+  skos:definition "Regular joint between parts of the same cladding."@en ;
+  skos:definition "Regelfuge zwischen Teilen derselben Bekleidung."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-WATER, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-CLAD-EXT-X-WALL-CLAD-EXT-PANEL-JOINT" .
+
+:DT-WALL-CLAD-EXT-X-WALL-CLAD-EXT-TRANSITION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-CLAD-EXT-X-WALL-CLAD-EXT ;
+  skos:notation "DT-WALL-CLAD-EXT-X-WALL-CLAD-EXT-TRANSITION" ;
+  skos:prefLabel "Change of cladding"@en ;
+  skos:prefLabel "Materialwechsel Bekleidung"@de ;
+  skos:definition "Two different cladding products meet on the same exterior wall."@en ;
+  skos:definition "Zwei unterschiedliche Bekleidungsprodukte treffen auf derselben Aussenwand zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-WATER, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-CLAD-EXT-X-WALL-CLAD-EXT-TRANSITION" .
+
+:IF-WALL-CLAD-X-FLOOR-COV a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-WALL-CLAD-X-FLOOR-COV" ;
+  skos:prefLabel "Interior wall covering / Floor build-up"@en ;
+  skos:prefLabel "Innenwandbekleidung / Bodenaufbau"@de ;
+  skos:definition "Interface between the elements ARC-WALL-CLAD and ARC-FLOOR-COV."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-WALL-CLAD und ARC-FLOOR-COV."@de ;
+  skos:narrower :DT-WALL-CLAD-X-FLOOR-COV-SKIRTING, :DT-WALL-CLAD-X-FLOOR-COV-WET-ROOM ;
+  dcterms:identifier "IF-WALL-CLAD-X-FLOOR-COV" .
+
+:DT-WALL-CLAD-X-FLOOR-COV-SKIRTING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-CLAD-X-FLOOR-COV ;
+  skos:notation "DT-WALL-CLAD-X-FLOOR-COV-SKIRTING" ;
+  skos:prefLabel "Skirting"@en ;
+  skos:prefLabel "Sockelleiste"@de ;
+  skos:definition "The wall covering meets the floor finish in a dry room."@en ;
+  skos:definition "Die Wandbekleidung trifft in einem trockenen Raum auf den Bodenbelag."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-CLAD-X-FLOOR-COV-SKIRTING" .
+
+:DT-WALL-CLAD-X-FLOOR-COV-WET-ROOM a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-WALL-CLAD-X-FLOOR-COV ;
+  skos:notation "DT-WALL-CLAD-X-FLOOR-COV-WET-ROOM" ;
+  skos:prefLabel "Wet-room wall to floor"@en ;
+  skos:prefLabel "Wand-Boden-Anschluss Nassraum"@de ;
+  skos:definition "The waterproofing under the wall covering is joined to the floor waterproofing."@en ;
+  skos:definition "Die Abdichtung unter der Wandbekleidung ist mit der Bodenabdichtung verbunden."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-WATER, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-WALL-CLAD-X-FLOOR-COV-WET-ROOM" .
+
+:IF-FLOOR-COV-X-FLOOR-COV a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-FLOOR-COV-X-FLOOR-COV" ;
+  skos:prefLabel "Floor build-up / Floor build-up"@en ;
+  skos:prefLabel "Bodenaufbau / Bodenaufbau"@de ;
+  skos:definition "Interface between the elements ARC-FLOOR-COV and ARC-FLOOR-COV."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-FLOOR-COV und ARC-FLOOR-COV."@de ;
+  skos:narrower :DT-FLOOR-COV-X-FLOOR-COV-TRANSITION, :DT-FLOOR-COV-X-FLOOR-COV-MOVEMENT-JOINT ;
+  dcterms:identifier "IF-FLOOR-COV-X-FLOOR-COV" .
+
+:DT-FLOOR-COV-X-FLOOR-COV-TRANSITION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-FLOOR-COV-X-FLOOR-COV ;
+  skos:notation "DT-FLOOR-COV-X-FLOOR-COV-TRANSITION" ;
+  skos:prefLabel "Change of floor finish"@en ;
+  skos:prefLabel "Belagswechsel"@de ;
+  skos:definition "Two floor build-ups with different finish or height meet."@en ;
+  skos:definition "Zwei Bodenaufbauten mit unterschiedlichem Belag oder unterschiedlicher Höhe treffen zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-FLOOR-COV-X-FLOOR-COV-TRANSITION" .
+
+:DT-FLOOR-COV-X-FLOOR-COV-MOVEMENT-JOINT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-FLOOR-COV-X-FLOOR-COV ;
+  skos:notation "DT-FLOOR-COV-X-FLOOR-COV-MOVEMENT-JOINT" ;
+  skos:prefLabel "Screed movement joint"@en ;
+  skos:prefLabel "Dilatationsfuge Unterlagsboden"@de ;
+  skos:definition "Joint through screed and finish that separates two floor fields."@en ;
+  skos:definition "Fuge durch Unterlagsboden und Belag, die zwei Bodenfelder trennt."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-FLOOR-COV-X-FLOOR-COV-MOVEMENT-JOINT" .
+
+:IF-FLOOR-COV-X-DOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-FLOOR-COV-X-DOOR" ;
+  skos:prefLabel "Floor build-up / Door"@en ;
+  skos:prefLabel "Bodenaufbau / Tür"@de ;
+  skos:definition "Interface between the elements ARC-FLOOR-COV and DOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-FLOOR-COV und DOOR."@de ;
+  skos:narrower :DT-FLOOR-COV-X-DOOR-THRESHOLD ;
+  dcterms:identifier "IF-FLOOR-COV-X-DOOR" .
+
+:DT-FLOOR-COV-X-DOOR-THRESHOLD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-FLOOR-COV-X-DOOR ;
+  skos:notation "DT-FLOOR-COV-X-DOOR-THRESHOLD" ;
+  skos:prefLabel "Interior door threshold"@en ;
+  skos:prefLabel "Innentür Schwelle"@de ;
+  skos:definition "The floor build-up meets or passes under an interior door."@en ;
+  skos:definition "Der Bodenaufbau trifft auf eine Innentür oder läuft unter ihr durch."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-FLOOR-COV-X-DOOR-THRESHOLD" .
+
+:IF-CEILING-X-CEILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-CEILING-X-CEILING" ;
+  skos:prefLabel "Suspended ceiling / Suspended ceiling"@en ;
+  skos:prefLabel "Abhangdecke / Abhangdecke"@de ;
+  skos:definition "Interface between the elements ARC-CEILING and ARC-CEILING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-CEILING und ARC-CEILING."@de ;
+  skos:narrower :DT-CEILING-X-CEILING-TRANSITION ;
+  dcterms:identifier "IF-CEILING-X-CEILING" .
+
+:DT-CEILING-X-CEILING-TRANSITION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-CEILING-X-CEILING ;
+  skos:notation "DT-CEILING-X-CEILING-TRANSITION" ;
+  skos:prefLabel "Change of ceiling"@en ;
+  skos:prefLabel "Deckenwechsel"@de ;
+  skos:definition "Two suspended ceilings of different type or height meet."@en ;
+  skos:definition "Zwei abgehängte Decken unterschiedlicher Art oder Höhe treffen zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-CEILING-X-CEILING-TRANSITION" .
+
+:IF-SLAB-BASE-X-SLAB-BASE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-BASE-X-SLAB-BASE" ;
+  skos:prefLabel "Base slab / Base slab"@en ;
+  skos:prefLabel "Bodenplatte / Bodenplatte"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-BASE and ARC-SLAB-BASE."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-BASE und ARC-SLAB-BASE."@de ;
+  skos:narrower :DT-SLAB-BASE-X-SLAB-BASE-JOINT ;
+  dcterms:identifier "IF-SLAB-BASE-X-SLAB-BASE" .
+
+:DT-SLAB-BASE-X-SLAB-BASE-JOINT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-BASE-X-SLAB-BASE ;
+  skos:notation "DT-SLAB-BASE-X-SLAB-BASE-JOINT" ;
+  skos:prefLabel "Base slab joint"@en ;
+  skos:prefLabel "Fuge Bodenplatte"@de ;
+  skos:definition "Construction or movement joint between two sections of the base slab."@en ;
+  skos:definition "Arbeits- oder Dilatationsfuge zwischen zwei Abschnitten der Bodenplatte."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-WATER, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-SLAB-BASE-X-SLAB-BASE-JOINT" .
+
+:IF-SLAB-BASE-X-FOOTING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-BASE-X-FOOTING" ;
+  skos:prefLabel "Base slab / Footing"@en ;
+  skos:prefLabel "Bodenplatte / Fundament"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-BASE and ARC-FOOTING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-BASE und ARC-FOOTING."@de ;
+  skos:narrower :DT-SLAB-BASE-X-FOOTING-BEARING ;
+  dcterms:identifier "IF-SLAB-BASE-X-FOOTING" .
+
+:DT-SLAB-BASE-X-FOOTING-BEARING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-BASE-X-FOOTING ;
+  skos:notation "DT-SLAB-BASE-X-FOOTING-BEARING" ;
+  skos:prefLabel "Base slab on footing"@en ;
+  skos:prefLabel "Bodenplatte auf Fundament"@de ;
+  skos:definition "The base slab bears on or is joined to a footing."@en ;
+  skos:definition "Die Bodenplatte liegt auf einem Fundament auf oder ist mit ihm verbunden."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-WATER ;
+  dcterms:identifier "DT-SLAB-BASE-X-FOOTING-BEARING" .
+
+:IF-SLAB-BASE-X-COLUMN a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-BASE-X-COLUMN" ;
+  skos:prefLabel "Base slab / Column"@en ;
+  skos:prefLabel "Bodenplatte / Stütze"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-BASE and ARC-COLUMN."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-BASE und ARC-COLUMN."@de ;
+  skos:narrower :DT-SLAB-BASE-X-COLUMN-FOOT ;
+  dcterms:identifier "IF-SLAB-BASE-X-COLUMN" .
+
+:DT-SLAB-BASE-X-COLUMN-FOOT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-BASE-X-COLUMN ;
+  skos:notation "DT-SLAB-BASE-X-COLUMN-FOOT" ;
+  skos:prefLabel "Column on base slab"@en ;
+  skos:prefLabel "Stützenfuss auf Bodenplatte"@de ;
+  skos:definition "A column stands on the base slab."@en ;
+  skos:definition "Eine Stütze steht auf der Bodenplatte."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-WATER ;
+  dcterms:identifier "DT-SLAB-BASE-X-COLUMN-FOOT" .
+
+:IF-SLAB-BASE-X-STAIR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-BASE-X-STAIR" ;
+  skos:prefLabel "Base slab / Stair"@en ;
+  skos:prefLabel "Bodenplatte / Treppe"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-BASE and ARC-STAIR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-BASE und ARC-STAIR."@de ;
+  skos:narrower :DT-SLAB-BASE-X-STAIR-FOOT ;
+  dcterms:identifier "IF-SLAB-BASE-X-STAIR" .
+
+:DT-SLAB-BASE-X-STAIR-FOOT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-BASE-X-STAIR ;
+  skos:notation "DT-SLAB-BASE-X-STAIR-FOOT" ;
+  skos:prefLabel "Stair foot on base slab"@en ;
+  skos:prefLabel "Treppenfuss auf Bodenplatte"@de ;
+  skos:definition "The lowest stair flight starts on the base slab."@en ;
+  skos:definition "Der unterste Treppenlauf beginnt auf der Bodenplatte."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-SLAB-BASE-X-STAIR-FOOT" .
+
+:IF-SLAB-BASE-X-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-BASE-X-WINDOW" ;
+  skos:prefLabel "Base slab / Window"@en ;
+  skos:prefLabel "Bodenplatte / Fenster"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-BASE and WINDOW."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-BASE und WINDOW."@de ;
+  skos:narrower :DT-SLAB-BASE-X-WINDOW-THRESHOLD ;
+  dcterms:identifier "IF-SLAB-BASE-X-WINDOW" .
+
+:DT-SLAB-BASE-X-WINDOW-THRESHOLD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-BASE-X-WINDOW ;
+  skos:notation "DT-SLAB-BASE-X-WINDOW-THRESHOLD" ;
+  skos:prefLabel "Floor-level window at ground level"@en ;
+  skos:prefLabel "Bodentiefes Fenster auf Terrainhöhe"@de ;
+  skos:definition "Lower connection of a floor-level window to the base slab."@en ;
+  skos:definition "Unterer Anschluss eines bodentiefen Fensters an die Bodenplatte."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-SLAB-BASE-X-WINDOW-THRESHOLD" .
+
+:IF-SLAB-BASE-X-DOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-BASE-X-DOOR" ;
+  skos:prefLabel "Base slab / Door"@en ;
+  skos:prefLabel "Bodenplatte / Tür"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-BASE and DOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-BASE und DOOR."@de ;
+  skos:narrower :DT-SLAB-BASE-X-DOOR-THRESHOLD ;
+  dcterms:identifier "IF-SLAB-BASE-X-DOOR" .
+
+:DT-SLAB-BASE-X-DOOR-THRESHOLD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-BASE-X-DOOR ;
+  skos:notation "DT-SLAB-BASE-X-DOOR-THRESHOLD" ;
+  skos:prefLabel "Exterior door threshold on base slab"@en ;
+  skos:prefLabel "Aussentürschwelle auf Bodenplatte"@de ;
+  skos:definition "Lower connection of an exterior door to the base slab."@en ;
+  skos:definition "Unterer Anschluss einer Aussentür an die Bodenplatte."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-SLAB-BASE-X-DOOR-THRESHOLD" .
+
+:IF-SLAB-FLOOR-X-SLAB-FLOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-FLOOR-X-SLAB-FLOOR" ;
+  skos:prefLabel "Floor slab / Floor slab"@en ;
+  skos:prefLabel "Geschossdecke / Geschossdecke"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-FLOOR and ARC-SLAB-FLOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-FLOOR und ARC-SLAB-FLOOR."@de ;
+  skos:narrower :DT-SLAB-FLOOR-X-SLAB-FLOOR-JOINT, :DT-SLAB-FLOOR-X-SLAB-FLOOR-STEP ;
+  dcterms:identifier "IF-SLAB-FLOOR-X-SLAB-FLOOR" .
+
+:DT-SLAB-FLOOR-X-SLAB-FLOOR-JOINT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-FLOOR-X-SLAB-FLOOR ;
+  skos:notation "DT-SLAB-FLOOR-X-SLAB-FLOOR-JOINT" ;
+  skos:prefLabel "Floor slab joint"@en ;
+  skos:prefLabel "Fuge Geschossdecke"@de ;
+  skos:definition "Construction, element, or movement joint between two slab sections."@en ;
+  skos:definition "Arbeits-, Element- oder Dilatationsfuge zwischen zwei Deckenabschnitten."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FIRE, ifn:IFN-SOUND, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-SLAB-FLOOR-X-SLAB-FLOOR-JOINT" .
+
+:DT-SLAB-FLOOR-X-SLAB-FLOOR-STEP a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-FLOOR-X-SLAB-FLOOR ;
+  skos:notation "DT-SLAB-FLOOR-X-SLAB-FLOOR-STEP" ;
+  skos:prefLabel "Floor slab step"@en ;
+  skos:prefLabel "Deckenversatz"@de ;
+  skos:definition "Two slab sections at different heights meet."@en ;
+  skos:definition "Zwei Deckenabschnitte auf unterschiedlicher Höhe treffen zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD ;
+  dcterms:identifier "DT-SLAB-FLOOR-X-SLAB-FLOOR-STEP" .
+
+:IF-SLAB-FLOOR-X-SLAB-BALCONY a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-FLOOR-X-SLAB-BALCONY" ;
+  skos:prefLabel "Floor slab / Balcony slab"@en ;
+  skos:prefLabel "Geschossdecke / Balkon"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-FLOOR and ARC-SLAB-BALCONY."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-FLOOR und ARC-SLAB-BALCONY."@de ;
+  skos:narrower :DT-SLAB-FLOOR-X-SLAB-BALCONY-THERMAL-BREAK ;
+  dcterms:identifier "IF-SLAB-FLOOR-X-SLAB-BALCONY" .
+
+:DT-SLAB-FLOOR-X-SLAB-BALCONY-THERMAL-BREAK a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-FLOOR-X-SLAB-BALCONY ;
+  skos:notation "DT-SLAB-FLOOR-X-SLAB-BALCONY-THERMAL-BREAK" ;
+  skos:prefLabel "Balcony slab connection"@en ;
+  skos:prefLabel "Kragplattenanschluss"@de ;
+  skos:definition "The balcony slab is connected to the floor slab through a thermal break."@en ;
+  skos:definition "Die Balkonplatte ist thermisch getrennt an die Geschossdecke angeschlossen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-SLAB-FLOOR-X-SLAB-BALCONY-THERMAL-BREAK" .
+
+:IF-SLAB-FLOOR-X-COLUMN a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-FLOOR-X-COLUMN" ;
+  skos:prefLabel "Floor slab / Column"@en ;
+  skos:prefLabel "Geschossdecke / Stütze"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-FLOOR and ARC-COLUMN."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-FLOOR und ARC-COLUMN."@de ;
+  skos:narrower :DT-SLAB-FLOOR-X-COLUMN-HEAD, :DT-SLAB-FLOOR-X-COLUMN-FOOT ;
+  dcterms:identifier "IF-SLAB-FLOOR-X-COLUMN" .
+
+:DT-SLAB-FLOOR-X-COLUMN-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-FLOOR-X-COLUMN ;
+  skos:notation "DT-SLAB-FLOOR-X-COLUMN-HEAD" ;
+  skos:prefLabel "Column head at slab"@en ;
+  skos:prefLabel "Stützenkopf an Geschossdecke"@de ;
+  skos:definition "The floor slab bears on a column."@en ;
+  skos:definition "Die Geschossdecke liegt auf einer Stütze auf."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FIRE ;
+  dcterms:identifier "DT-SLAB-FLOOR-X-COLUMN-HEAD" .
+
+:DT-SLAB-FLOOR-X-COLUMN-FOOT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-FLOOR-X-COLUMN ;
+  skos:notation "DT-SLAB-FLOOR-X-COLUMN-FOOT" ;
+  skos:prefLabel "Column foot on slab"@en ;
+  skos:prefLabel "Stützenfuss auf Geschossdecke"@de ;
+  skos:definition "A column stands on the floor slab."@en ;
+  skos:definition "Eine Stütze steht auf der Geschossdecke."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD ;
+  dcterms:identifier "DT-SLAB-FLOOR-X-COLUMN-FOOT" .
+
+:IF-SLAB-FLOOR-X-BEAM a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-FLOOR-X-BEAM" ;
+  skos:prefLabel "Floor slab / Beam"@en ;
+  skos:prefLabel "Geschossdecke / Unterzug oder Überzug"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-FLOOR and ARC-BEAM."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-FLOOR und ARC-BEAM."@de ;
+  skos:narrower :DT-SLAB-FLOOR-X-BEAM-BEARING ;
+  dcterms:identifier "IF-SLAB-FLOOR-X-BEAM" .
+
+:DT-SLAB-FLOOR-X-BEAM-BEARING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-FLOOR-X-BEAM ;
+  skos:notation "DT-SLAB-FLOOR-X-BEAM-BEARING" ;
+  skos:prefLabel "Floor slab on beam"@en ;
+  skos:prefLabel "Geschossdecke auf Träger"@de ;
+  skos:definition "The floor slab bears on or is joined to a beam."@en ;
+  skos:definition "Die Geschossdecke liegt auf einem Träger auf oder ist mit ihm verbunden."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FIRE ;
+  dcterms:identifier "DT-SLAB-FLOOR-X-BEAM-BEARING" .
+
+:IF-SLAB-FLOOR-X-STAIR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-FLOOR-X-STAIR" ;
+  skos:prefLabel "Floor slab / Stair"@en ;
+  skos:prefLabel "Geschossdecke / Treppe"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-FLOOR and ARC-STAIR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-FLOOR und ARC-STAIR."@de ;
+  skos:narrower :DT-SLAB-FLOOR-X-STAIR-SUPPORT ;
+  dcterms:identifier "IF-SLAB-FLOOR-X-STAIR" .
+
+:DT-SLAB-FLOOR-X-STAIR-SUPPORT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-FLOOR-X-STAIR ;
+  skos:notation "DT-SLAB-FLOOR-X-STAIR-SUPPORT" ;
+  skos:prefLabel "Stair to floor slab"@en ;
+  skos:prefLabel "Treppenauflager Geschossdecke"@de ;
+  skos:definition "A stair flight starts or ends at the floor slab."@en ;
+  skos:definition "Ein Treppenlauf beginnt oder endet an der Geschossdecke."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-SLAB-FLOOR-X-STAIR-SUPPORT" .
+
+:IF-SLAB-FLOOR-X-RAILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-FLOOR-X-RAILING" ;
+  skos:prefLabel "Floor slab / Railing and fall protection"@en ;
+  skos:prefLabel "Geschossdecke / Geländer und Absturzsicherung"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-FLOOR and ARC-RAILING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-FLOOR und ARC-RAILING."@de ;
+  skos:narrower :DT-SLAB-FLOOR-X-RAILING-FIXING ;
+  dcterms:identifier "IF-SLAB-FLOOR-X-RAILING" .
+
+:DT-SLAB-FLOOR-X-RAILING-FIXING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-FLOOR-X-RAILING ;
+  skos:notation "DT-SLAB-FLOOR-X-RAILING-FIXING" ;
+  skos:prefLabel "Railing at slab edge"@en ;
+  skos:prefLabel "Geländer an Deckenrand"@de ;
+  skos:definition "A railing is fixed to the open edge of a floor slab."@en ;
+  skos:definition "Ein Geländer ist am freien Rand einer Geschossdecke befestigt."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FALL-PROTECTION ;
+  dcterms:identifier "DT-SLAB-FLOOR-X-RAILING-FIXING" .
+
+:IF-SLAB-FLOOR-X-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-FLOOR-X-WINDOW" ;
+  skos:prefLabel "Floor slab / Window"@en ;
+  skos:prefLabel "Geschossdecke / Fenster"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-FLOOR and WINDOW."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-FLOOR und WINDOW."@de ;
+  skos:narrower :DT-SLAB-FLOOR-X-WINDOW-THRESHOLD ;
+  dcterms:identifier "IF-SLAB-FLOOR-X-WINDOW" .
+
+:DT-SLAB-FLOOR-X-WINDOW-THRESHOLD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-FLOOR-X-WINDOW ;
+  skos:notation "DT-SLAB-FLOOR-X-WINDOW-THRESHOLD" ;
+  skos:prefLabel "Floor-level window on floor slab"@en ;
+  skos:prefLabel "Bodentiefes Fenster auf Geschossdecke"@de ;
+  skos:definition "Lower connection of a floor-level window to the floor slab."@en ;
+  skos:definition "Unterer Anschluss eines bodentiefen Fensters an die Geschossdecke."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER, ifn:IFN-FIRE, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-SLAB-FLOOR-X-WINDOW-THRESHOLD" .
+
+:IF-SLAB-FLOOR-X-DOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-FLOOR-X-DOOR" ;
+  skos:prefLabel "Floor slab / Door"@en ;
+  skos:prefLabel "Geschossdecke / Tür"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-FLOOR and DOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-FLOOR und DOOR."@de ;
+  skos:narrower :DT-SLAB-FLOOR-X-DOOR-THRESHOLD ;
+  dcterms:identifier "IF-SLAB-FLOOR-X-DOOR" .
+
+:DT-SLAB-FLOOR-X-DOOR-THRESHOLD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-FLOOR-X-DOOR ;
+  skos:notation "DT-SLAB-FLOOR-X-DOOR-THRESHOLD" ;
+  skos:prefLabel "Exterior door threshold on floor slab"@en ;
+  skos:prefLabel "Aussentürschwelle auf Geschossdecke"@de ;
+  skos:definition "Lower connection of an exterior door to the floor slab, including access to a balcony."@en ;
+  skos:definition "Unterer Anschluss einer Aussentür an die Geschossdecke, auch beim Zugang zu einem Balkon."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER, ifn:IFN-SOUND ;
+  dcterms:identifier "DT-SLAB-FLOOR-X-DOOR-THRESHOLD" .
+
+:IF-SLAB-BALCONY-X-RAILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-SLAB-BALCONY-X-RAILING" ;
+  skos:prefLabel "Balcony slab / Railing and fall protection"@en ;
+  skos:prefLabel "Balkon / Geländer und Absturzsicherung"@de ;
+  skos:definition "Interface between the elements ARC-SLAB-BALCONY and ARC-RAILING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-SLAB-BALCONY und ARC-RAILING."@de ;
+  skos:narrower :DT-SLAB-BALCONY-X-RAILING-FIXING ;
+  dcterms:identifier "IF-SLAB-BALCONY-X-RAILING" .
+
+:DT-SLAB-BALCONY-X-RAILING-FIXING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-SLAB-BALCONY-X-RAILING ;
+  skos:notation "DT-SLAB-BALCONY-X-RAILING-FIXING" ;
+  skos:prefLabel "Railing on balcony slab"@en ;
+  skos:prefLabel "Geländer an Balkonplatte"@de ;
+  skos:definition "A railing is fixed to the top or front of the balcony slab."@en ;
+  skos:definition "Ein Geländer ist auf oder an der Stirn der Balkonplatte befestigt."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-WATER, ifn:IFN-FALL-PROTECTION ;
+  dcterms:identifier "DT-SLAB-BALCONY-X-RAILING-FIXING" .
+
+:IF-ROOF-FLAT-X-ROOF-FLAT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-ROOF-FLAT-X-ROOF-FLAT" ;
+  skos:prefLabel "Flat roof / Flat roof"@en ;
+  skos:prefLabel "Flachdach / Flachdach"@de ;
+  skos:definition "Interface between the elements ARC-ROOF-FLAT and ARC-ROOF-FLAT."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-ROOF-FLAT und ARC-ROOF-FLAT."@de ;
+  skos:narrower :DT-ROOF-FLAT-X-ROOF-FLAT-MOVEMENT-JOINT ;
+  dcterms:identifier "IF-ROOF-FLAT-X-ROOF-FLAT" .
+
+:DT-ROOF-FLAT-X-ROOF-FLAT-MOVEMENT-JOINT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-FLAT-X-ROOF-FLAT ;
+  skos:notation "DT-ROOF-FLAT-X-ROOF-FLAT-MOVEMENT-JOINT" ;
+  skos:prefLabel "Flat roof movement joint"@en ;
+  skos:prefLabel "Dilatationsfuge Flachdach"@de ;
+  skos:definition "Joint through structure, insulation, and waterproofing between two roof sections."@en ;
+  skos:definition "Fuge durch Tragwerk, Dämmung und Abdichtung zwischen zwei Dachabschnitten."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER, ifn:IFN-FIRE, ifn:IFN-MOVEMENT ;
+  dcterms:identifier "DT-ROOF-FLAT-X-ROOF-FLAT-MOVEMENT-JOINT" .
+
+:IF-ROOF-FLAT-X-ROOF-PITCH a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-ROOF-FLAT-X-ROOF-PITCH" ;
+  skos:prefLabel "Flat roof / Pitched roof"@en ;
+  skos:prefLabel "Flachdach / Steildach"@de ;
+  skos:definition "Interface between the elements ARC-ROOF-FLAT and ARC-ROOF-PITCH."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-ROOF-FLAT und ARC-ROOF-PITCH."@de ;
+  skos:narrower :DT-ROOF-FLAT-X-ROOF-PITCH-TRANSITION ;
+  dcterms:identifier "IF-ROOF-FLAT-X-ROOF-PITCH" .
+
+:DT-ROOF-FLAT-X-ROOF-PITCH-TRANSITION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-FLAT-X-ROOF-PITCH ;
+  skos:notation "DT-ROOF-FLAT-X-ROOF-PITCH-TRANSITION" ;
+  skos:prefLabel "Flat roof to pitched roof"@en ;
+  skos:prefLabel "Flachdach an Steildach"@de ;
+  skos:definition "A flat roof meets a pitched roof."@en ;
+  skos:definition "Ein Flachdach trifft auf ein Steildach."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-ROOF-FLAT-X-ROOF-PITCH-TRANSITION" .
+
+:IF-ROOF-FLAT-X-ROOF-DRAIN a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-ROOF-FLAT-X-ROOF-DRAIN" ;
+  skos:prefLabel "Flat roof / Tapered roof insulation"@en ;
+  skos:prefLabel "Flachdach / Gefälledämmung"@de ;
+  skos:definition "Interface between the elements ARC-ROOF-FLAT and ARC-ROOF-DRAIN."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-ROOF-FLAT und ARC-ROOF-DRAIN."@de ;
+  skos:narrower :DT-ROOF-FLAT-X-ROOF-DRAIN-OUTLET ;
+  dcterms:identifier "IF-ROOF-FLAT-X-ROOF-DRAIN" .
+
+:DT-ROOF-FLAT-X-ROOF-DRAIN-OUTLET a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-FLAT-X-ROOF-DRAIN ;
+  skos:notation "DT-ROOF-FLAT-X-ROOF-DRAIN-OUTLET" ;
+  skos:prefLabel "Roof outlet"@en ;
+  skos:prefLabel "Dachwassereinlauf"@de ;
+  skos:definition "Low point of the tapered insulation with the roof outlet through the flat roof."@en ;
+  skos:definition "Tiefpunkt der Gefälledämmung mit Dachwassereinlauf durch das Flachdach."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-ROOF-FLAT-X-ROOF-DRAIN-OUTLET" .
+
+:IF-ROOF-FLAT-X-RAILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-ROOF-FLAT-X-RAILING" ;
+  skos:prefLabel "Flat roof / Railing and fall protection"@en ;
+  skos:prefLabel "Flachdach / Geländer und Absturzsicherung"@de ;
+  skos:definition "Interface between the elements ARC-ROOF-FLAT and ARC-RAILING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-ROOF-FLAT und ARC-RAILING."@de ;
+  skos:narrower :DT-ROOF-FLAT-X-RAILING-FIXING ;
+  dcterms:identifier "IF-ROOF-FLAT-X-RAILING" .
+
+:DT-ROOF-FLAT-X-RAILING-FIXING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-FLAT-X-RAILING ;
+  skos:notation "DT-ROOF-FLAT-X-RAILING-FIXING" ;
+  skos:prefLabel "Railing on flat roof"@en ;
+  skos:prefLabel "Geländer auf Flachdach"@de ;
+  skos:definition "A railing or fall protection is fixed to the flat roof or its edge."@en ;
+  skos:definition "Ein Geländer oder eine Absturzsicherung ist am Flachdach oder dessen Rand befestigt."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-WATER, ifn:IFN-FALL-PROTECTION ;
+  dcterms:identifier "DT-ROOF-FLAT-X-RAILING-FIXING" .
+
+:IF-ROOF-FLAT-X-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-ROOF-FLAT-X-WINDOW" ;
+  skos:prefLabel "Flat roof / Window"@en ;
+  skos:prefLabel "Flachdach / Fenster"@de ;
+  skos:definition "Interface between the elements ARC-ROOF-FLAT and WINDOW."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-ROOF-FLAT und WINDOW."@de ;
+  skos:narrower :DT-ROOF-FLAT-X-WINDOW-ROOFLIGHT, :DT-ROOF-FLAT-X-WINDOW-THRESHOLD ;
+  dcterms:identifier "IF-ROOF-FLAT-X-WINDOW" .
+
+:DT-ROOF-FLAT-X-WINDOW-ROOFLIGHT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-FLAT-X-WINDOW ;
+  skos:notation "DT-ROOF-FLAT-X-WINDOW-ROOFLIGHT" ;
+  skos:prefLabel "Rooflight in flat roof"@en ;
+  skos:prefLabel "Oberlicht im Flachdach"@de ;
+  skos:definition "Perimeter connection of a rooflight to the flat roof."@en ;
+  skos:definition "Umlaufender Anschluss eines Oberlichts an das Flachdach."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-ROOF-FLAT-X-WINDOW-ROOFLIGHT" .
+
+:DT-ROOF-FLAT-X-WINDOW-THRESHOLD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-FLAT-X-WINDOW ;
+  skos:notation "DT-ROOF-FLAT-X-WINDOW-THRESHOLD" ;
+  skos:prefLabel "Floor-level window at roof terrace"@en ;
+  skos:prefLabel "Bodentiefes Fenster an Dachterrasse"@de ;
+  skos:definition "Lower connection of a floor-level window to a flat roof used as a terrace."@en ;
+  skos:definition "Unterer Anschluss eines bodentiefen Fensters an ein als Terrasse genutztes Flachdach."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-ROOF-FLAT-X-WINDOW-THRESHOLD" .
+
+:IF-ROOF-FLAT-X-DOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-ROOF-FLAT-X-DOOR" ;
+  skos:prefLabel "Flat roof / Door"@en ;
+  skos:prefLabel "Flachdach / Tür"@de ;
+  skos:definition "Interface between the elements ARC-ROOF-FLAT and DOOR."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-ROOF-FLAT und DOOR."@de ;
+  skos:narrower :DT-ROOF-FLAT-X-DOOR-THRESHOLD ;
+  dcterms:identifier "IF-ROOF-FLAT-X-DOOR" .
+
+:DT-ROOF-FLAT-X-DOOR-THRESHOLD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-FLAT-X-DOOR ;
+  skos:notation "DT-ROOF-FLAT-X-DOOR-THRESHOLD" ;
+  skos:prefLabel "Door threshold at roof terrace"@en ;
+  skos:prefLabel "Türschwelle an Dachterrasse"@de ;
+  skos:definition "Lower connection of an exterior door to a flat roof or roof terrace."@en ;
+  skos:definition "Unterer Anschluss einer Aussentür an ein Flachdach oder eine Dachterrasse."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-ROOF-FLAT-X-DOOR-THRESHOLD" .
+
+:IF-ROOF-PITCH-X-ROOF-PITCH a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-ROOF-PITCH-X-ROOF-PITCH" ;
+  skos:prefLabel "Pitched roof / Pitched roof"@en ;
+  skos:prefLabel "Steildach / Steildach"@de ;
+  skos:definition "Interface between the elements ARC-ROOF-PITCH and ARC-ROOF-PITCH."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-ROOF-PITCH und ARC-ROOF-PITCH."@de ;
+  skos:narrower :DT-ROOF-PITCH-X-ROOF-PITCH-RIDGE, :DT-ROOF-PITCH-X-ROOF-PITCH-HIP, :DT-ROOF-PITCH-X-ROOF-PITCH-VALLEY ;
+  dcterms:identifier "IF-ROOF-PITCH-X-ROOF-PITCH" .
+
+:DT-ROOF-PITCH-X-ROOF-PITCH-RIDGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-PITCH-X-ROOF-PITCH ;
+  skos:notation "DT-ROOF-PITCH-X-ROOF-PITCH-RIDGE" ;
+  skos:prefLabel "Ridge"@en ;
+  skos:prefLabel "First"@de ;
+  skos:definition "Two roof slopes meet at the upper horizontal edge."@en ;
+  skos:definition "Zwei Dachflächen treffen an der oberen horizontalen Kante zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-ROOF-PITCH-X-ROOF-PITCH-RIDGE" .
+
+:DT-ROOF-PITCH-X-ROOF-PITCH-HIP a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-PITCH-X-ROOF-PITCH ;
+  skos:notation "DT-ROOF-PITCH-X-ROOF-PITCH-HIP" ;
+  skos:prefLabel "Hip"@en ;
+  skos:prefLabel "Grat"@de ;
+  skos:definition "Two roof slopes meet at a sloping external edge."@en ;
+  skos:definition "Zwei Dachflächen treffen an einer geneigten Aussenkante zusammen."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-ROOF-PITCH-X-ROOF-PITCH-HIP" .
+
+:DT-ROOF-PITCH-X-ROOF-PITCH-VALLEY a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-PITCH-X-ROOF-PITCH ;
+  skos:notation "DT-ROOF-PITCH-X-ROOF-PITCH-VALLEY" ;
+  skos:prefLabel "Valley"@en ;
+  skos:prefLabel "Kehle"@de ;
+  skos:definition "Two roof slopes meet at a sloping internal edge that collects water."@en ;
+  skos:definition "Zwei Dachflächen treffen an einer geneigten Innenkante zusammen, in der Wasser abläuft."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-ROOF-PITCH-X-ROOF-PITCH-VALLEY" .
+
+:IF-ROOF-PITCH-X-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-ROOF-PITCH-X-WINDOW" ;
+  skos:prefLabel "Pitched roof / Window"@en ;
+  skos:prefLabel "Steildach / Fenster"@de ;
+  skos:definition "Interface between the elements ARC-ROOF-PITCH and WINDOW."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-ROOF-PITCH und WINDOW."@de ;
+  skos:narrower :DT-ROOF-PITCH-X-WINDOW-ROOF-WINDOW ;
+  dcterms:identifier "IF-ROOF-PITCH-X-WINDOW" .
+
+:DT-ROOF-PITCH-X-WINDOW-ROOF-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-ROOF-PITCH-X-WINDOW ;
+  skos:notation "DT-ROOF-PITCH-X-WINDOW-ROOF-WINDOW" ;
+  skos:prefLabel "Roof window in pitched roof"@en ;
+  skos:prefLabel "Dachfenster im Steildach"@de ;
+  skos:definition "Perimeter connection of a roof window to the pitched roof."@en ;
+  skos:definition "Umlaufender Anschluss eines Dachfensters an das Steildach."@de ;
+  pbs:interfaceGeometry "line" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-THERMAL, ifn:IFN-AIRTIGHT, ifn:IFN-WATER ;
+  dcterms:identifier "DT-ROOF-PITCH-X-WINDOW-ROOF-WINDOW" .
+
+:IF-FOOTING-X-COLUMN a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-FOOTING-X-COLUMN" ;
+  skos:prefLabel "Footing / Column"@en ;
+  skos:prefLabel "Fundament / Stütze"@de ;
+  skos:definition "Interface between the elements ARC-FOOTING and ARC-COLUMN."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-FOOTING und ARC-COLUMN."@de ;
+  skos:narrower :DT-FOOTING-X-COLUMN-FOOT ;
+  dcterms:identifier "IF-FOOTING-X-COLUMN" .
+
+:DT-FOOTING-X-COLUMN-FOOT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-FOOTING-X-COLUMN ;
+  skos:notation "DT-FOOTING-X-COLUMN-FOOT" ;
+  skos:prefLabel "Column on footing"@en ;
+  skos:prefLabel "Stützenfuss auf Fundament"@de ;
+  skos:definition "A column stands on a footing."@en ;
+  skos:definition "Eine Stütze steht auf einem Fundament."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-WATER ;
+  dcterms:identifier "DT-FOOTING-X-COLUMN-FOOT" .
+
+:IF-COLUMN-X-BEAM a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-COLUMN-X-BEAM" ;
+  skos:prefLabel "Column / Beam"@en ;
+  skos:prefLabel "Stütze / Unterzug oder Überzug"@de ;
+  skos:definition "Interface between the elements ARC-COLUMN and ARC-BEAM."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-COLUMN und ARC-BEAM."@de ;
+  skos:narrower :DT-COLUMN-X-BEAM-BEARING ;
+  dcterms:identifier "IF-COLUMN-X-BEAM" .
+
+:DT-COLUMN-X-BEAM-BEARING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-COLUMN-X-BEAM ;
+  skos:notation "DT-COLUMN-X-BEAM-BEARING" ;
+  skos:prefLabel "Beam to column"@en ;
+  skos:prefLabel "Träger an Stütze"@de ;
+  skos:definition "A beam bears on or is joined to a column."@en ;
+  skos:definition "Ein Träger liegt auf einer Stütze auf oder ist mit ihr verbunden."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FIRE ;
+  dcterms:identifier "DT-COLUMN-X-BEAM-BEARING" .
+
+:IF-BEAM-X-BEAM a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-BEAM-X-BEAM" ;
+  skos:prefLabel "Beam / Beam"@en ;
+  skos:prefLabel "Unterzug oder Überzug / Unterzug oder Überzug"@de ;
+  skos:definition "Interface between the elements ARC-BEAM and ARC-BEAM."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-BEAM und ARC-BEAM."@de ;
+  skos:narrower :DT-BEAM-X-BEAM-BEARING ;
+  dcterms:identifier "IF-BEAM-X-BEAM" .
+
+:DT-BEAM-X-BEAM-BEARING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-BEAM-X-BEAM ;
+  skos:notation "DT-BEAM-X-BEAM-BEARING" ;
+  skos:prefLabel "Beam to beam"@en ;
+  skos:prefLabel "Träger an Träger"@de ;
+  skos:definition "A secondary beam is joined to a primary beam, or two beams are spliced."@en ;
+  skos:definition "Ein Nebenträger ist an einen Hauptträger angeschlossen, oder zwei Träger sind gestossen."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FIRE ;
+  dcterms:identifier "DT-BEAM-X-BEAM-BEARING" .
+
+:IF-STAIR-X-RAILING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IF-STAIR-X-RAILING" ;
+  skos:prefLabel "Stair / Railing and fall protection"@en ;
+  skos:prefLabel "Treppe / Geländer und Absturzsicherung"@de ;
+  skos:definition "Interface between the elements ARC-STAIR and ARC-RAILING."@en ;
+  skos:definition "Schnittstelle zwischen den Bauteilen ARC-STAIR und ARC-RAILING."@de ;
+  skos:narrower :DT-STAIR-X-RAILING-FIXING ;
+  dcterms:identifier "IF-STAIR-X-RAILING" .
+
+:DT-STAIR-X-RAILING-FIXING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:broader :IF-STAIR-X-RAILING ;
+  skos:notation "DT-STAIR-X-RAILING-FIXING" ;
+  skos:prefLabel "Railing on stair"@en ;
+  skos:prefLabel "Geländer an Treppe"@de ;
+  skos:definition "A railing is fixed to the stair flight or landing."@en ;
+  skos:definition "Ein Geländer ist am Treppenlauf oder Podest befestigt."@de ;
+  pbs:interfaceGeometry "point" ;
+  pbs:interfaceFunction ifn:IFN-LOAD, ifn:IFN-FALL-PROTECTION ;
+  dcterms:identifier "DT-STAIR-X-RAILING-FIXING" .
