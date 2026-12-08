@@ -1,0 +1,203 @@
+@prefix if: <https://pragmaticbim.ch/c/element-interface/> .
+@prefix el: <https://pragmaticbim.ch/c/elementplan-element/> .
+@prefix pbs: <https://schema.pragmaticbim.ch/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+map:element-interfaces-to-elementplan-elements a dcterms:Dataset ;
+  dcterms:title "Element interfaces to Elementplan elements mapping"@en ;
+  dcterms:title "Mapping Bauteilschnittstellen zu Elementplan Bauteilen"@de ;
+  dcterms:references if:scheme, el:scheme ;
+  dcterms:issued "2026-12-08" ;
+  dcterms:description "Links each interface to the one or two elements that form it (pbs:interfaceElement; one value when an element meets another of the same kind) and each detail type to further elements usually shown in the detail (pbs:involvedElement). Regenerate with scripts/generate_interface_vocabulary.py."@en ;
+  dcterms:description "Verknüpft jede Schnittstelle mit dem oder den zwei Bauteilen, die sie bilden (pbs:interfaceElement; ein Wert, wenn zwei gleichartige Bauteile aufeinandertreffen), und jeden Detailtyp mit weiteren, üblicherweise im Detail gezeigten Bauteilen (pbs:involvedElement). Regenerieren mit scripts/generate_interface_vocabulary.py."@de .
+
+if:IF-WALL-EXT-X-WALL-EXT pbs:interfaceElement el:ARC-WALL-EXT .
+if:DT-WALL-EXT-X-WALL-EXT-CORNER-EXTERNAL pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+if:DT-WALL-EXT-X-WALL-EXT-CORNER-INTERNAL pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+if:DT-WALL-EXT-X-WALL-EXT-MOVEMENT-JOINT pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+if:DT-WALL-EXT-X-WALL-EXT-TRANSITION pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+
+if:IF-WALL-EXT-X-WALL-INT-LB pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-WALL-INT-LB .
+
+if:IF-WALL-EXT-X-WALL-INT pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-WALL-INT .
+
+if:IF-WALL-EXT-X-WALL-CLAD-EXT pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-WALL-CLAD-EXT .
+
+if:IF-WALL-EXT-X-FLOOR-COV pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-FLOOR-COV .
+if:DT-WALL-EXT-X-FLOOR-COV-EDGE pbs:involvedElement el:ARC-WALL-CLAD .
+
+if:IF-WALL-EXT-X-CEILING pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-CEILING .
+if:DT-WALL-EXT-X-CEILING-EDGE pbs:involvedElement el:ARC-WALL-CLAD .
+
+if:IF-WALL-EXT-X-SLAB-BASE pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-SLAB-BASE .
+if:DT-WALL-EXT-X-SLAB-BASE-PLINTH pbs:involvedElement el:ARC-WALL-CLAD-EXT, el:ARC-FLOOR-COV .
+if:DT-WALL-EXT-X-SLAB-BASE-BELOW-GROUND pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-WALL-EXT-X-SLAB-FLOOR pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-SLAB-FLOOR .
+if:DT-WALL-EXT-X-SLAB-FLOOR-BEARING pbs:involvedElement el:ARC-WALL-CLAD-EXT, el:ARC-FLOOR-COV .
+if:DT-WALL-EXT-X-SLAB-FLOOR-SLAB-EDGE pbs:involvedElement el:ARC-FLOOR-COV, el:ARC-CEILING .
+if:DT-WALL-EXT-X-SLAB-FLOOR-OVERHANG pbs:involvedElement el:ARC-WALL-CLAD-EXT, el:ARC-FLOOR-COV .
+
+if:IF-WALL-EXT-X-SLAB-BALCONY pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-SLAB-BALCONY .
+if:DT-WALL-EXT-X-SLAB-BALCONY-UPSTAND pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+
+if:IF-WALL-EXT-X-ROOF-FLAT pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-ROOF-FLAT .
+if:DT-WALL-EXT-X-ROOF-FLAT-PARAPET pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+if:DT-WALL-EXT-X-ROOF-FLAT-ROOF-EDGE pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+if:DT-WALL-EXT-X-ROOF-FLAT-RISING-WALL pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+
+if:IF-WALL-EXT-X-ROOF-PITCH pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-ROOF-PITCH .
+if:DT-WALL-EXT-X-ROOF-PITCH-EAVES pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+if:DT-WALL-EXT-X-ROOF-PITCH-VERGE pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+if:DT-WALL-EXT-X-ROOF-PITCH-RISING-WALL pbs:involvedElement el:ARC-WALL-CLAD-EXT .
+
+if:IF-WALL-EXT-X-FOOTING pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-FOOTING .
+
+if:IF-WALL-EXT-X-COLUMN pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-COLUMN .
+
+if:IF-WALL-EXT-X-BEAM pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-BEAM .
+
+if:IF-WALL-EXT-X-RAILING pbs:interfaceElement el:ARC-WALL-EXT, el:ARC-RAILING .
+if:DT-WALL-EXT-X-RAILING-FIXING pbs:involvedElement el:ARC-WALL-CLAD-EXT, el:WINDOW .
+
+if:IF-WALL-EXT-X-WINDOW pbs:interfaceElement el:ARC-WALL-EXT, el:WINDOW .
+if:DT-WALL-EXT-X-WINDOW-HEAD pbs:involvedElement el:ARC-WALL-CLAD-EXT, el:ARC-WALL-CLAD .
+if:DT-WALL-EXT-X-WINDOW-JAMB pbs:involvedElement el:ARC-WALL-CLAD-EXT, el:ARC-WALL-CLAD .
+if:DT-WALL-EXT-X-WINDOW-SILL pbs:involvedElement el:ARC-WALL-CLAD-EXT, el:ARC-WALL-CLAD .
+
+if:IF-WALL-EXT-X-DOOR pbs:interfaceElement el:ARC-WALL-EXT, el:DOOR .
+if:DT-WALL-EXT-X-DOOR-HEAD pbs:involvedElement el:ARC-WALL-CLAD-EXT, el:ARC-WALL-CLAD .
+if:DT-WALL-EXT-X-DOOR-JAMB pbs:involvedElement el:ARC-WALL-CLAD-EXT, el:ARC-WALL-CLAD .
+
+if:IF-WALL-INT-LB-X-WALL-INT-LB pbs:interfaceElement el:ARC-WALL-INT-LB .
+
+if:IF-WALL-INT-LB-X-WALL-INT pbs:interfaceElement el:ARC-WALL-INT-LB, el:ARC-WALL-INT .
+
+if:IF-WALL-INT-LB-X-FLOOR-COV pbs:interfaceElement el:ARC-WALL-INT-LB, el:ARC-FLOOR-COV .
+if:DT-WALL-INT-LB-X-FLOOR-COV-EDGE pbs:involvedElement el:ARC-WALL-CLAD .
+
+if:IF-WALL-INT-LB-X-CEILING pbs:interfaceElement el:ARC-WALL-INT-LB, el:ARC-CEILING .
+if:DT-WALL-INT-LB-X-CEILING-EDGE pbs:involvedElement el:ARC-WALL-CLAD .
+
+if:IF-WALL-INT-LB-X-SLAB-BASE pbs:interfaceElement el:ARC-WALL-INT-LB, el:ARC-SLAB-BASE .
+if:DT-WALL-INT-LB-X-SLAB-BASE-FOOT pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-WALL-INT-LB-X-SLAB-FLOOR pbs:interfaceElement el:ARC-WALL-INT-LB, el:ARC-SLAB-FLOOR .
+if:DT-WALL-INT-LB-X-SLAB-FLOOR-BEARING pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-WALL-INT-LB-X-ROOF-FLAT pbs:interfaceElement el:ARC-WALL-INT-LB, el:ARC-ROOF-FLAT .
+
+if:IF-WALL-INT-LB-X-ROOF-PITCH pbs:interfaceElement el:ARC-WALL-INT-LB, el:ARC-ROOF-PITCH .
+
+if:IF-WALL-INT-LB-X-BEAM pbs:interfaceElement el:ARC-WALL-INT-LB, el:ARC-BEAM .
+
+if:IF-WALL-INT-LB-X-STAIR pbs:interfaceElement el:ARC-WALL-INT-LB, el:ARC-STAIR .
+
+if:IF-WALL-INT-LB-X-WINDOW pbs:interfaceElement el:ARC-WALL-INT-LB, el:WINDOW .
+if:DT-WALL-INT-LB-X-WINDOW-PERIMETER pbs:involvedElement el:ARC-WALL-CLAD .
+
+if:IF-WALL-INT-LB-X-DOOR pbs:interfaceElement el:ARC-WALL-INT-LB, el:DOOR .
+if:DT-WALL-INT-LB-X-DOOR-PERIMETER pbs:involvedElement el:ARC-WALL-CLAD .
+
+if:IF-WALL-INT-X-WALL-INT pbs:interfaceElement el:ARC-WALL-INT .
+
+if:IF-WALL-INT-X-FLOOR-COV pbs:interfaceElement el:ARC-WALL-INT, el:ARC-FLOOR-COV .
+if:DT-WALL-INT-X-FLOOR-COV-EDGE pbs:involvedElement el:ARC-WALL-CLAD .
+
+if:IF-WALL-INT-X-CEILING pbs:interfaceElement el:ARC-WALL-INT, el:ARC-CEILING .
+
+if:IF-WALL-INT-X-SLAB-BASE pbs:interfaceElement el:ARC-WALL-INT, el:ARC-SLAB-BASE .
+if:DT-WALL-INT-X-SLAB-BASE-FOOT pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-WALL-INT-X-SLAB-FLOOR pbs:interfaceElement el:ARC-WALL-INT, el:ARC-SLAB-FLOOR .
+if:DT-WALL-INT-X-SLAB-FLOOR-HEAD pbs:involvedElement el:ARC-CEILING .
+if:DT-WALL-INT-X-SLAB-FLOOR-FOOT pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-WALL-INT-X-ROOF-FLAT pbs:interfaceElement el:ARC-WALL-INT, el:ARC-ROOF-FLAT .
+
+if:IF-WALL-INT-X-ROOF-PITCH pbs:interfaceElement el:ARC-WALL-INT, el:ARC-ROOF-PITCH .
+
+if:IF-WALL-INT-X-WINDOW pbs:interfaceElement el:ARC-WALL-INT, el:WINDOW .
+if:DT-WALL-INT-X-WINDOW-PERIMETER pbs:involvedElement el:ARC-WALL-CLAD .
+
+if:IF-WALL-INT-X-DOOR pbs:interfaceElement el:ARC-WALL-INT, el:DOOR .
+if:DT-WALL-INT-X-DOOR-PERIMETER pbs:involvedElement el:ARC-WALL-CLAD .
+
+if:IF-WALL-CLAD-EXT-X-WALL-CLAD-EXT pbs:interfaceElement el:ARC-WALL-CLAD-EXT .
+
+if:IF-WALL-CLAD-X-FLOOR-COV pbs:interfaceElement el:ARC-WALL-CLAD, el:ARC-FLOOR-COV .
+
+if:IF-FLOOR-COV-X-FLOOR-COV pbs:interfaceElement el:ARC-FLOOR-COV .
+
+if:IF-FLOOR-COV-X-DOOR pbs:interfaceElement el:ARC-FLOOR-COV, el:DOOR .
+
+if:IF-CEILING-X-CEILING pbs:interfaceElement el:ARC-CEILING .
+
+if:IF-SLAB-BASE-X-SLAB-BASE pbs:interfaceElement el:ARC-SLAB-BASE .
+
+if:IF-SLAB-BASE-X-FOOTING pbs:interfaceElement el:ARC-SLAB-BASE, el:ARC-FOOTING .
+
+if:IF-SLAB-BASE-X-COLUMN pbs:interfaceElement el:ARC-SLAB-BASE, el:ARC-COLUMN .
+if:DT-SLAB-BASE-X-COLUMN-FOOT pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-SLAB-BASE-X-STAIR pbs:interfaceElement el:ARC-SLAB-BASE, el:ARC-STAIR .
+if:DT-SLAB-BASE-X-STAIR-FOOT pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-SLAB-BASE-X-WINDOW pbs:interfaceElement el:ARC-SLAB-BASE, el:WINDOW .
+if:DT-SLAB-BASE-X-WINDOW-THRESHOLD pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-SLAB-BASE-X-DOOR pbs:interfaceElement el:ARC-SLAB-BASE, el:DOOR .
+if:DT-SLAB-BASE-X-DOOR-THRESHOLD pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-SLAB-FLOOR-X-SLAB-FLOOR pbs:interfaceElement el:ARC-SLAB-FLOOR .
+
+if:IF-SLAB-FLOOR-X-SLAB-BALCONY pbs:interfaceElement el:ARC-SLAB-FLOOR, el:ARC-SLAB-BALCONY .
+if:DT-SLAB-FLOOR-X-SLAB-BALCONY-THERMAL-BREAK pbs:involvedElement el:ARC-WALL-EXT .
+
+if:IF-SLAB-FLOOR-X-COLUMN pbs:interfaceElement el:ARC-SLAB-FLOOR, el:ARC-COLUMN .
+if:DT-SLAB-FLOOR-X-COLUMN-FOOT pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-SLAB-FLOOR-X-BEAM pbs:interfaceElement el:ARC-SLAB-FLOOR, el:ARC-BEAM .
+
+if:IF-SLAB-FLOOR-X-STAIR pbs:interfaceElement el:ARC-SLAB-FLOOR, el:ARC-STAIR .
+if:DT-SLAB-FLOOR-X-STAIR-SUPPORT pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-SLAB-FLOOR-X-RAILING pbs:interfaceElement el:ARC-SLAB-FLOOR, el:ARC-RAILING .
+if:DT-SLAB-FLOOR-X-RAILING-FIXING pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-SLAB-FLOOR-X-WINDOW pbs:interfaceElement el:ARC-SLAB-FLOOR, el:WINDOW .
+if:DT-SLAB-FLOOR-X-WINDOW-THRESHOLD pbs:involvedElement el:ARC-SLAB-BALCONY, el:ARC-FLOOR-COV, el:ARC-WALL-CLAD-EXT .
+
+if:IF-SLAB-FLOOR-X-DOOR pbs:interfaceElement el:ARC-SLAB-FLOOR, el:DOOR .
+if:DT-SLAB-FLOOR-X-DOOR-THRESHOLD pbs:involvedElement el:ARC-SLAB-BALCONY, el:ARC-FLOOR-COV .
+
+if:IF-SLAB-BALCONY-X-RAILING pbs:interfaceElement el:ARC-SLAB-BALCONY, el:ARC-RAILING .
+
+if:IF-ROOF-FLAT-X-ROOF-FLAT pbs:interfaceElement el:ARC-ROOF-FLAT .
+
+if:IF-ROOF-FLAT-X-ROOF-PITCH pbs:interfaceElement el:ARC-ROOF-FLAT, el:ARC-ROOF-PITCH .
+
+if:IF-ROOF-FLAT-X-ROOF-DRAIN pbs:interfaceElement el:ARC-ROOF-FLAT, el:ARC-ROOF-DRAIN .
+
+if:IF-ROOF-FLAT-X-RAILING pbs:interfaceElement el:ARC-ROOF-FLAT, el:ARC-RAILING .
+
+if:IF-ROOF-FLAT-X-WINDOW pbs:interfaceElement el:ARC-ROOF-FLAT, el:WINDOW .
+if:DT-ROOF-FLAT-X-WINDOW-THRESHOLD pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-ROOF-FLAT-X-DOOR pbs:interfaceElement el:ARC-ROOF-FLAT, el:DOOR .
+if:DT-ROOF-FLAT-X-DOOR-THRESHOLD pbs:involvedElement el:ARC-FLOOR-COV .
+
+if:IF-ROOF-PITCH-X-ROOF-PITCH pbs:interfaceElement el:ARC-ROOF-PITCH .
+
+if:IF-ROOF-PITCH-X-WINDOW pbs:interfaceElement el:ARC-ROOF-PITCH, el:WINDOW .
+
+if:IF-FOOTING-X-COLUMN pbs:interfaceElement el:ARC-FOOTING, el:ARC-COLUMN .
+
+if:IF-COLUMN-X-BEAM pbs:interfaceElement el:ARC-COLUMN, el:ARC-BEAM .
+
+if:IF-BEAM-X-BEAM pbs:interfaceElement el:ARC-BEAM .
+
+if:IF-STAIR-X-RAILING pbs:interfaceElement el:ARC-STAIR, el:ARC-RAILING .

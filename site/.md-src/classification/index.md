@@ -20,6 +20,8 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | [Abstract building metrics](building-metric.md) | `abstract-metric-definition/building-metrics.skos.ttl` |
 | [Abstract building ratios](building-ratio.md) | `abstract-ratio-definition/building-ratios.skos.ttl` |
 | [pragmaticBIM Elementplan elements](elementplan-element.md) | `pragmaticbim-elementplan-classification/elementplan-elements.skos.ttl` |
+| [Element interfaces and detail types](element-interface.md) | `abstract-interface-classification/element-interfaces.skos.ttl` |
+| [Interface functions](interface-function.md) | `abstract-interface-classification/interface-functions.skos.ttl` |
 | [Abstract floor covering products](floor-covering-product.md) | `abstract-covering-product-classification/floor-covering-products.skos.ttl` |
 | [Abstract outdoor floor surfaces](outdoor-floor-surface.md) | `abstract-covering-product-classification/outdoor-floor-surfaces.skos.ttl` |
 | [Abstract wall covering products](wall-covering-product.md) | `abstract-covering-product-classification/wall-covering-products.skos.ttl` |
@@ -56,6 +58,7 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 
 | Mapping | Description |
 | --- | --- |
+| [Element interfaces to Elementplan elements mapping](mapping-element-interfaces-to-elementplan-elements.md) | `mapping/element-interfaces-to-elementplan-elements.mapping.ttl` |
 | [Person relationship type to target kind mapping](mapping-person-relationship-type-to-target-kind.md) | `mapping/person-relationship-type-to-target-kind.mapping.ttl` |
 | [Connection functional type to physical type mapping](mapping-connection-functional-to-physical-type.md) | `mapping/connection-functional-to-physical-type.mapping.ttl` |
 | [MEP product to connection functional type mapping](mapping-mep-product-to-connection-functional-type.md) | `mapping/mep-product-to-connection-functional-type.mapping.ttl` |

@@ -50,6 +50,14 @@ vocabularies:
     path: pragmaticbim-elementplan-classification/elementplan-elements.skos.ttl
     title: pragmaticBIM Elementplan elements
 
+  - slug: element-interface
+    path: abstract-interface-classification/element-interfaces.skos.ttl
+    title: Element interfaces and detail types
+
+  - slug: interface-function
+    path: abstract-interface-classification/interface-functions.skos.ttl
+    title: Interface functions
+
   - slug: floor-covering-product
     path: abstract-covering-product-classification/floor-covering-products.skos.ttl
     title: Abstract floor covering products
@@ -175,6 +183,10 @@ vocabularies:
     title: Abstract cost groups
 
 mappings:
+  - slug: element-interfaces-to-elementplan-elements
+    path: mapping/element-interfaces-to-elementplan-elements.mapping.ttl
+    title: Element interfaces to Elementplan elements mapping
+
   - slug: person-relationship-type-to-target-kind
     path: mapping/person-relationship-type-to-target-kind.mapping.ttl
     title: Person relationship type to target kind mapping

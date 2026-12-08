@@ -1,0 +1,108 @@
+@prefix : <https://pragmaticbim.ch/c/interface-function/> .
+@prefix pbs: <https://schema.pragmaticbim.ch/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:scheme a skos:ConceptScheme ;
+  skos:prefLabel "Interface functions"@en ;
+  skos:prefLabel "Schnittstellenfunktionen"@de ;
+  dcterms:title "Interface functions"@en ;
+  dcterms:title "Schnittstellenfunktionen"@de ;
+  dcterms:identifier "InterfaceFunction" ;
+  dcterms:creator "abstract.foundation" ;
+  dcterms:issued "2026-12-08"^^xsd:date ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:source <https://github.com/pragmaticBIM/pragmatic-bim-data-contract> ;
+  skos:definition "Functions a detail has to resolve where two elements meet. Required values stay in the project requirements."@en ;
+  skos:definition "Funktionen, die ein Detail an der Schnittstelle zweier Bauteile lösen muss. Anforderungswerte bleiben in den Projektanforderungen."@de ;
+  skos:hasTopConcept
+    :IFN-LOAD,
+    :IFN-THERMAL,
+    :IFN-AIRTIGHT,
+    :IFN-WATER,
+    :IFN-FIRE,
+    :IFN-SOUND,
+    :IFN-MOVEMENT,
+    :IFN-FALL-PROTECTION .
+
+:IFN-LOAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-LOAD" ;
+  skos:prefLabel "Load transfer"@en ;
+  skos:prefLabel "Lastabtragung"@de ;
+  skos:definition "Forces pass from one element to the other."@en ;
+  skos:definition "Kräfte werden von einem Bauteil auf das andere übertragen."@de ;
+  dcterms:identifier "IFN-LOAD" .
+
+:IFN-THERMAL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-THERMAL" ;
+  skos:prefLabel "Thermal continuity"@en ;
+  skos:prefLabel "Wärmedämmung"@de ;
+  skos:definition "The insulation layer continues across the interface or the thermal bridge is limited."@en ;
+  skos:definition "Die Dämmebene läuft über die Schnittstelle weiter oder die Wärmebrücke ist begrenzt."@de ;
+  dcterms:identifier "IFN-THERMAL" .
+
+:IFN-AIRTIGHT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-AIRTIGHT" ;
+  skos:prefLabel "Airtightness"@en ;
+  skos:prefLabel "Luftdichtheit"@de ;
+  skos:definition "The airtight layer of both elements is connected."@en ;
+  skos:definition "Die Luftdichtheitsebenen beider Bauteile sind verbunden."@de ;
+  dcterms:identifier "IFN-AIRTIGHT" .
+
+:IFN-WATER a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-WATER" ;
+  skos:prefLabel "Water protection"@en ;
+  skos:prefLabel "Feuchteschutz"@de ;
+  skos:definition "Rain, ground water, or service water is kept out or drained."@en ;
+  skos:definition "Regen-, Grund- oder Brauchwasser wird abgehalten oder abgeleitet."@de ;
+  dcterms:identifier "IFN-WATER" .
+
+:IFN-FIRE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-FIRE" ;
+  skos:prefLabel "Fire separation"@en ;
+  skos:prefLabel "Brandschutz"@de ;
+  skos:definition "Fire and smoke do not pass along or through the interface."@en ;
+  skos:definition "Feuer und Rauch breiten sich nicht entlang oder durch die Schnittstelle aus."@de ;
+  dcterms:identifier "IFN-FIRE" .
+
+:IFN-SOUND a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-SOUND" ;
+  skos:prefLabel "Sound insulation"@en ;
+  skos:prefLabel "Schallschutz"@de ;
+  skos:definition "Airborne, impact, or flanking sound transmission is limited."@en ;
+  skos:definition "Luft-, Tritt- oder Flankenschallübertragung ist begrenzt."@de ;
+  dcterms:identifier "IFN-SOUND" .
+
+:IFN-MOVEMENT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-MOVEMENT" ;
+  skos:prefLabel "Movement and tolerance"@en ;
+  skos:prefLabel "Bewegung und Toleranz"@de ;
+  skos:definition "Deformation, shrinkage, thermal expansion, and building tolerances are taken up."@en ;
+  skos:definition "Verformung, Schwinden, Wärmedehnung und Bautoleranzen werden aufgenommen."@de ;
+  dcterms:identifier "IFN-MOVEMENT" .
+
+:IFN-FALL-PROTECTION a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-FALL-PROTECTION" ;
+  skos:prefLabel "Fall protection"@en ;
+  skos:prefLabel "Absturzsicherung"@de ;
+  skos:definition "The fixing resists the loads of persons leaning on or falling against it."@en ;
+  skos:definition "Die Befestigung nimmt die Lasten von Personen auf, die sich anlehnen oder dagegen stürzen."@de ;
+  dcterms:identifier "IFN-FALL-PROTECTION" .
