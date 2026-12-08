@@ -1,0 +1,54 @@
+@prefix jtp: <https://pragmaticbim.ch/c/joint-product/> .
+@prefix mat: <https://pragmaticbim.ch/c/material/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+map:joint-products-to-material a dcterms:Dataset ;
+  dcterms:title "Abstract joint products to material mapping"@en ;
+  dcterms:title "Mapping abstrakter Anschlussprodukte nach Material"@de ;
+  dcterms:references jtp:scheme, mat:scheme ;
+  dcterms:issued "2026-12-08" ;
+  dcterms:description "Maps abstract joint products to dominant-substance material classes. Uses skos:closeMatch where one substance is dominant in the class and skos:relatedMatch for alternatives; classes sold in several substances have relatedMatch only."@en ;
+  dcterms:description "Ordnet abstrakte Anschlussprodukte dominanten Materialklassen zu. skos:closeMatch, wo eine Substanz in der Klasse überwiegt, skos:relatedMatch für Alternativen; Klassen, die in mehreren Substanzen erhältlich sind, haben nur relatedMatch."@de .
+
+jtp:JTP-JOINT-FOAM skos:closeMatch mat:MAT-PLA ;
+  skos:relatedMatch mat:MAT-INS .
+
+jtp:JTP-JOINT-WOOL skos:closeMatch mat:MAT-INS ;
+  skos:relatedMatch mat:MAT-INS-MWO .
+
+jtp:JTP-INSULATION-PIECE skos:closeMatch mat:MAT-INS ;
+  skos:relatedMatch mat:MAT-INS-MWO, mat:MAT-PLA .
+
+jtp:JTP-SUPPORT-BLOCK skos:relatedMatch mat:MAT-WOD, mat:MAT-PLA .
+
+jtp:JTP-WATERPROOFING-STRIP skos:relatedMatch mat:MAT-PLA, mat:MAT-ASP .
+
+jtp:JTP-AIRTIGHT-TAPE skos:closeMatch mat:MAT-PLA .
+
+jtp:JTP-WEATHER-TAPE skos:closeMatch mat:MAT-PLA .
+
+jtp:JTP-SEALANT skos:closeMatch mat:MAT-PLA .
+
+jtp:JTP-DECOUPLING-STRIP skos:closeMatch mat:MAT-PLA ;
+  skos:relatedMatch mat:MAT-INS .
+
+jtp:JTP-METAL-SILL skos:closeMatch mat:MAT-MET ;
+  skos:relatedMatch mat:MAT-MET-ALU, mat:MAT-MET-STL .
+
+jtp:JTP-METAL-COPING skos:closeMatch mat:MAT-MET ;
+  skos:relatedMatch mat:MAT-MET-ALU, mat:MAT-MET-STL .
+
+jtp:JTP-WINDOW-BOARD skos:relatedMatch mat:MAT-WOD, mat:MAT-MSN .
+
+jtp:JTP-REVEAL-LINING skos:relatedMatch mat:MAT-GYP, mat:MAT-WOD .
+
+jtp:JTP-MORTAR-BED skos:relatedMatch mat:MAT-CONC .
+
+jtp:JTP-SCREW skos:closeMatch mat:MAT-MET-STL .
+
+jtp:JTP-ANCHOR skos:closeMatch mat:MAT-MET-STL ;
+  skos:relatedMatch mat:MAT-PLA .
+
+jtp:JTP-OTH skos:closeMatch mat:MAT-OTH .
