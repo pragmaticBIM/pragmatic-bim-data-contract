@@ -1,0 +1,24 @@
+@prefix dt: <https://pragmaticbim.ch/c/detail-type/> .
+@prefix el: <https://pragmaticbim.ch/c/elementplan-element/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix map: <https://pragmaticbim.ch/m/> .
+
+map:detail-type-endpoints-to-elementplan-elements a dcterms:Dataset ;
+  dcterms:title "Detail-type endpoints to Elementplan elements mapping"@en ;
+  dcterms:title "Mapping Detail-Typ-Endpunkte zu Elementplan-Bauteilen"@de ;
+  dcterms:references dt:scheme, el:scheme ;
+  dcterms:issued "2026-03-14" ;
+  dcterms:description "Maps DT-* endpoint tokens to pragmaticBIM Elementplan element concepts. Assemblies in ConstructionDetail records should use the matching Reference element ids (for example WALL-EXT → architecture-wall-exterior). WALL-INT covers both load-bearing and non-load-bearing interior walls."@en ;
+  dcterms:description "Ordnet DT-*-Endpunkt-Token den pragmaticBIM Elementplan-Bauteilkonzepten zu. Assemblies in ConstructionDetail-Saetzen sollen die passenden Referenz-Bauteil-IDs verwenden (z. B. WALL-EXT → architecture-wall-exterior). WALL-INT deckt tragende und nichttragende Innenwaende ab."@de .
+
+dt:EP-WALL-EXT skos:relatedMatch el:ARC-WALL-EXT .
+dt:EP-WALL-INT skos:relatedMatch el:ARC-WALL-INT, el:ARC-WALL-INT-LB .
+dt:EP-WALL-CLAD-EXT skos:relatedMatch el:ARC-WALL-CLAD-EXT .
+dt:EP-ROOF-FLAT skos:relatedMatch el:ARC-ROOF-FLAT .
+dt:EP-ROOF-PITCH skos:relatedMatch el:ARC-ROOF-PITCH .
+dt:EP-SLAB-FLOOR skos:relatedMatch el:ARC-SLAB-FLOOR .
+dt:EP-SLAB-BASE skos:relatedMatch el:ARC-SLAB-BASE .
+dt:EP-FOOTING skos:relatedMatch el:ARC-FOOTING .
+dt:EP-WINDOW skos:relatedMatch el:WINDOW .
+dt:EP-DOOR skos:relatedMatch el:DOOR .
