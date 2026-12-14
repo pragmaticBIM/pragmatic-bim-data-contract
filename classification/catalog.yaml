@@ -134,6 +134,10 @@ vocabularies:
     path: abstract-member-product-classification/railing-products.skos.ttl
     title: Abstract railing products
 
+  - slug: joint-product
+    path: abstract-joint-product-classification/joint-products.skos.ttl
+    title: Abstract joint products
+
   - slug: mep-unit-product
     path: abstract-mep-product-classification/mep-unit-products.skos.ttl
     title: Abstract MEP unit products
@@ -354,6 +358,14 @@ mappings:
   - slug: connector-products-to-material
     path: mapping/abstract-connector-products-to-material.mapping.ttl
     title: Abstract connector products to material mapping
+
+  - slug: joint-products-to-material
+    path: mapping/abstract-joint-products-to-material.mapping.ttl
+    title: Joint products to material mapping
+
+  - slug: joint-products-to-kbob-ecobilans
+    path: mapping/abstract-joint-products-to-kbob-ecobilans.mapping.ttl
+    title: Joint products to KBOB ecobilans mapping
 
   - slug: connector-products-to-bkp
     path: mapping/abstract-connector-products-to-bkp.mapping.ttl

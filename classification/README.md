@@ -29,6 +29,7 @@ classification/
 ├── abstract-separator-product-classification/  # SKOS — wall and slab separator products
 ├── abstract-connector-product-classification/  # SKOS — door and window connector products
 ├── abstract-member-product-classification/  # SKOS — column, beam, stair, railing products
+├── abstract-joint-product-classification/  # SKOS — products at junctions: joint fillings, tapes, sealants, flashings, fixings
 ├── abstract-construction-method-classification/  # generated SKOS — construction methods (YAML lives in the Reference)
 ├── abstract-trade-classification/      # SKOS — construction trades used by method steps
 ├── abstract-tolerance-classification/  # SKOS — tolerance kinds measured in method steps
@@ -63,6 +64,7 @@ classification/
 | `abstract-separator-product-classification/` | Wall and slab separator product types (interior/exterior via wall role classification) |
 | `abstract-connector-product-classification/` | Door and window connector product types (interior/exterior via BKP context) |
 | `abstract-member-product-classification/` | Column, beam, stair, and railing product types (material or infill based) |
+| `abstract-joint-product-classification/` | Product types used where two elements meet (joint fillings, tapes, sealants, flashings, linings, fixings); referenced by the parts of construction details. No data sheets in the Reference yet |
 | `abstract-mep-product-classification/` | MEP unit (producer/converter) and terminal (end device) product types |
 | `abstract-construction-method-classification/` | How a product class is built on site. Method YAML lives in the pragmaticBIM Reference (`construction-methods/`); this folder holds the generated SKOS index and mappings from `scripts/generate_construction_method_vocabulary.py`. Methods exist only for active top-level products, not for `*-OTH`, `*-SPECIAL`, deprecated, or LCA layer concepts; site facility products are not covered. See [its README](abstract-construction-method-classification/README.md) |
 | `abstract-trade-classification/` | Construction trades (Gewerke) that lead a method or work in a step |
@@ -143,6 +145,8 @@ Renames keep the old concept with `owl:deprecated` + `dcterms:isReplacedBy` poin
 | `mapping/abstract-separator-products-to-din276.mapping.ttl` | Abstract separator products → DIN 276:2018 Kostengruppen (e.g. `331`, `341`, `351`) by reference |
 | `mapping/abstract-separator-products-to-onorm-b1801.mapping.ttl` | Abstract separator products → ÖNORM B 1801-1 Leistungsgliederung (e.g. `2.H07`, `4.H39`) by reference |
 | `mapping/abstract-connector-products-to-material.mapping.ttl` | Abstract door and window connector products → dominant material classes |
+| `mapping/abstract-joint-products-to-material.mapping.ttl` | Abstract joint products → dominant material classes |
+| `mapping/abstract-joint-products-to-kbob-ecobilans.mapping.ttl` | Abstract joint products → KBOB ecobilans rows of possible substances |
 | `mapping/abstract-connector-products-to-bkp.mapping.ttl` | Abstract door and window connector products → BKP 221.x / 272 / 273 / 224 cost lines |
 | `mapping/abstract-connector-products-to-din276.mapping.ttl` | Abstract connector products → DIN 276:2018 Kostengruppen (e.g. `334`, `344`, `362`) by reference |
 | `mapping/abstract-connector-products-to-onorm-b1801.mapping.ttl` | Abstract connector products → ÖNORM B 1801-1 Leistungsgliederung (e.g. `2.H36`, `2.H37`) by reference |
