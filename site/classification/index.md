@@ -13,6 +13,8 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | [Separator wall role classification](separator-wall-role.md) | `abstract-separator-classification/separator-wall-role-classification-en.skos.ttl` |
 | [Separator slab role classification](separator-slab-role.md) | `abstract-separator-classification/separator-slab-role-classification-en.skos.ttl` |
 | [Connection functional type classification](connection-functional-type.md) | `abstract-connector-classification/connection-functional-type-en.skos.ttl` |
+| [Construction detail type classification](detail-type.md) | `abstract-detail-type-classification/detail-types.skos.ttl` |
+| [Interface function classification](interface-function.md) | `abstract-interface-function-classification/interface-functions.skos.ttl` |
 | [Abstract workflow participant roles](roles.md) | `abstract-roles/roles.skos.ttl` |
 | [Document function classification](document-function.md) | `abstract-document-function/document-function.skos.ttl` |
 | [Abstract use case classification](usecase.md) | `abstract-usecase-classification/usecase-classification.skos.ttl` |
@@ -58,6 +60,7 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | --- | --- |
 | [Person relationship type to target kind mapping](mapping-person-relationship-type-to-target-kind.md) | `mapping/person-relationship-type-to-target-kind.mapping.ttl` |
 | [Connection functional type to physical type mapping](mapping-connection-functional-to-physical-type.md) | `mapping/connection-functional-to-physical-type.mapping.ttl` |
+| [Detail-type endpoints to Elementplan elements mapping](mapping-detail-type-endpoints-to-elementplan-elements.md) | `mapping/detail-type-endpoints-to-elementplan-elements.mapping.ttl` |
 | [MEP product to connection functional type mapping](mapping-mep-product-to-connection-functional-type.md) | `mapping/mep-product-to-connection-functional-type.mapping.ttl` |
 | [MEP product to IFC class mapping](mapping-mep-product-to-ifc-class.md) | `mapping/mep-product-to-ifc-class.mapping.ttl` |
 | [Separator role to space activity mapping](mapping-separator-role-to-space-activity.md) | `mapping/separator-role-to-space-activity.mapping.ttl` |

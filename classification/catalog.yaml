@@ -22,6 +22,14 @@ vocabularies:
     path: abstract-connector-classification/connection-functional-type-en.skos.ttl
     title: Connection functional type classification
 
+  - slug: detail-type
+    path: abstract-detail-type-classification/detail-types.skos.ttl
+    title: Construction detail type classification
+
+  - slug: interface-function
+    path: abstract-interface-function-classification/interface-functions.skos.ttl
+    title: Interface function classification
+
   - slug: roles
     path: abstract-roles/roles.skos.ttl
     title: Abstract workflow participant roles
@@ -182,6 +190,10 @@ mappings:
   - slug: connection-functional-to-physical-type
     path: mapping/connection-functional-to-physical-type.mapping.ttl
     title: Connection functional type to physical type mapping
+
+  - slug: detail-type-endpoints-to-elementplan-elements
+    path: mapping/detail-type-endpoints-to-elementplan-elements.mapping.ttl
+    title: Detail-type endpoints to Elementplan elements mapping
 
   - slug: mep-product-to-connection-functional-type
     path: mapping/mep-product-to-connection-functional-type.mapping.ttl

@@ -1,0 +1,85 @@
+@prefix : <https://pragmaticbim.ch/c/interface-function/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+:scheme a skos:ConceptScheme ;
+  skos:prefLabel "Interface function"@en ;
+  skos:prefLabel "Schnittstellenfunktion"@de ;
+  dcterms:title "Interface Function"@en ;
+  dcterms:identifier "InterfaceFunction" ;
+  dcterms:creator "abstract" ;
+  dcterms:issued "2026-03-14" ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  skos:definition "Functions that a construction detail must fulfil across the junction path (for example airtightness, water shedding, load transfer). Notation IFN-* is the ConstructionDetail.functions[].function value."@en ;
+  skos:definition "Funktionen, die ein Konstruktionsdetail ueber den Anschlusspfad erfuellen muss (z. B. Luftdichtheit, Wasserableitung, Lastabtrag). Die Notation IFN-* ist der Wert von ConstructionDetail.functions[].function."@de ;
+  skos:hasTopConcept :IFN-LOAD, :IFN-THERMAL, :IFN-AIRTIGHT, :IFN-WATER, :IFN-SOUND, :IFN-MOVEMENT, :IFN-FIRE .
+
+:IFN-LOAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-LOAD" ;
+  skos:prefLabel "Load transfer"@en ;
+  skos:prefLabel "Lastabtrag"@de ;
+  skos:definition "Structural load path across the junction."@en ;
+  skos:definition "Tragender Lastpfad ueber den Anschluss."@de ;
+  dcterms:identifier "IFN-LOAD" .
+
+:IFN-THERMAL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-THERMAL" ;
+  skos:prefLabel "Thermal continuity"@en ;
+  skos:prefLabel "Waermeschutz"@de ;
+  skos:definition "Thermal insulation continuity across the junction."@en ;
+  skos:definition "Durchgaengigkeit der Waermedaemmung ueber den Anschluss."@de ;
+  dcterms:identifier "IFN-THERMAL" .
+
+:IFN-AIRTIGHT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-AIRTIGHT" ;
+  skos:prefLabel "Airtightness"@en ;
+  skos:prefLabel "Luftdichtheit"@de ;
+  skos:definition "Airtight layer continuity across the junction."@en ;
+  skos:definition "Durchgaengigkeit der luftdichten Ebene ueber den Anschluss."@de ;
+  dcterms:identifier "IFN-AIRTIGHT" .
+
+:IFN-WATER a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-WATER" ;
+  skos:prefLabel "Weather / water protection"@en ;
+  skos:prefLabel "Wetter- / Wasserschutz"@de ;
+  skos:definition "Weather and water shedding or waterproofing across the junction."@en ;
+  skos:definition "Wetter- und Wasserableitung bzw. Abdichtung ueber den Anschluss."@de ;
+  dcterms:identifier "IFN-WATER" .
+
+:IFN-SOUND a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-SOUND" ;
+  skos:prefLabel "Sound insulation"@en ;
+  skos:prefLabel "Schallschutz"@de ;
+  skos:definition "Acoustic continuity or decoupling across the junction."@en ;
+  skos:definition "Schallschutz-Durchgaengigkeit oder -Entkopplung ueber den Anschluss."@de ;
+  dcterms:identifier "IFN-SOUND" .
+
+:IFN-MOVEMENT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-MOVEMENT" ;
+  skos:prefLabel "Movement joint"@en ;
+  skos:prefLabel "Bewegungsausgleich"@de ;
+  skos:definition "Allowance for differential movement across the junction."@en ;
+  skos:definition "Ausgleich unterschiedlicher Bewegungen ueber den Anschluss."@de ;
+  dcterms:identifier "IFN-MOVEMENT" .
+
+:IFN-FIRE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "IFN-FIRE" ;
+  skos:prefLabel "Fire separation"@en ;
+  skos:prefLabel "Brandschutz"@de ;
+  skos:definition "Fire-resistance continuity across the junction."@en ;
+  skos:definition "Durchgaengigkeit des Brandschutzes ueber den Anschluss."@de ;
+  dcterms:identifier "IFN-FIRE" .

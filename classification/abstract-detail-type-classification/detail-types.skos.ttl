@@ -1,0 +1,487 @@
+@prefix : <https://pragmaticbim.ch/c/detail-type/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+:scheme a skos:ConceptScheme ;
+  skos:prefLabel "Construction detail type"@en ;
+  skos:prefLabel "Konstruktionsdetail-Typ"@de ;
+  dcterms:title "Construction Detail Type"@en ;
+  dcterms:identifier "DetailType" ;
+  dcterms:creator "abstract" ;
+  dcterms:issued "2026-03-14" ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  skos:definition "Classification of physical junctions between building fabric elements (for example exterior wall to flat roof parapet, or exterior wall to window sill). Notation DT-{ENDPOINT_A}-X-{ENDPOINT_B}[-{POSITION}] is the ConstructionDetail.detail_type value. Distinct from ConnectionFunctionalType (space connectors such as doors and windows as openings)."@en ;
+  skos:definition "Klassifikation physischer Anschluesse zwischen Bauwerksbauteilen (z. B. Aussenwand zu Flachdach-Attika oder Aussenwand zu Fensterbruestung). Die Notation DT-{ENDPOINT_A}-X-{ENDPOINT_B}[-{POSITION}] ist der Wert von ConstructionDetail.detail_type. Abgrenzung zu ConnectionFunctionalType (Raumverbinder wie Tueren und Fenster als Oeffnungen)."@de ;
+  skos:hasTopConcept
+    :EP-WALL-EXT, :EP-WALL-INT, :EP-WALL-CLAD-EXT, :EP-ROOF-FLAT, :EP-ROOF-PITCH,
+    :EP-SLAB-FLOOR, :EP-SLAB-BASE, :EP-FOOTING, :EP-WINDOW, :EP-DOOR,
+    :TERRAIN-ABG, :TERRAIN-BLG, :TERRAIN-STRADDLE,
+    :PAIR-WALL-EXT-X-ROOF-FLAT, :PAIR-WALL-EXT-X-ROOF-PITCH, :PAIR-WALL-EXT-X-WALL-INT,
+    :PAIR-WALL-EXT-X-WINDOW, :PAIR-WALL-EXT-X-DOOR, :PAIR-WALL-EXT-X-SLAB-BASE,
+    :PAIR-WALL-EXT-X-FOOTING, :PAIR-WALL-INT-X-SLAB-FLOOR, :PAIR-WALL-EXT-ABG-X-WALL-EXT-BLG .
+
+# --- Endpoint tokens (not assignable as detail_type) ---
+
+:EP-WALL-EXT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-EXT" ;
+  skos:prefLabel "Exterior wall endpoint"@en ;
+  skos:prefLabel "Endpunkt Aussenwand"@de ;
+  skos:definition "Endpoint token for an exterior wall in a DT-* notation."@en ;
+  skos:definition "Endpunkt-Token fuer eine Aussenwand in einer DT-*-Notation."@de ;
+  skos:scopeNote "Not a detail_type. Used in DT-{ENDPOINT}-X-… strings and mapped to Elementplan elements."@en ;
+  skos:scopeNote "Kein detail_type. Wird in DT-{ENDPOINT}-X-…-Zeichenketten verwendet und auf Elementplan-Bauteile gemappt."@de ;
+  dcterms:identifier "WALL-EXT" .
+
+:EP-WALL-INT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-INT" ;
+  skos:prefLabel "Interior wall endpoint"@en ;
+  skos:prefLabel "Endpunkt Innenwand"@de ;
+  skos:definition "Endpoint token for an interior wall in a DT-* notation."@en ;
+  skos:definition "Endpunkt-Token fuer eine Innenwand in einer DT-*-Notation."@de ;
+  skos:scopeNote "Not a detail_type. Covers load-bearing and non-load-bearing interior walls."@en ;
+  skos:scopeNote "Kein detail_type. Deckt tragende und nichttragende Innenwaende."@de ;
+  dcterms:identifier "WALL-INT" .
+
+:EP-WALL-CLAD-EXT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-CLAD-EXT" ;
+  skos:prefLabel "Exterior wall cladding endpoint"@en ;
+  skos:prefLabel "Endpunkt Aussenwandbekleidung"@de ;
+  skos:definition "Endpoint token for exterior wall cladding in a DT-* notation."@en ;
+  skos:definition "Endpunkt-Token fuer Aussenwandbekleidung in einer DT-*-Notation."@de ;
+  skos:scopeNote "Not a detail_type."@en ;
+  skos:scopeNote "Kein detail_type."@de ;
+  dcterms:identifier "WALL-CLAD-EXT" .
+
+:EP-ROOF-FLAT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "ROOF-FLAT" ;
+  skos:prefLabel "Flat roof endpoint"@en ;
+  skos:prefLabel "Endpunkt Flachdach"@de ;
+  skos:definition "Endpoint token for a flat roof slab in a DT-* notation."@en ;
+  skos:definition "Endpunkt-Token fuer eine Flachdachdecke in einer DT-*-Notation."@de ;
+  skos:scopeNote "Not a detail_type."@en ;
+  skos:scopeNote "Kein detail_type."@de ;
+  dcterms:identifier "ROOF-FLAT" .
+
+:EP-ROOF-PITCH a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "ROOF-PITCH" ;
+  skos:prefLabel "Pitched roof endpoint"@en ;
+  skos:prefLabel "Endpunkt Steildach"@de ;
+  skos:definition "Endpoint token for a pitched roof in a DT-* notation."@en ;
+  skos:definition "Endpunkt-Token fuer ein Steildach in einer DT-*-Notation."@de ;
+  skos:scopeNote "Not a detail_type."@en ;
+  skos:scopeNote "Kein detail_type."@de ;
+  dcterms:identifier "ROOF-PITCH" .
+
+:EP-SLAB-FLOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "SLAB-FLOOR" ;
+  skos:prefLabel "Floor slab endpoint"@en ;
+  skos:prefLabel "Endpunkt Geschossdecke"@de ;
+  skos:definition "Endpoint token for a floor slab in a DT-* notation."@en ;
+  skos:definition "Endpunkt-Token fuer eine Geschossdecke in einer DT-*-Notation."@de ;
+  skos:scopeNote "Not a detail_type."@en ;
+  skos:scopeNote "Kein detail_type."@de ;
+  dcterms:identifier "SLAB-FLOOR" .
+
+:EP-SLAB-BASE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "SLAB-BASE" ;
+  skos:prefLabel "Base slab endpoint"@en ;
+  skos:prefLabel "Endpunkt Bodenplatte"@de ;
+  skos:definition "Endpoint token for a base slab in a DT-* notation."@en ;
+  skos:definition "Endpunkt-Token fuer eine Bodenplatte in einer DT-*-Notation."@de ;
+  skos:scopeNote "Not a detail_type."@en ;
+  skos:scopeNote "Kein detail_type."@de ;
+  dcterms:identifier "SLAB-BASE" .
+
+:EP-FOOTING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "FOOTING" ;
+  skos:prefLabel "Footing endpoint"@en ;
+  skos:prefLabel "Endpunkt Fundament"@de ;
+  skos:definition "Endpoint token for a footing in a DT-* notation."@en ;
+  skos:definition "Endpunkt-Token fuer ein Fundament in einer DT-*-Notation."@de ;
+  skos:scopeNote "Not a detail_type."@en ;
+  skos:scopeNote "Kein detail_type."@de ;
+  dcterms:identifier "FOOTING" .
+
+:EP-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WINDOW" ;
+  skos:prefLabel "Window endpoint"@en ;
+  skos:prefLabel "Endpunkt Fenster"@de ;
+  skos:definition "Endpoint token for a window in a DT-* notation."@en ;
+  skos:definition "Endpunkt-Token fuer ein Fenster in einer DT-*-Notation."@de ;
+  skos:scopeNote "Not a detail_type. Envelope details use the exterior window element."@en ;
+  skos:scopeNote "Kein detail_type. Huellendetails verwenden das Aussenfenster-Bauteil."@de ;
+  dcterms:identifier "WINDOW" .
+
+:EP-DOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "DOOR" ;
+  skos:prefLabel "Door endpoint"@en ;
+  skos:prefLabel "Endpunkt Tuer"@de ;
+  skos:definition "Endpoint token for a door in a DT-* notation."@en ;
+  skos:definition "Endpunkt-Token fuer eine Tuer in einer DT-*-Notation."@de ;
+  skos:scopeNote "Not a detail_type. Envelope details use the exterior door element."@en ;
+  skos:scopeNote "Kein detail_type. Huellendetails verwenden das Aussentuer-Bauteil."@de ;
+  dcterms:identifier "DOOR" .
+
+# --- Terrain facets (not assignable as detail_type) ---
+
+:TERRAIN-ABG a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TERRAIN-ABG" ;
+  skos:prefLabel "Above ground"@en ;
+  skos:prefLabel "Oberirdisch"@de ;
+  skos:definition "Terrain facet: junction above ground level. Maps to BelowTerrain=FALSE on the relevant endpoints when checking a project."@en ;
+  skos:definition "Terrain-Facet: Anschluss oberhalb der Gelaendehoehe. Entspricht BelowTerrain=FALSE an den betroffenen Endpunkten bei der Projektpruefung."@de ;
+  skos:scopeNote "Facet only; never assign as ConstructionDetail.detail_type."@en ;
+  skos:scopeNote "Nur Facet; niemals als ConstructionDetail.detail_type zuweisen."@de ;
+  dcterms:identifier "TERRAIN-ABG" .
+
+:TERRAIN-BLG a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TERRAIN-BLG" ;
+  skos:prefLabel "Below ground"@en ;
+  skos:prefLabel "Unterirdisch"@de ;
+  skos:definition "Terrain facet: junction below ground level. Maps to BelowTerrain=TRUE on the relevant endpoints when checking a project."@en ;
+  skos:definition "Terrain-Facet: Anschluss unterhalb der Gelaendehoehe. Entspricht BelowTerrain=TRUE an den betroffenen Endpunkten bei der Projektpruefung."@de ;
+  skos:scopeNote "Facet only; never assign as ConstructionDetail.detail_type."@en ;
+  skos:scopeNote "Nur Facet; niemals als ConstructionDetail.detail_type zuweisen."@de ;
+  dcterms:identifier "TERRAIN-BLG" .
+
+:TERRAIN-STRADDLE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "TERRAIN-STRADDLE" ;
+  skos:prefLabel "Straddling terrain"@en ;
+  skos:prefLabel "Gelaendeuebergang"@de ;
+  skos:definition "Terrain facet: junction that spans above- and below-ground conditions."@en ;
+  skos:definition "Terrain-Facet: Anschluss, der ober- und unterirdische Bedingungen ueberspannt."@de ;
+  skos:scopeNote "Facet only; never assign as ConstructionDetail.detail_type."@en ;
+  skos:scopeNote "Nur Facet; niemals als ConstructionDetail.detail_type zuweisen."@de ;
+  dcterms:identifier "TERRAIN-STRADDLE" .
+
+# --- Pair groupings ---
+
+:PAIR-WALL-EXT-X-ROOF-FLAT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-EXT-X-ROOF-FLAT" ;
+  skos:prefLabel "Exterior wall to flat roof"@en ;
+  skos:prefLabel "Aussenwand zu Flachdach"@de ;
+  skos:definition "Grouping for junctions between an exterior wall and a flat roof."@en ;
+  skos:definition "Gruppierung fuer Anschluesse zwischen Aussenwand und Flachdach."@de ;
+  skos:narrower :DT-WALL-EXT-X-ROOF-FLAT-PARAPET, :DT-WALL-EXT-X-ROOF-FLAT-EAVES ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-ROOF-FLAT ;
+  skos:scopeNote "Grouping only; assign a DT-* leaf as detail_type."@en ;
+  skos:scopeNote "Nur Gruppierung; als detail_type ein DT-*-Blatt zuweisen."@de ;
+  dcterms:identifier "WALL-EXT-X-ROOF-FLAT" .
+
+:PAIR-WALL-EXT-X-ROOF-PITCH a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-EXT-X-ROOF-PITCH" ;
+  skos:prefLabel "Exterior wall to pitched roof"@en ;
+  skos:prefLabel "Aussenwand zu Steildach"@de ;
+  skos:definition "Grouping for junctions between an exterior wall and a pitched roof."@en ;
+  skos:definition "Gruppierung fuer Anschluesse zwischen Aussenwand und Steildach."@de ;
+  skos:narrower :DT-WALL-EXT-X-ROOF-PITCH-EAVES, :DT-WALL-EXT-X-ROOF-PITCH-VERGE ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-ROOF-PITCH ;
+  skos:scopeNote "Grouping only; assign a DT-* leaf as detail_type."@en ;
+  skos:scopeNote "Nur Gruppierung; als detail_type ein DT-*-Blatt zuweisen."@de ;
+  dcterms:identifier "WALL-EXT-X-ROOF-PITCH" .
+
+:PAIR-WALL-EXT-X-WALL-INT a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-EXT-X-WALL-INT" ;
+  skos:prefLabel "Exterior wall to interior wall"@en ;
+  skos:prefLabel "Aussenwand zu Innenwand"@de ;
+  skos:definition "Grouping for junctions between an exterior wall and an interior wall."@en ;
+  skos:definition "Gruppierung fuer Anschluesse zwischen Aussenwand und Innenwand."@de ;
+  skos:narrower :DT-WALL-EXT-X-WALL-INT-TEE ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-WALL-INT ;
+  skos:scopeNote "Grouping only; assign a DT-* leaf as detail_type."@en ;
+  skos:scopeNote "Nur Gruppierung; als detail_type ein DT-*-Blatt zuweisen."@de ;
+  dcterms:identifier "WALL-EXT-X-WALL-INT" .
+
+:PAIR-WALL-EXT-X-WINDOW a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-EXT-X-WINDOW" ;
+  skos:prefLabel "Exterior wall to window"@en ;
+  skos:prefLabel "Aussenwand zu Fenster"@de ;
+  skos:definition "Grouping for junctions between an exterior wall and a window."@en ;
+  skos:definition "Gruppierung fuer Anschluesse zwischen Aussenwand und Fenster."@de ;
+  skos:narrower :DT-WALL-EXT-X-WINDOW-SILL, :DT-WALL-EXT-X-WINDOW-JAMB, :DT-WALL-EXT-X-WINDOW-HEAD ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-WINDOW ;
+  skos:scopeNote "Grouping only; assign a DT-* leaf as detail_type."@en ;
+  skos:scopeNote "Nur Gruppierung; als detail_type ein DT-*-Blatt zuweisen."@de ;
+  dcterms:identifier "WALL-EXT-X-WINDOW" .
+
+:PAIR-WALL-EXT-X-DOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-EXT-X-DOOR" ;
+  skos:prefLabel "Exterior wall to exterior door"@en ;
+  skos:prefLabel "Aussenwand zu Aussentuer"@de ;
+  skos:definition "Grouping for junctions between an exterior wall and an exterior door."@en ;
+  skos:definition "Gruppierung fuer Anschluesse zwischen Aussenwand und Aussentuer."@de ;
+  skos:narrower :DT-WALL-EXT-X-DOOR-THRESHOLD, :DT-WALL-EXT-X-DOOR-JAMB, :DT-WALL-EXT-X-DOOR-HEAD ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-DOOR ;
+  skos:scopeNote "Grouping only; assign a DT-* leaf as detail_type."@en ;
+  skos:scopeNote "Nur Gruppierung; als detail_type ein DT-*-Blatt zuweisen."@de ;
+  dcterms:identifier "WALL-EXT-X-DOOR" .
+
+:PAIR-WALL-EXT-X-SLAB-BASE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-EXT-X-SLAB-BASE" ;
+  skos:prefLabel "Exterior wall to base slab"@en ;
+  skos:prefLabel "Aussenwand zu Bodenplatte"@de ;
+  skos:definition "Grouping for junctions between an exterior wall and a base slab."@en ;
+  skos:definition "Gruppierung fuer Anschluesse zwischen Aussenwand und Bodenplatte."@de ;
+  skos:narrower :DT-WALL-EXT-X-SLAB-BASE ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-SLAB-BASE, :TERRAIN-BLG ;
+  skos:scopeNote "Grouping only; assign a DT-* leaf as detail_type. Typically below ground."@en ;
+  skos:scopeNote "Nur Gruppierung; als detail_type ein DT-*-Blatt zuweisen. Typischerweise unterirdisch."@de ;
+  dcterms:identifier "WALL-EXT-X-SLAB-BASE" .
+
+:PAIR-WALL-EXT-X-FOOTING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-EXT-X-FOOTING" ;
+  skos:prefLabel "Exterior wall to footing"@en ;
+  skos:prefLabel "Aussenwand zu Fundament"@de ;
+  skos:definition "Grouping for junctions between an exterior wall and a footing."@en ;
+  skos:definition "Gruppierung fuer Anschluesse zwischen Aussenwand und Fundament."@de ;
+  skos:narrower :DT-WALL-EXT-X-FOOTING ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-FOOTING, :TERRAIN-BLG ;
+  skos:scopeNote "Grouping only; assign a DT-* leaf as detail_type. Typically below ground."@en ;
+  skos:scopeNote "Nur Gruppierung; als detail_type ein DT-*-Blatt zuweisen. Typischerweise unterirdisch."@de ;
+  dcterms:identifier "WALL-EXT-X-FOOTING" .
+
+:PAIR-WALL-INT-X-SLAB-FLOOR a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-INT-X-SLAB-FLOOR" ;
+  skos:prefLabel "Interior wall to floor slab"@en ;
+  skos:prefLabel "Innenwand zu Geschossdecke"@de ;
+  skos:definition "Grouping for junctions between an interior wall and a floor slab."@en ;
+  skos:definition "Gruppierung fuer Anschluesse zwischen Innenwand und Geschossdecke."@de ;
+  skos:narrower :DT-WALL-INT-X-SLAB-FLOOR-HEAD, :DT-WALL-INT-X-SLAB-FLOOR-BASE ;
+  skos:relatedMatch :EP-WALL-INT, :EP-SLAB-FLOOR ;
+  skos:scopeNote "Grouping only; assign a DT-* leaf as detail_type."@en ;
+  skos:scopeNote "Nur Gruppierung; als detail_type ein DT-*-Blatt zuweisen."@de ;
+  dcterms:identifier "WALL-INT-X-SLAB-FLOOR" .
+
+:PAIR-WALL-EXT-ABG-X-WALL-EXT-BLG a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:topConceptOf :scheme ;
+  skos:notation "WALL-EXT-ABG-X-WALL-EXT-BLG" ;
+  skos:prefLabel "Exterior wall above ground to below ground"@en ;
+  skos:prefLabel "Aussenwand oberirdisch zu unterirdisch"@de ;
+  skos:definition "Grouping for the terrain transition in an exterior wall from above-ground to below-ground conditions."@en ;
+  skos:definition "Gruppierung fuer den Gelaendeuebergang einer Aussenwand von ober- zu unterirdischen Bedingungen."@de ;
+  skos:narrower :DT-WALL-EXT-ABG-X-WALL-EXT-BLG ;
+  skos:relatedMatch :EP-WALL-EXT, :TERRAIN-STRADDLE, :TERRAIN-ABG, :TERRAIN-BLG ;
+  skos:scopeNote "Grouping only; assign a DT-* leaf as detail_type."@en ;
+  skos:scopeNote "Nur Gruppierung; als detail_type ein DT-*-Blatt zuweisen."@de ;
+  dcterms:identifier "WALL-EXT-ABG-X-WALL-EXT-BLG" .
+
+# --- Assignable DT-* leaves ---
+
+:DT-WALL-EXT-X-ROOF-FLAT-PARAPET a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-ROOF-FLAT-PARAPET" ;
+  skos:prefLabel "Exterior wall to flat roof — parapet"@en ;
+  skos:prefLabel "Aussenwand zu Flachdach — Attika"@de ;
+  skos:definition "Parapet junction of an exterior wall with a flat roof."@en ;
+  skos:definition "Attika-Anschluss einer Aussenwand an ein Flachdach."@de ;
+  skos:broader :PAIR-WALL-EXT-X-ROOF-FLAT ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-ROOF-FLAT, :TERRAIN-ABG ;
+  dcterms:identifier "DT-WALL-EXT-X-ROOF-FLAT-PARAPET" .
+
+:DT-WALL-EXT-X-ROOF-FLAT-EAVES a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-ROOF-FLAT-EAVES" ;
+  skos:prefLabel "Exterior wall to flat roof — eaves"@en ;
+  skos:prefLabel "Aussenwand zu Flachdach — Traufe"@de ;
+  skos:definition "Eaves-style junction of an exterior wall with a flat roof without a parapet upstand."@en ;
+  skos:definition "Traufaehnlicher Anschluss einer Aussenwand an ein Flachdach ohne Attikaaufstand."@de ;
+  skos:broader :PAIR-WALL-EXT-X-ROOF-FLAT ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-ROOF-FLAT, :TERRAIN-ABG ;
+  dcterms:identifier "DT-WALL-EXT-X-ROOF-FLAT-EAVES" .
+
+:DT-WALL-EXT-X-ROOF-PITCH-EAVES a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-ROOF-PITCH-EAVES" ;
+  skos:prefLabel "Exterior wall to pitched roof — eaves"@en ;
+  skos:prefLabel "Aussenwand zu Steildach — Traufe"@de ;
+  skos:definition "Eaves junction of an exterior wall with a pitched roof."@en ;
+  skos:definition "Traufanschluss einer Aussenwand an ein Steildach."@de ;
+  skos:broader :PAIR-WALL-EXT-X-ROOF-PITCH ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-ROOF-PITCH, :TERRAIN-ABG ;
+  dcterms:identifier "DT-WALL-EXT-X-ROOF-PITCH-EAVES" .
+
+:DT-WALL-EXT-X-ROOF-PITCH-VERGE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-ROOF-PITCH-VERGE" ;
+  skos:prefLabel "Exterior wall to pitched roof — verge"@en ;
+  skos:prefLabel "Aussenwand zu Steildach — Ortgang"@de ;
+  skos:definition "Verge (gable-end) junction of an exterior wall with a pitched roof."@en ;
+  skos:definition "Ortganganschluss einer Aussenwand an ein Steildach."@de ;
+  skos:broader :PAIR-WALL-EXT-X-ROOF-PITCH ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-ROOF-PITCH, :TERRAIN-ABG ;
+  dcterms:identifier "DT-WALL-EXT-X-ROOF-PITCH-VERGE" .
+
+:DT-WALL-EXT-X-WALL-INT-TEE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-WALL-INT-TEE" ;
+  skos:prefLabel "Exterior wall to interior wall — tee"@en ;
+  skos:prefLabel "Aussenwand zu Innenwand — T-Stoss"@de ;
+  skos:definition "Tee junction where an interior wall meets an exterior wall."@en ;
+  skos:definition "T-Anschluss, an dem eine Innenwand auf eine Aussenwand trifft."@de ;
+  skos:broader :PAIR-WALL-EXT-X-WALL-INT ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-WALL-INT ;
+  dcterms:identifier "DT-WALL-EXT-X-WALL-INT-TEE" .
+
+:DT-WALL-EXT-X-WINDOW-SILL a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-WINDOW-SILL" ;
+  skos:prefLabel "Exterior wall to window — sill"@en ;
+  skos:prefLabel "Aussenwand zu Fenster — Bruestung"@de ;
+  skos:definition "Lower (sill) junction of a window in an exterior wall."@en ;
+  skos:definition "Unterer (Bruestungs-) Anschluss eines Fensters in einer Aussenwand."@de ;
+  skos:broader :PAIR-WALL-EXT-X-WINDOW ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-WINDOW, :TERRAIN-ABG ;
+  dcterms:identifier "DT-WALL-EXT-X-WINDOW-SILL" .
+
+:DT-WALL-EXT-X-WINDOW-JAMB a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-WINDOW-JAMB" ;
+  skos:prefLabel "Exterior wall to window — jamb"@en ;
+  skos:prefLabel "Aussenwand zu Fenster — Laibung"@de ;
+  skos:definition "Side (jamb) junction of a window in an exterior wall."@en ;
+  skos:definition "Seitlicher (Laibungs-) Anschluss eines Fensters in einer Aussenwand."@de ;
+  skos:broader :PAIR-WALL-EXT-X-WINDOW ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-WINDOW, :TERRAIN-ABG ;
+  dcterms:identifier "DT-WALL-EXT-X-WINDOW-JAMB" .
+
+:DT-WALL-EXT-X-WINDOW-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-WINDOW-HEAD" ;
+  skos:prefLabel "Exterior wall to window — head"@en ;
+  skos:prefLabel "Aussenwand zu Fenster — Sturz"@de ;
+  skos:definition "Upper (head) junction of a window in an exterior wall."@en ;
+  skos:definition "Oberer (Sturz-) Anschluss eines Fensters in einer Aussenwand."@de ;
+  skos:broader :PAIR-WALL-EXT-X-WINDOW ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-WINDOW, :TERRAIN-ABG ;
+  dcterms:identifier "DT-WALL-EXT-X-WINDOW-HEAD" .
+
+:DT-WALL-EXT-X-DOOR-THRESHOLD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-DOOR-THRESHOLD" ;
+  skos:prefLabel "Exterior wall to door — threshold"@en ;
+  skos:prefLabel "Aussenwand zu Tuer — Schwelle"@de ;
+  skos:definition "Lower (threshold) junction of an exterior door in an exterior wall."@en ;
+  skos:definition "Unterer (Schwellen-) Anschluss einer Aussentuer in einer Aussenwand."@de ;
+  skos:broader :PAIR-WALL-EXT-X-DOOR ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-DOOR, :TERRAIN-ABG ;
+  dcterms:identifier "DT-WALL-EXT-X-DOOR-THRESHOLD" .
+
+:DT-WALL-EXT-X-DOOR-JAMB a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-DOOR-JAMB" ;
+  skos:prefLabel "Exterior wall to door — jamb"@en ;
+  skos:prefLabel "Aussenwand zu Tuer — Laibung"@de ;
+  skos:definition "Side (jamb) junction of an exterior door in an exterior wall."@en ;
+  skos:definition "Seitlicher (Laibungs-) Anschluss einer Aussentuer in einer Aussenwand."@de ;
+  skos:broader :PAIR-WALL-EXT-X-DOOR ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-DOOR, :TERRAIN-ABG ;
+  dcterms:identifier "DT-WALL-EXT-X-DOOR-JAMB" .
+
+:DT-WALL-EXT-X-DOOR-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-DOOR-HEAD" ;
+  skos:prefLabel "Exterior wall to door — head"@en ;
+  skos:prefLabel "Aussenwand zu Tuer — Sturz"@de ;
+  skos:definition "Upper (head) junction of an exterior door in an exterior wall."@en ;
+  skos:definition "Oberer (Sturz-) Anschluss einer Aussentuer in einer Aussenwand."@de ;
+  skos:broader :PAIR-WALL-EXT-X-DOOR ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-DOOR, :TERRAIN-ABG ;
+  dcterms:identifier "DT-WALL-EXT-X-DOOR-HEAD" .
+
+:DT-WALL-EXT-X-SLAB-BASE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-SLAB-BASE" ;
+  skos:prefLabel "Exterior wall to base slab"@en ;
+  skos:prefLabel "Aussenwand zu Bodenplatte"@de ;
+  skos:definition "Junction of an exterior wall with a base slab, typically below ground."@en ;
+  skos:definition "Anschluss einer Aussenwand an eine Bodenplatte, typischerweise unterirdisch."@de ;
+  skos:broader :PAIR-WALL-EXT-X-SLAB-BASE ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-SLAB-BASE, :TERRAIN-BLG ;
+  dcterms:identifier "DT-WALL-EXT-X-SLAB-BASE" .
+
+:DT-WALL-EXT-X-FOOTING a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-X-FOOTING" ;
+  skos:prefLabel "Exterior wall to footing"@en ;
+  skos:prefLabel "Aussenwand zu Fundament"@de ;
+  skos:definition "Junction of an exterior wall with a footing, typically below ground."@en ;
+  skos:definition "Anschluss einer Aussenwand an ein Fundament, typischerweise unterirdisch."@de ;
+  skos:broader :PAIR-WALL-EXT-X-FOOTING ;
+  skos:relatedMatch :EP-WALL-EXT, :EP-FOOTING, :TERRAIN-BLG ;
+  dcterms:identifier "DT-WALL-EXT-X-FOOTING" .
+
+:DT-WALL-INT-X-SLAB-FLOOR-HEAD a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-INT-X-SLAB-FLOOR-HEAD" ;
+  skos:prefLabel "Interior wall to floor slab — head"@en ;
+  skos:prefLabel "Innenwand zu Geschossdecke — Kopf"@de ;
+  skos:definition "Upper junction of an interior wall with the soffit of a floor slab."@en ;
+  skos:definition "Oberer Anschluss einer Innenwand an die Unterseite einer Geschossdecke."@de ;
+  skos:broader :PAIR-WALL-INT-X-SLAB-FLOOR ;
+  skos:relatedMatch :EP-WALL-INT, :EP-SLAB-FLOOR ;
+  dcterms:identifier "DT-WALL-INT-X-SLAB-FLOOR-HEAD" .
+
+:DT-WALL-INT-X-SLAB-FLOOR-BASE a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-INT-X-SLAB-FLOOR-BASE" ;
+  skos:prefLabel "Interior wall to floor slab — base"@en ;
+  skos:prefLabel "Innenwand zu Geschossdecke — Fuss"@de ;
+  skos:definition "Lower junction of an interior wall with the top of a floor slab."@en ;
+  skos:definition "Unterer Anschluss einer Innenwand an die Oberseite einer Geschossdecke."@de ;
+  skos:broader :PAIR-WALL-INT-X-SLAB-FLOOR ;
+  skos:relatedMatch :EP-WALL-INT, :EP-SLAB-FLOOR ;
+  dcterms:identifier "DT-WALL-INT-X-SLAB-FLOOR-BASE" .
+
+:DT-WALL-EXT-ABG-X-WALL-EXT-BLG a skos:Concept ;
+  skos:inScheme :scheme ;
+  skos:notation "DT-WALL-EXT-ABG-X-WALL-EXT-BLG" ;
+  skos:prefLabel "Exterior wall above ground to below ground"@en ;
+  skos:prefLabel "Aussenwand oberirdisch zu unterirdisch"@de ;
+  skos:definition "Terrain transition detail in an exterior wall between above-ground and below-ground conditions."@en ;
+  skos:definition "Gelaendeuebergangsdetail einer Aussenwand zwischen ober- und unterirdischen Bedingungen."@de ;
+  skos:broader :PAIR-WALL-EXT-ABG-X-WALL-EXT-BLG ;
+  skos:relatedMatch :EP-WALL-EXT, :TERRAIN-STRADDLE, :TERRAIN-ABG, :TERRAIN-BLG ;
+  dcterms:identifier "DT-WALL-EXT-ABG-X-WALL-EXT-BLG" .
