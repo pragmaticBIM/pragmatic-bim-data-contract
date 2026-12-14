@@ -13,6 +13,8 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | [Separator wall role classification](separator-wall-role.md) | `abstract-separator-classification/separator-wall-role-classification-en.skos.ttl` |
 | [Separator slab role classification](separator-slab-role.md) | `abstract-separator-classification/separator-slab-role-classification-en.skos.ttl` |
 | [Connection functional type classification](connection-functional-type.md) | `abstract-connector-classification/connection-functional-type-en.skos.ttl` |
+| [Construction detail type classification](detail-type.md) | `abstract-detail-type-classification/detail-types.skos.ttl` |
+| [Interface function classification](interface-function.md) | `abstract-interface-function-classification/interface-functions.skos.ttl` |
 | [Abstract workflow participant roles](roles.md) | `abstract-roles/roles.skos.ttl` |
 | [Document function classification](document-function.md) | `abstract-document-function/document-function.skos.ttl` |
 | [Abstract use case classification](usecase.md) | `abstract-usecase-classification/usecase-classification.skos.ttl` |
@@ -41,6 +43,7 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | [Abstract beam products](beam-product.md) | `abstract-member-product-classification/beam-products.skos.ttl` |
 | [Abstract stair products](stair-product.md) | `abstract-member-product-classification/stair-products.skos.ttl` |
 | [Abstract railing products](railing-product.md) | `abstract-member-product-classification/railing-products.skos.ttl` |
+| [Abstract joint products](joint-product.md) | `abstract-joint-product-classification/joint-products.skos.ttl` |
 | [Abstract MEP unit products](mep-unit-product.md) | `abstract-mep-product-classification/mep-unit-products.skos.ttl` |
 | [Abstract MEP terminal products](mep-terminal-product.md) | `abstract-mep-product-classification/mep-terminal-products.skos.ttl` |
 | [Abstract person relationship types](person-relationship-type.md) | `abstract-person-relationship-classification/person-relationship-type.skos.ttl` |
@@ -58,6 +61,7 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | --- | --- |
 | [Person relationship type to target kind mapping](mapping-person-relationship-type-to-target-kind.md) | `mapping/person-relationship-type-to-target-kind.mapping.ttl` |
 | [Connection functional type to physical type mapping](mapping-connection-functional-to-physical-type.md) | `mapping/connection-functional-to-physical-type.mapping.ttl` |
+| [Detail-type endpoints to Elementplan elements mapping](mapping-detail-type-endpoints-to-elementplan-elements.md) | `mapping/detail-type-endpoints-to-elementplan-elements.mapping.ttl` |
 | [MEP product to connection functional type mapping](mapping-mep-product-to-connection-functional-type.md) | `mapping/mep-product-to-connection-functional-type.mapping.ttl` |
 | [MEP product to IFC class mapping](mapping-mep-product-to-ifc-class.md) | `mapping/mep-product-to-ifc-class.mapping.ttl` |
 | [Separator role to space activity mapping](mapping-separator-role-to-space-activity.md) | `mapping/separator-role-to-space-activity.mapping.ttl` |
@@ -101,6 +105,8 @@ License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) — sourced f
 | [Abstract separator products to DIN 276 mapping](mapping-separator-products-to-din276.md) | `mapping/abstract-separator-products-to-din276.mapping.ttl` |
 | [Abstract separator products to ÖNORM B 1801 mapping](mapping-separator-products-to-onorm-b1801.md) | `mapping/abstract-separator-products-to-onorm-b1801.mapping.ttl` |
 | [Abstract connector products to material mapping](mapping-connector-products-to-material.md) | `mapping/abstract-connector-products-to-material.mapping.ttl` |
+| [Joint products to material mapping](mapping-joint-products-to-material.md) | `mapping/abstract-joint-products-to-material.mapping.ttl` |
+| [Joint products to KBOB ecobilans mapping](mapping-joint-products-to-kbob-ecobilans.md) | `mapping/abstract-joint-products-to-kbob-ecobilans.mapping.ttl` |
 | [Abstract connector products to BKP mapping](mapping-connector-products-to-bkp.md) | `mapping/abstract-connector-products-to-bkp.mapping.ttl` |
 | [Abstract connector products to DIN 276 mapping](mapping-connector-products-to-din276.md) | `mapping/abstract-connector-products-to-din276.mapping.ttl` |
 | [Abstract connector products to ÖNORM B 1801 mapping](mapping-connector-products-to-onorm-b1801.md) | `mapping/abstract-connector-products-to-onorm-b1801.mapping.ttl` |
